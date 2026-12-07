@@ -122,8 +122,8 @@
   ]
  },
  {
-  "id": "tr1tTJk32uk",
-  "title": "Living off Microsoft Copilot- DEMO- invoice manipulation",
+  "id": "-YJgcTCSzU0",
+  "title": "Living off Microsoft Copilot",
   "channel": "Black Hat",
   "channel_url": "https://www.youtube.com/@BlackHatOfficialYT",
   "mentions": 1,
@@ -147,8 +147,8 @@
   ]
  },
  {
-  "id": "-YJgcTCSzU0",
-  "title": "Living off Microsoft Copilot",
+  "id": "tr1tTJk32uk",
+  "title": "Living off Microsoft Copilot- DEMO- invoice manipulation",
   "channel": "Black Hat",
   "channel_url": "https://www.youtube.com/@BlackHatOfficialYT",
   "mentions": 1,
@@ -714,10 +714,10 @@
   ]
  },
  {
-  "id": "iI8UUu9g8iI",
-  "title": "Unitree B2 W | DANIEL PIKL",
-  "channel": "Daniel Pikl",
-  "channel_url": "https://www.youtube.com/@danielpikl",
+  "id": "w-CGSQAO5-Q",
+  "title": "Teaching Robots New Behaviors",
+  "channel": "Toyota Research Institute",
+  "channel_url": "https://www.youtube.com/@toyotaresearchinstitute",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-02-22T18:08:04Z",
@@ -738,10 +738,10 @@
   ]
  },
  {
-  "id": "w-CGSQAO5-Q",
-  "title": "Teaching Robots New Behaviors",
-  "channel": "Toyota Research Institute",
-  "channel_url": "https://www.youtube.com/@toyotaresearchinstitute",
+  "id": "iI8UUu9g8iI",
+  "title": "Unitree B2 W | DANIEL PIKL",
+  "channel": "Daniel Pikl",
+  "channel_url": "https://www.youtube.com/@danielpikl",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-02-22T18:08:04Z",
@@ -1635,10 +1635,10 @@
   ]
  },
  {
-  "id": "kb5I3JcA5bA",
-  "title": "RATIONAL presents the new SelfCookingCenter",
-  "channel": "RATIONAL AG ",
-  "channel_url": "https://www.youtube.com/@rationalag",
+  "id": "dBgNEbQDX3k",
+  "title": "Lincoln Conveyor Oven 1302 Artesianbargins Sausage Pizza",
+  "channel": "Tim james",
+  "channel_url": "https://www.youtube.com/@artesiansells",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-06-22T17:10:29Z",
@@ -1660,10 +1660,10 @@
   ]
  },
  {
-  "id": "dBgNEbQDX3k",
-  "title": "Lincoln Conveyor Oven 1302 Artesianbargins Sausage Pizza",
-  "channel": "Tim james",
-  "channel_url": "https://www.youtube.com/@artesiansells",
+  "id": "kb5I3JcA5bA",
+  "title": "RATIONAL presents the new SelfCookingCenter",
+  "channel": "RATIONAL AG ",
+  "channel_url": "https://www.youtube.com/@rationalag",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-06-22T17:10:29Z",
@@ -2043,31 +2043,6 @@
   ]
  },
  {
-  "id": "_uNkubEHfQU",
-  "title": "Funky Fantasy IV Project Preview (Machine-Translated Final Fantasy IV)",
-  "channel": "Clyde Mandelin",
-  "channel_url": "https://www.youtube.com/@ClydeMandelin",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2020-01-17T22:59:51Z",
-  "last_seen": "2020-01-17T22:59:51Z",
-  "keywords": [
-   "ai risk",
-   "ai safety"
-  ],
-  "hn": [
-   {
-    "id": "22080507",
-    "story_id": 22069204,
-    "story_title": "Researchers: Are we on the cusp of an \u2018AI winter\u2019?",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-01-17",
-    "text": "> While AGI isn't going to be created any time soon, machines have learned how to master complex tasks like: > translating text into practically every language Note: they said they have mastered these tasks. Yeah... I'm not sure a lot of native speakers would agree.  Here's a great example of using "
-   }
-  ]
- },
- {
   "id": "I39sxwYKlEE",
   "title": "Ernst Dickmanns\u2019 VaMoRs Mercedes Van, 1986-2003",
   "channel": "Computer History Museum",
@@ -2091,6 +2066,31 @@
     "date": "2018-05-26",
     "text": "The EU had self-driving cars in the 1980s (Ernst Dickmanns & Mercedes, demo:  https://www.youtube.com/watch?v=I39sxwYKlEE  ). The most expensive robot car project was in Europe ( https://en.wikipedia.org/wiki/Eureka_Prometheus_Project ). I do agree that the EU has less of an entrepreneurial spirit. "
    },
+   {
+    "id": "22080507",
+    "story_id": 22069204,
+    "story_title": "Researchers: Are we on the cusp of an \u2018AI winter\u2019?",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-01-17",
+    "text": "> While AGI isn't going to be created any time soon, machines have learned how to master complex tasks like: > translating text into practically every language Note: they said they have mastered these tasks. Yeah... I'm not sure a lot of native speakers would agree.  Here's a great example of using "
+   }
+  ]
+ },
+ {
+  "id": "_uNkubEHfQU",
+  "title": "Funky Fantasy IV Project Preview (Machine-Translated Final Fantasy IV)",
+  "channel": "Clyde Mandelin",
+  "channel_url": "https://www.youtube.com/@ClydeMandelin",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2020-01-17T22:59:51Z",
+  "last_seen": "2020-01-17T22:59:51Z",
+  "keywords": [
+   "ai risk",
+   "ai safety"
+  ],
+  "hn": [
    {
     "id": "22080507",
     "story_id": 22069204,
@@ -2442,29 +2442,54 @@
   ]
  },
  {
-  "id": "U07ZxBE6iY8",
-  "title": "Elon Musk DEBUNKS the Tesla Semi, BOOED, Twitter Bannings, and Tesla CRASHING",
+  "id": "9sCYxE0_W-s",
+  "title": "Elon Musks BIG mistake!",
   "channel": "Thunderf00t",
   "channel_url": "https://www.youtube.com/@Thunderf00t",
-  "mentions": 2,
+  "mentions": 1,
   "points": 0,
-  "first_seen": "2022-12-21T10:56:58Z",
+  "first_seen": "2022-12-28T01:17:42Z",
   "last_seen": "2022-12-28T01:17:42Z",
   "keywords": [
    "ai risk",
    "ai safety",
-   "ai security",
-   "alignment problem"
+   "ai security"
   ],
   "hn": [
    {
-    "id": "34079053",
-    "story_id": 34076943,
-    "story_title": "Wireless EV Charging for Germany\u2019s Autobahn",
+    "id": "34156307",
+    "story_id": 34155585,
+    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
     "type": "comment",
     "points": 0,
-    "date": "2022-12-21",
-    "text": "To me this sounds a lot like the Solar Freaking Roadways rage / scam (?) of years ago. Yes, we have a huge amount of land occupied by road cover. Yes, it would be great to put that land into better use (elevated trains on top of highways anyone?). No, embedding solar panels into roads is not going t"
+    "date": "2022-12-28",
+    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
+   }
+  ]
+ },
+ {
+  "id": "rmkFrv80b7Y",
+  "title": "The Tesla Bot: BUSTED!",
+  "channel": "Thunderf00t",
+  "channel_url": "https://www.youtube.com/@Thunderf00t",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2022-12-26T16:34:47Z",
+  "last_seen": "2022-12-28T01:17:42Z",
+  "keywords": [
+   "ai risk",
+   "ai safety",
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "34139156",
+    "story_id": 34110873,
+    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-26",
+    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
    },
    {
     "id": "34156307",
@@ -2480,76 +2505,6 @@
  {
   "id": "YrwkNp_AOjQ",
   "title": "Why you should NEVER believe Elon Musk! (Part 33 \u2153)",
-  "channel": "Thunderf00t",
-  "channel_url": "https://www.youtube.com/@Thunderf00t",
-  "mentions": 2,
-  "points": 0,
-  "first_seen": "2022-12-26T16:34:47Z",
-  "last_seen": "2022-12-28T01:17:42Z",
-  "keywords": [
-   "ai risk",
-   "ai safety",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "34139156",
-    "story_id": 34110873,
-    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-26",
-    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
-   },
-   {
-    "id": "34156307",
-    "story_id": 34155585,
-    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-28",
-    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
-   }
-  ]
- },
- {
-  "id": "JN-kajBcyew",
-  "title": "Why you should NEVER believe Elon Musk!",
-  "channel": "Thunderf00t",
-  "channel_url": "https://www.youtube.com/@Thunderf00t",
-  "mentions": 2,
-  "points": 0,
-  "first_seen": "2022-12-26T16:34:47Z",
-  "last_seen": "2022-12-28T01:17:42Z",
-  "keywords": [
-   "ai risk",
-   "ai safety",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "34139156",
-    "story_id": 34110873,
-    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-26",
-    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
-   },
-   {
-    "id": "34156307",
-    "story_id": 34155585,
-    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-28",
-    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
-   }
-  ]
- },
- {
-  "id": "rmkFrv80b7Y",
-  "title": "The Tesla Bot: BUSTED!",
   "channel": "Thunderf00t",
   "channel_url": "https://www.youtube.com/@Thunderf00t",
   "mentions": 2,
@@ -2635,13 +2590,13 @@
   ]
  },
  {
-  "id": "9sCYxE0_W-s",
-  "title": "Elon Musks BIG mistake!",
+  "id": "Qxth7F8Y5jM",
+  "title": "Tesla AI Day 2!!!! ITS HERE!!!!",
   "channel": "Thunderf00t",
   "channel_url": "https://www.youtube.com/@Thunderf00t",
-  "mentions": 1,
+  "mentions": 2,
   "points": 0,
-  "first_seen": "2022-12-28T01:17:42Z",
+  "first_seen": "2022-12-26T16:34:47Z",
   "last_seen": "2022-12-28T01:17:42Z",
   "keywords": [
    "ai risk",
@@ -2649,6 +2604,86 @@
    "ai security"
   ],
   "hn": [
+   {
+    "id": "34139156",
+    "story_id": 34110873,
+    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-26",
+    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
+   },
+   {
+    "id": "34156307",
+    "story_id": 34155585,
+    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-28",
+    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
+   }
+  ]
+ },
+ {
+  "id": "U07ZxBE6iY8",
+  "title": "Elon Musk DEBUNKS the Tesla Semi, BOOED, Twitter Bannings, and Tesla CRASHING",
+  "channel": "Thunderf00t",
+  "channel_url": "https://www.youtube.com/@Thunderf00t",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2022-12-21T10:56:58Z",
+  "last_seen": "2022-12-28T01:17:42Z",
+  "keywords": [
+   "ai risk",
+   "ai safety",
+   "ai security",
+   "alignment problem"
+  ],
+  "hn": [
+   {
+    "id": "34079053",
+    "story_id": 34076943,
+    "story_title": "Wireless EV Charging for Germany\u2019s Autobahn",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-21",
+    "text": "To me this sounds a lot like the Solar Freaking Roadways rage / scam (?) of years ago. Yes, we have a huge amount of land occupied by road cover. Yes, it would be great to put that land into better use (elevated trains on top of highways anyone?). No, embedding solar panels into roads is not going t"
+   },
+   {
+    "id": "34156307",
+    "story_id": 34155585,
+    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-28",
+    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
+   }
+  ]
+ },
+ {
+  "id": "JN-kajBcyew",
+  "title": "Why you should NEVER believe Elon Musk!",
+  "channel": "Thunderf00t",
+  "channel_url": "https://www.youtube.com/@Thunderf00t",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2022-12-26T16:34:47Z",
+  "last_seen": "2022-12-28T01:17:42Z",
+  "keywords": [
+   "ai risk",
+   "ai safety",
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "34139156",
+    "story_id": 34110873,
+    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-12-26",
+    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
+   },
    {
     "id": "34156307",
     "story_id": 34155585,
@@ -2675,41 +2710,6 @@
    "ai security"
   ],
   "hn": [
-   {
-    "id": "34156307",
-    "story_id": 34155585,
-    "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-28",
-    "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that "
-   }
-  ]
- },
- {
-  "id": "Qxth7F8Y5jM",
-  "title": "Tesla AI Day 2!!!! ITS HERE!!!!",
-  "channel": "Thunderf00t",
-  "channel_url": "https://www.youtube.com/@Thunderf00t",
-  "mentions": 2,
-  "points": 0,
-  "first_seen": "2022-12-26T16:34:47Z",
-  "last_seen": "2022-12-28T01:17:42Z",
-  "keywords": [
-   "ai risk",
-   "ai safety",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "34139156",
-    "story_id": 34110873,
-    "story_title": "Brutal week sees Tesla shares lose $80B in market value",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-12-26",
-    "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making"
-   },
    {
     "id": "34156307",
     "story_id": 34155585,
@@ -3603,10 +3603,10 @@
   "title": "Intelligence and Stupidity: The Orthogonality Thesis",
   "channel": "Robert Miles AI Safety ",
   "channel_url": "https://www.youtube.com/@RobertMilesAI",
-  "mentions": 8,
+  "mentions": 9,
   "points": 0,
   "first_seen": "2022-12-06T00:20:40Z",
-  "last_seen": "2025-04-17T23:20:07Z",
+  "last_seen": "2026-12-03T21:54:48Z",
   "keywords": [
    "ai act",
    "ai alignment",
@@ -3695,6 +3695,58 @@
   ]
  },
  {
+  "id": "JPwU1FNhMOA",
+  "title": "Using AI to understand your surroundings | Testing Gemini",
+  "channel": "Google",
+  "channel_url": "https://www.youtube.com/@Google",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-12-06T16:08:01Z",
+  "last_seen": "2023-12-06T16:08:01Z",
+  "keywords": [
+   "ai privacy",
+   "ai safety",
+   "openai safety"
+  ],
+  "hn": [
+   {
+    "id": "38545732",
+    "story_id": 38544729,
+    "story_title": "Gemini AI",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-12-06",
+    "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  ht"
+   }
+  ]
+ },
+ {
+  "id": "v5tRc_5-8G4",
+  "title": "Personalized AI for you | Gemini",
+  "channel": "Google",
+  "channel_url": "https://www.youtube.com/@Google",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-12-06T16:08:01Z",
+  "last_seen": "2023-12-06T16:08:01Z",
+  "keywords": [
+   "ai privacy",
+   "ai safety",
+   "openai safety"
+  ],
+  "hn": [
+   {
+    "id": "38545732",
+    "story_id": 38544729,
+    "story_title": "Gemini AI",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-12-06",
+    "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  ht"
+   }
+  ]
+ },
+ {
   "id": "sPiOP_CB54A",
   "title": "This is changing the way scientists research | Gemini",
   "channel": "Google",
@@ -3773,62 +3825,10 @@
   ]
  },
  {
-  "id": "JPwU1FNhMOA",
-  "title": "Using AI to understand your surroundings | Testing Gemini",
-  "channel": "Google",
-  "channel_url": "https://www.youtube.com/@Google",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-12-06T16:08:01Z",
-  "last_seen": "2023-12-06T16:08:01Z",
-  "keywords": [
-   "ai privacy",
-   "ai safety",
-   "openai safety"
-  ],
-  "hn": [
-   {
-    "id": "38545732",
-    "story_id": 38544729,
-    "story_title": "Gemini AI",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-12-06",
-    "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  ht"
-   }
-  ]
- },
- {
-  "id": "v5tRc_5-8G4",
-  "title": "Personalized AI for you | Gemini",
-  "channel": "Google",
-  "channel_url": "https://www.youtube.com/@Google",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-12-06T16:08:01Z",
-  "last_seen": "2023-12-06T16:08:01Z",
-  "keywords": [
-   "ai privacy",
-   "ai safety",
-   "openai safety"
-  ],
-  "hn": [
-   {
-    "id": "38545732",
-    "story_id": 38544729,
-    "story_title": "Gemini AI",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-12-06",
-    "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  ht"
-   }
-  ]
- },
- {
-  "id": "raHM3k-uR0E",
-  "title": "Computer Scientist Explains One Concept in 5 Levels of Difficulty | WIRED",
-  "channel": "WIRED",
-  "channel_url": "https://www.youtube.com/@WIRED",
+  "id": "NOQkPNlTTBY",
+  "title": "A library of minds | Juliane Gallina | TED Institute",
+  "channel": "TED Institute",
+  "channel_url": "https://www.youtube.com/@tedinstitute",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-09-30T10:43:24Z",
@@ -3903,10 +3903,10 @@
   ]
  },
  {
-  "id": "PhO-87wwLJs",
-  "title": "What Caused the Crash of Eastern Airlines Flight 401? - The Everglades Disaster",
-  "channel": "Mentour Pilot",
-  "channel_url": "https://www.youtube.com/@MentourPilot",
+  "id": "raHM3k-uR0E",
+  "title": "Computer Scientist Explains One Concept in 5 Levels of Difficulty | WIRED",
+  "channel": "WIRED",
+  "channel_url": "https://www.youtube.com/@WIRED",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-09-30T10:43:24Z",
@@ -3929,10 +3929,10 @@
   ]
  },
  {
-  "id": "NOQkPNlTTBY",
-  "title": "A library of minds | Juliane Gallina | TED Institute",
-  "channel": "TED Institute",
-  "channel_url": "https://www.youtube.com/@tedinstitute",
+  "id": "PhO-87wwLJs",
+  "title": "What Caused the Crash of Eastern Airlines Flight 401? - The Everglades Disaster",
+  "channel": "Mentour Pilot",
+  "channel_url": "https://www.youtube.com/@MentourPilot",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-09-30T10:43:24Z",
@@ -4031,13 +4031,14 @@
   "title": "Intercoin Interview with Ian Clarke - Founder of Freenet.",
   "channel": "Intercoin",
   "channel_url": "https://www.youtube.com/@Intercoin",
-  "mentions": 2,
+  "mentions": 3,
   "points": 0,
   "first_seen": "2023-09-03T11:59:58Z",
-  "last_seen": "2024-06-02T06:06:03Z",
+  "last_seen": "2026-11-26T01:36:52Z",
   "keywords": [
    "ai alignment",
    "ai safety",
+   "ai security",
    "alignment problem"
   ],
   "hn": [
@@ -4058,6 +4059,15 @@
     "points": 0,
     "date": "2024-06-02",
     "text": "The same people who say they can\u2019t take Signal seriously as a canary for anything because they  did something with crypto  are total cheerleaders for OpenAI even after it disbanded its ethics and alignment boards and did a lot of shady stuf. \u201cBecause crypto sucks in every way possible\u201d and \u201cbecause "
+   },
+   {
+    "id": "50650281",
+    "story_id": 50644817,
+    "story_title": "1Password Security Incident",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-26",
+    "text": "Decentralization and decoupling is one of the only remaining defenses against AI-powered attackers. You can put up N walls but if each of them is open source, an AI can look for holes in it (unpatched or 0days) and then just chain exploits together. I saw this recently with php2shell chained to kern"
    }
   ]
  },
@@ -4138,7 +4148,6 @@
   "last_seen": "2025-12-01T21:28:42Z",
   "keywords": [
    "ai safety",
-   "openai safety",
    "red teaming",
    "rlhf"
   ],
@@ -4301,7 +4310,6 @@
   "keywords": [
    "ai risk",
    "ai safety",
-   "openai safety",
    "superintelligence",
    "x-risk"
   ],
@@ -4328,8 +4336,7 @@
   "last_seen": "2023-11-20T05:38:04Z",
   "keywords": [
    "ai risk",
-   "ai safety",
-   "openai safety"
+   "ai safety"
   ],
   "hn": [
    {
@@ -4377,8 +4384,7 @@
   "first_seen": "2023-03-09T15:25:06Z",
   "last_seen": "2023-03-09T15:25:06Z",
   "keywords": [
-   "ai safety",
-   "openai safety"
+   "ai safety"
   ],
   "hn": [
    {
@@ -4744,6 +4750,32 @@
   ]
  },
  {
+  "id": "qdoJroKUwu0",
+  "title": "How India Cooks Lunch for 50,000 People for FREE! The MIRACLE in Punjab, India.",
+  "channel": "Best Ever Food Review Show",
+  "channel_url": "https://www.youtube.com/@BestEverFoodReviewShow",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2024-06-19T21:58:20Z",
+  "last_seen": "2024-06-19T21:58:20Z",
+  "keywords": [
+   "ai safety",
+   "openai safety",
+   "superintelligence"
+  ],
+  "hn": [
+   {
+    "id": "40732848",
+    "story_id": 40730156,
+    "story_title": "Safe Superintelligence Inc.",
+    "type": "comment",
+    "points": 0,
+    "date": "2024-06-19",
+    "text": "> why are we talking about things like this? > this is such a transparent attention grab (and, by extension, money grab by being overvalued by investors and shareholders) Ilya believes transformers can be enough to achieve superintelligence (if inefficiently). He is concerned that companies like Ope"
+   }
+  ]
+ },
+ {
   "id": "1lHFUR-yD6I",
   "title": "Yann LeCun: Limits of LLMs | Lex Fridman Podcast Clips",
   "channel": "Lex Clips",
@@ -4776,32 +4808,6 @@
     "points": 0,
     "date": "2024-07-10",
     "text": "A 15 year old can reason about how to move their body through a complex obstacle course. They could reason about the nonverbal social cues in a complex interpersonal situation between multiple people, estimate the mood of each person even if there are very few words being exchanged, and determine ho"
-   }
-  ]
- },
- {
-  "id": "qdoJroKUwu0",
-  "title": "How India Cooks Lunch for 50,000 People for FREE! The MIRACLE in Punjab, India.",
-  "channel": "Best Ever Food Review Show",
-  "channel_url": "https://www.youtube.com/@BestEverFoodReviewShow",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2024-06-19T21:58:20Z",
-  "last_seen": "2024-06-19T21:58:20Z",
-  "keywords": [
-   "ai safety",
-   "openai safety",
-   "superintelligence"
-  ],
-  "hn": [
-   {
-    "id": "40732848",
-    "story_id": 40730156,
-    "story_title": "Safe Superintelligence Inc.",
-    "type": "comment",
-    "points": 0,
-    "date": "2024-06-19",
-    "text": "> why are we talking about things like this? > this is such a transparent attention grab (and, by extension, money grab by being overvalued by investors and shareholders) Ilya believes transformers can be enough to achieve superintelligence (if inefficiently). He is concerned that companies like Ope"
    }
   ]
  },
@@ -5061,10 +5067,10 @@
   ]
  },
  {
-  "id": "LRFMuGBP15U",
-  "title": "Test Your Awareness: Whodunnit",
-  "channel": "Communicatiewetenschappen",
-  "channel_url": "https://www.youtube.com/@communicatiewetenschappen966",
+  "id": "v3iPrBrGSJM",
+  "title": "Colour Changing Card Trick",
+  "channel": "Quirkology",
+  "channel_url": "https://www.youtube.com/@Quirkology",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-09-06T19:51:38Z",
@@ -5085,10 +5091,10 @@
   ]
  },
  {
-  "id": "v3iPrBrGSJM",
-  "title": "Colour Changing Card Trick",
-  "channel": "Quirkology",
-  "channel_url": "https://www.youtube.com/@Quirkology",
+  "id": "LRFMuGBP15U",
+  "title": "Test Your Awareness: Whodunnit",
+  "channel": "Communicatiewetenschappen",
+  "channel_url": "https://www.youtube.com/@communicatiewetenschappen966",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-09-06T19:51:38Z",
@@ -5427,6 +5433,175 @@
     "points": 1,
     "date": "2025-10-09",
     "text": ""
+   }
+  ]
+ },
+ {
+  "id": "Q6f3U1IMl1g",
+  "title": "Why Are There Four Gospels?",
+  "channel": "Bart D. Ehrman",
+  "channel_url": "https://www.youtube.com/@bartdehrman",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-04T18:28:20Z",
+  "last_seen": "2026-12-04T18:28:20Z",
+  "keywords": [
+   "ai safety",
+   "yudkowsky"
+  ],
+  "hn": [
+   {
+    "id": "50764822",
+    "story_id": 50764235,
+    "story_title": "Into which trinitarian heresy hath ye fallen?",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-04",
+    "text": "Those who cannot remember the past are condemned to repeat it. The entire AI safety movement is based on teleological assumptions [1] that were torn apart by philosophers centuries ago. These were the  actual  Rationalists. Yudkowskovites are neo-Hegelian cultists [2]. The inner circle seems to beli"
+   }
+  ]
+ },
+ {
+  "id": "Jn8mS3kC-SU",
+  "title": "The Case Against Eliezer Yudkowsky \u2014 with Holly Elmore, PauseAI US",
+  "channel": "Doom Debates",
+  "channel_url": "https://www.youtube.com/@DoomDebates",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-04T18:28:20Z",
+  "last_seen": "2026-12-04T18:28:20Z",
+  "keywords": [
+   "ai safety",
+   "yudkowsky"
+  ],
+  "hn": [
+   {
+    "id": "50764822",
+    "story_id": 50764235,
+    "story_title": "Into which trinitarian heresy hath ye fallen?",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-04",
+    "text": "Those who cannot remember the past are condemned to repeat it. The entire AI safety movement is based on teleological assumptions [1] that were torn apart by philosophers centuries ago. These were the  actual  Rationalists. Yudkowskovites are neo-Hegelian cultists [2]. The inner circle seems to beli"
+   }
+  ]
+ },
+ {
+  "id": "Z6_ENp_fO_Y",
+  "title": "Working as Intended (Official Original)",
+  "channel": "Telosapien",
+  "channel_url": "https://www.youtube.com/@telosapien",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2026-11-24T16:07:21Z",
+  "last_seen": "2026-12-01T12:52:53Z",
+  "keywords": [
+   "ai act",
+   "ai risk",
+   "ai safety",
+   "anthropic safety",
+   "openai safety",
+   "x-risk"
+  ],
+  "hn": [
+   {
+    "id": "50630216",
+    "story_id": 50627340,
+    "story_title": "LLM agents work for their parent companies, not for you",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-24",
+    "text": "Two weeks ago I encountered a situation similar to the author's. Claude refused to do something that it acknowledged was permitted by the publishers, but due to its own \"internal rules\" against copying content verbatim, it refused to do what I asked. My son has been wanting to learn Korean lately, s"
+   },
+   {
+    "id": "50714344",
+    "story_id": 50699609,
+    "story_title": "We Must Pace the Frontier, Part 2",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-01",
+    "text": "I'm appreciating your candidness & question. It's one thing to wave off AI x-risk alarmism with \"bah humbug, that's never happened therefore it can never happen\" - another thing to thoughtfully say \"sorry but I genuinely can't take the x-risk arguments seriously, does anyone have recommendations\". M"
+   }
+  ]
+ },
+ {
+  "id": "KPELRl6y7vY",
+  "title": "The Most Productive Hour You\u2019ll Spend on AI, Its Dangers, and Potential Solutions | Geoffrey Hinton",
+  "channel": "Sinead Bovell",
+  "channel_url": "https://www.youtube.com/@Sineadbovell",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-25T22:20:34Z",
+  "last_seen": "2026-11-25T22:20:34Z",
+  "keywords": [
+   "ai control problem",
+   "ai hacking",
+   "ai safety",
+   "paul christiano"
+  ],
+  "hn": [
+   {
+    "id": "50648436",
+    "story_id": 50646108,
+    "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-25",
+    "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenab"
+   }
+  ]
+ },
+ {
+  "id": "JDPbo7WOU4M",
+  "title": "What did the Anthropic Whistleblower See?",
+  "channel": "Hoog",
+  "channel_url": "https://www.youtube.com/@hoog-youtube",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-25T22:20:34Z",
+  "last_seen": "2026-11-25T22:20:34Z",
+  "keywords": [
+   "ai control problem",
+   "ai hacking",
+   "ai safety",
+   "paul christiano"
+  ],
+  "hn": [
+   {
+    "id": "50648436",
+    "story_id": 50646108,
+    "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-25",
+    "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenab"
+   }
+  ]
+ },
+ {
+  "id": "aRvrREUmm5g",
+  "title": "One of AI\u2019s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures)",
+  "channel": "80,000 Hours",
+  "channel_url": "https://www.youtube.com/@eightythousandhours",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-25T22:20:34Z",
+  "last_seen": "2026-11-25T22:20:34Z",
+  "keywords": [
+   "ai control problem",
+   "ai hacking",
+   "ai safety",
+   "paul christiano"
+  ],
+  "hn": [
+   {
+    "id": "50648436",
+    "story_id": 50646108,
+    "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-25",
+    "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenab"
    }
   ]
  },
@@ -6026,6 +6201,30 @@
   ]
  },
  {
+  "id": "KtpIvGZpo5M",
+  "title": "Eye Clinic Assistant: AI Appointment Booking",
+  "channel": "Muhammad Abu Bakar",
+  "channel_url": "https://www.youtube.com/@MuhammadAbuBakar-n5z",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-05T11:33:29Z",
+  "last_seen": "2026-12-05T11:33:29Z",
+  "keywords": [
+   "ai safety"
+  ],
+  "hn": [
+   {
+    "id": "50772451",
+    "story_id": 50716605,
+    "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-05",
+    "text": "Location: Islamabad, Pakistan (UTC+5)\nRemote: Yes. Comfortable with European hours and US Eastern mornings\nWilling to relocate: Open to it later\nTechnologies: Node.js, TypeScript, NestJS, Express, PostgreSQL, MongoDB, Prisma, AWS, Docker, Stripe, WebSockets, Python/FastAPI, LLM APIs\nR\u00e9sum\u00e9/CV: linke"
+   }
+  ]
+ },
+ {
   "id": "V_qzqY1bb7I",
   "title": "Reliability Lessons From SQLite - Richard Hipp | SSW 2026",
   "channel": "Software Should Work",
@@ -6046,6 +6245,40 @@
     "points": 0,
     "date": "2026-08-26",
     "text": "I think that the bun rewrite actually supports the oppposite conclusion in a lot of ways: 1. The resulting code was of pretty low quality.  Others that bothered to put it through Miri and the like found  many  soundness issues, but my personal favorite example is this example which is trivially and "
+   }
+  ]
+ },
+ {
+  "id": "pyRG_5dCrfg",
+  "title": "How \"Independent\" AI Safety Groups Are Pumping Anthropic's IPO",
+  "channel": "Internet of Bugs",
+  "channel_url": "https://www.youtube.com/@InternetOfBugs",
+  "mentions": 2,
+  "points": 14,
+  "first_seen": "2026-11-18T04:04:55Z",
+  "last_seen": "2026-11-19T15:32:36Z",
+  "keywords": [
+   "ai safety",
+   "anthropic safety"
+  ],
+  "hn": [
+   {
+    "id": "50541738",
+    "story_id": 50541738,
+    "story_title": "How \"Independent\" AI Safety Groups Are Pumping Anthropic IPO \u2013 Internet of Bugs",
+    "type": "story",
+    "points": 4,
+    "date": "2026-11-18",
+    "text": ""
+   },
+   {
+    "id": "50561434",
+    "story_id": 50561434,
+    "story_title": "\"Independent\" AI Safety Groups Are Pumping Anthropic's IPO [video]",
+    "type": "story",
+    "points": 10,
+    "date": "2026-11-19",
+    "text": ""
    }
   ]
  },
@@ -6672,10 +6905,10 @@
   ]
  },
  {
-  "id": "hV41QEKiMlM",
-  "title": "Freeman Dyson - Fermi's rejection of our work (94/157)",
-  "channel": "Web of Stories - Life Stories of Remarkable People",
-  "channel_url": "https://www.youtube.com/@webofstories",
+  "id": "Yf1o0TQzry8",
+  "title": "Ilya Sutskever (OpenAI Chief Scientist) \u2014 Why next-token prediction could surpass human intelligence",
+  "channel": "Dwarkesh Patel",
+  "channel_url": "https://www.youtube.com/@DwarkeshPatel",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-05-25T20:21:31Z",
@@ -6700,10 +6933,10 @@
   ]
  },
  {
-  "id": "Yf1o0TQzry8",
-  "title": "Ilya Sutskever (OpenAI Chief Scientist) \u2014 Why next-token prediction could surpass human intelligence",
-  "channel": "Dwarkesh Patel",
-  "channel_url": "https://www.youtube.com/@DwarkeshPatel",
+  "id": "hV41QEKiMlM",
+  "title": "Freeman Dyson - Fermi's rejection of our work (94/157)",
+  "channel": "Web of Stories - Life Stories of Remarkable People",
+  "channel_url": "https://www.youtube.com/@webofstories",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-05-25T20:21:31Z",
@@ -6955,6 +7188,30 @@
   ]
  },
  {
+  "id": "OPZCQk8jF-I",
+  "title": "Anthropic Researcher: \"Pretty Much All Humans Will Become Permanently Unemployable\"",
+  "channel": "Palisade Research",
+  "channel_url": "https://www.youtube.com/@PalisadeResearch",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-07T02:18:18Z",
+  "last_seen": "2026-12-07T02:18:18Z",
+  "keywords": [
+   "ai alignment"
+  ],
+  "hn": [
+   {
+    "id": "50790209",
+    "story_id": 50789257,
+    "story_title": "Data centers in space don't work",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-07",
+    "text": "You know what, you're right, everything actually centers around big Jeff.  I think you're right, it's definitely the media that is responsible for these crazy people not wanting to accelerate the data centers. Bad media. There's no way it could have anything to do with employees at AI labs, like may"
+   }
+  ]
+ },
+ {
   "id": "87DyyMV0kCY",
   "title": "Black Hat USA 2026 | The 'Breaking' News: The OpenAI\u2013Hugging Face Incident",
   "channel": "Black Hat",
@@ -7148,10 +7405,10 @@
   ]
  },
  {
-  "id": "HPD5tUlKGMM",
-  "title": "The DARPA Autonomous Robotic Manipulation ARM program",
-  "channel": "lord fec",
-  "channel_url": "https://www.youtube.com/@lordfec7379",
+  "id": "Dk306ZkNOuc",
+  "title": "Macintosh Factory",
+  "channel": "MacGeneration",
+  "channel_url": "https://www.youtube.com/@MacGeneration",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-04-22T18:11:55Z",
@@ -7172,10 +7429,10 @@
   ]
  },
  {
-  "id": "Dk306ZkNOuc",
-  "title": "Macintosh Factory",
-  "channel": "MacGeneration",
-  "channel_url": "https://www.youtube.com/@MacGeneration",
+  "id": "HPD5tUlKGMM",
+  "title": "The DARPA Autonomous Robotic Manipulation ARM program",
+  "channel": "lord fec",
+  "channel_url": "https://www.youtube.com/@lordfec7379",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-04-22T18:11:55Z",
@@ -7316,6 +7573,39 @@
   ]
  },
  {
+  "id": "NEhLOp7UGNM",
+  "title": "New York Officials Update On First Confirmed Coronavirus Case In State | NBC News (Live Stream)",
+  "channel": "NBC News",
+  "channel_url": "https://www.youtube.com/@NBCNews",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2020-04-06T20:25:52Z",
+  "last_seen": "2020-04-06T20:42:45Z",
+  "keywords": [
+   "alignment problem"
+  ],
+  "hn": [
+   {
+    "id": "22797451",
+    "story_id": 22792119,
+    "story_title": "Coronavirus and Credibility",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-04-06",
+    "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like tha"
+   },
+   {
+    "id": "22797632",
+    "story_id": 22792119,
+    "story_title": "Coronavirus and Credibility",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-04-06",
+    "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like tha"
+   }
+  ]
+ },
+ {
   "id": "cdKLx5MhTpk",
   "title": "New York officials \u2018virtue-signalling\u2019 instead of warning about coronavirus",
   "channel": "News24",
@@ -7349,35 +7639,26 @@
   ]
  },
  {
-  "id": "NEhLOp7UGNM",
-  "title": "New York Officials Update On First Confirmed Coronavirus Case In State | NBC News (Live Stream)",
-  "channel": "NBC News",
-  "channel_url": "https://www.youtube.com/@NBCNews",
-  "mentions": 2,
+  "id": "VEOkX9dp85I",
+  "title": "Behind the Story: Walking San Francisco's Dirty Streets",
+  "channel": "NBC Bay Area",
+  "channel_url": "https://www.youtube.com/@NBCBayArea",
+  "mentions": 1,
   "points": 0,
-  "first_seen": "2020-04-06T20:25:52Z",
-  "last_seen": "2020-04-06T20:42:45Z",
+  "first_seen": "2020-10-14T05:54:45Z",
+  "last_seen": "2020-10-14T05:54:45Z",
   "keywords": [
    "alignment problem"
   ],
   "hn": [
    {
-    "id": "22797451",
-    "story_id": 22792119,
-    "story_title": "Coronavirus and Credibility",
+    "id": "24773538",
+    "story_id": 24772616,
+    "story_title": "San Francisco\u2019s political leadership has squandered a fortune (2019)",
     "type": "comment",
     "points": 0,
-    "date": "2020-04-06",
-    "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like tha"
-   },
-   {
-    "id": "22797632",
-    "story_id": 22792119,
-    "story_title": "Coronavirus and Credibility",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-04-06",
-    "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like tha"
+    "date": "2020-10-14",
+    "text": "I do agree that the political leadership has squandered a fortune, but if there is a root cause, it ultimately comes down to the voters. It is the voters who repeatedly vote for the same leaders who implement the same policies emphasizing the same values with the same outcomes over and over. And whe"
    }
   ]
  },
@@ -7430,34 +7711,10 @@
   ]
  },
  {
-  "id": "VEOkX9dp85I",
-  "title": "Behind the Story: Walking San Francisco's Dirty Streets",
-  "channel": "NBC Bay Area",
-  "channel_url": "https://www.youtube.com/@NBCBayArea",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2020-10-14T05:54:45Z",
-  "last_seen": "2020-10-14T05:54:45Z",
-  "keywords": [
-   "alignment problem"
-  ],
-  "hn": [
-   {
-    "id": "24773538",
-    "story_id": 24772616,
-    "story_title": "San Francisco\u2019s political leadership has squandered a fortune (2019)",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-10-14",
-    "text": "I do agree that the political leadership has squandered a fortune, but if there is a root cause, it ultimately comes down to the voters. It is the voters who repeatedly vote for the same leaders who implement the same policies emphasizing the same values with the same outcomes over and over. And whe"
-   }
-  ]
- },
- {
-  "id": "GI_fvDOUCu8",
-  "title": "After all, Why Not? Why Shouldn't I keep It?| Meme",
-  "channel": "MemeVerse Origin",
-  "channel_url": "https://www.youtube.com/@memeverseorigin",
+  "id": "ajUlhaX9hQI",
+  "title": "Lord of the rings - Cast it into the fire",
+  "channel": "Aviectus G.",
+  "channel_url": "https://www.youtube.com/@AviectusG",
   "mentions": 1,
   "points": 0,
   "first_seen": "2022-02-24T22:19:12Z",
@@ -7478,10 +7735,10 @@
   ]
  },
  {
-  "id": "ajUlhaX9hQI",
-  "title": "Lord of the rings - Cast it into the fire",
-  "channel": "Aviectus G.",
-  "channel_url": "https://www.youtube.com/@AviectusG",
+  "id": "GI_fvDOUCu8",
+  "title": "After all, Why Not? Why Shouldn't I keep It?| Meme",
+  "channel": "MemeVerse Origin",
+  "channel_url": "https://www.youtube.com/@memeverseorigin",
   "mentions": 1,
   "points": 0,
   "first_seen": "2022-02-24T22:19:12Z",
@@ -8149,32 +8406,6 @@
   ]
  },
  {
-  "id": "ppf3VqpsryU",
-  "title": "Genetic Algorithm Physics Exploiting",
-  "channel": "Gran PC",
-  "channel_url": "https://www.youtube.com/@GranPC",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-08-27T03:27:40Z",
-  "last_seen": "2026-08-27T03:27:40Z",
-  "keywords": [
-   "adversarial examples",
-   "alignment problem",
-   "specification gaming"
-  ],
-  "hn": [
-   {
-    "id": "49459279",
-    "story_id": 49454314,
-    "story_title": "The Hugging Face incident and the road ahead",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-08-27",
-    "text": "I am grateful that you asked!       > So you managed to hit upon the exact problem, then slyly appended \"exactly like the hundreds of such algorithms before\". When has an algorithm ever been capable of developing an emergent strategy at this level of sophistication? This ~is~ the alignment problem, "
-   }
-  ]
- },
- {
   "id": "meE5aaRJ0Zs",
   "title": "Canonical ES finds a bug in Qbert (Full)",
   "channel": "Patryk Chrab\u0105szcz",
@@ -8198,6 +8429,32 @@
     "date": "2025-02-23",
     "text": "I really wish I still had the link, but there used to be a website that listed a bunch of times in which machine learning was used (mostly via reinforcement learning) to teach a computer how to play a video game and it ended up using perverse strategies that no human would do. Like exploiting weird "
    },
+   {
+    "id": "49459279",
+    "story_id": 49454314,
+    "story_title": "The Hugging Face incident and the road ahead",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-08-27",
+    "text": "I am grateful that you asked!       > So you managed to hit upon the exact problem, then slyly appended \"exactly like the hundreds of such algorithms before\". When has an algorithm ever been capable of developing an emergent strategy at this level of sophistication? This ~is~ the alignment problem, "
+   }
+  ]
+ },
+ {
+  "id": "ppf3VqpsryU",
+  "title": "Genetic Algorithm Physics Exploiting",
+  "channel": "Gran PC",
+  "channel_url": "https://www.youtube.com/@GranPC",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-08-27T03:27:40Z",
+  "last_seen": "2026-08-27T03:27:40Z",
+  "keywords": [
+   "adversarial examples",
+   "alignment problem",
+   "specification gaming"
+  ],
+  "hn": [
    {
     "id": "49459279",
     "story_id": 49454314,
@@ -8807,6 +9064,40 @@
   ]
  },
  {
+  "id": "Pp9MwZkHiMQ",
+  "title": "Breaking The Creepy AI in Police Cameras",
+  "channel": "Benn Jordan",
+  "channel_url": "https://www.youtube.com/@BennJordan",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2025-09-06T02:12:28Z",
+  "last_seen": "2025-12-15T17:35:11Z",
+  "keywords": [
+   "adversarial examples",
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "45145981",
+    "story_id": 45145965,
+    "story_title": "PlateShapez \u2013 Tool for generating adversarially perturbed license plate overlays",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-09-06",
+    "text": "Background: from this video ( https://www.youtube.com/watch?v=Pp9MwZkHiMQ ) Floxk AI is a startup that apparently runs highly suspicious police data collection services. As a fun bonus, it sells this data to private bidders and retains no liability for any mess-ups. Apparently, it uses a Bluetooth s"
+   },
+   {
+    "id": "46277592",
+    "story_id": 46275328,
+    "story_title": "We put Flock under surveillance: Go make them behave differently [video]",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-12-15",
+    "text": "Same author talked about adversarial license plates that trick these cameras with a sequence of black blocks, discussed here in original form [1]. He is interested in breaking both the plate detection (ideal) and character recognition (good). The examples are pretty cool looking. [1]:  https://youtu"
+   }
+  ]
+ },
+ {
   "id": "cD5Ei8bMmUk",
   "title": "Hacker News Customization (tweeks.io)",
   "channel": "NextByte",
@@ -8890,40 +9181,6 @@
   ]
  },
  {
-  "id": "Pp9MwZkHiMQ",
-  "title": "Breaking The Creepy AI in Police Cameras",
-  "channel": "Benn Jordan",
-  "channel_url": "https://www.youtube.com/@BennJordan",
-  "mentions": 2,
-  "points": 0,
-  "first_seen": "2025-09-06T02:12:28Z",
-  "last_seen": "2025-12-15T17:35:11Z",
-  "keywords": [
-   "adversarial examples",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "45145981",
-    "story_id": 45145965,
-    "story_title": "PlateShapez \u2013 Tool for generating adversarially perturbed license plate overlays",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-09-06",
-    "text": "Background: from this video ( https://www.youtube.com/watch?v=Pp9MwZkHiMQ ) Floxk AI is a startup that apparently runs highly suspicious police data collection services. As a fun bonus, it sells this data to private bidders and retains no liability for any mess-ups. Apparently, it uses a Bluetooth s"
-   },
-   {
-    "id": "46277592",
-    "story_id": 46275328,
-    "story_title": "We put Flock under surveillance: Go make them behave differently [video]",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-12-15",
-    "text": "Same author talked about adversarial license plates that trick these cameras with a sequence of black blocks, discussed here in original form [1]. He is interested in breaking both the plate detection (ideal) and character recognition (good). The examples are pretty cool looking. [1]:  https://youtu"
-   }
-  ]
- },
- {
   "id": "ziUqA7h-kQc",
   "title": "Best of Luke | Upload | Prime Video",
   "channel": "Prime Video",
@@ -8970,32 +9227,6 @@
     "points": 0,
     "date": "2026-04-27",
     "text": "I dug into how software such as LS-DYNA could have been modified. Take for example the EOS_JWL equation at [1] (vendor website, public manual) which is implemented by LS-DYNA. This equation seemingly could be used, alongside other equations implemented within LS-DYNA, to answer questions such as how"
-   }
-  ]
- },
- {
-  "id": "YqgEtpJ8tGI",
-  "title": "hyperconsole cpp",
-  "channel": "BENJAMVN REESMVN",
-  "channel_url": "https://www.youtube.com/@BENJAMVNREESMVN",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-06-14T20:06:36Z",
-  "last_seen": "2026-06-14T20:06:36Z",
-  "keywords": [
-   "adversarial examples",
-   "agent security",
-   "llm security"
-  ],
-  "hn": [
-   {
-    "id": "48532055",
-    "story_id": 48526633,
-    "story_title": "Formal methods and the future of programming",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-06-14",
-    "text": "This is all pre-release but a few highlights: - `continuity` is a `lean4` metaprogramming system that we use all kinds of ways but the real meat is it allows formal specification of codecs and state machines in ways that make security and performance properties proof amenable, the key trick here is "
    }
   ]
  },
@@ -9203,8 +9434,8 @@
   ]
  },
  {
-  "id": "Mp23yQxYm2c",
-  "title": "What is Sigsum and how can I use it for my application? - Rasmus Dahlberg",
+  "id": "Lo0gxBWwwQE",
+  "title": "Verifiable runtime transparency - Fredrik Str\u00f6mberg",
   "channel": "transparency-dev",
   "channel_url": "https://www.youtube.com/@transparency-dev",
   "mentions": 1,
@@ -9227,8 +9458,8 @@
   ]
  },
  {
-  "id": "Lo0gxBWwwQE",
-  "title": "Verifiable runtime transparency - Fredrik Str\u00f6mberg",
+  "id": "Mp23yQxYm2c",
+  "title": "What is Sigsum and how can I use it for my application? - Rasmus Dahlberg",
   "channel": "transparency-dev",
   "channel_url": "https://www.youtube.com/@transparency-dev",
   "mentions": 1,
@@ -9669,8 +9900,8 @@
   ]
  },
  {
-  "id": "YDdKiQNw80c",
-  "title": "Vector Search with LLMs - Computerphile",
+  "id": "JAcwtV_bFp4",
+  "title": "The Hard Problem of Controlling Powerful AI Systems - Computerphile",
   "channel": "Computerphile",
   "channel_url": "https://www.youtube.com/@Computerphile",
   "mentions": 2,
@@ -9739,8 +9970,8 @@
   ]
  },
  {
-  "id": "JAcwtV_bFp4",
-  "title": "The Hard Problem of Controlling Powerful AI Systems - Computerphile",
+  "id": "YDdKiQNw80c",
+  "title": "Vector Search with LLMs - Computerphile",
   "channel": "Computerphile",
   "channel_url": "https://www.youtube.com/@Computerphile",
   "mentions": 2,
@@ -9794,6 +10025,30 @@
     "points": 0,
     "date": "2013-09-10",
     "text": "I would love to see this combined with object extraction to make 3d models from the measurements.  Here's an amazing demo:   http://www.youtube.com/watch?v=Oie1ZXWceqM"
+   }
+  ]
+ },
+ {
+  "id": "DU-HruI7Q30",
+  "title": "RSA Key Extraction via Low-Bandwidth Acoustic Cryptanalysis",
+  "channel": "IACR",
+  "channel_url": "https://www.youtube.com/@TheIACR",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2015-01-31T13:21:43Z",
+  "last_seen": "2015-01-31T13:21:43Z",
+  "keywords": [
+   "model extraction"
+  ],
+  "hn": [
+   {
+    "id": "8976652",
+    "story_id": 8971980,
+    "story_title": "Air-Gapped Computers Can Be Compromised Using EM Side-Channel Attacks",
+    "type": "comment",
+    "points": 0,
+    "date": "2015-01-31",
+    "text": "I prefer this one: \"RSA Key Extraction via Low-Bandwidth Acoustic Cryptanalysis\" \"The attack can extract full 4096-bit RSA decryption keys from laptop computers (of various models), within an hour, using the sound generated by the computer during the decryption of some chosen ciphertexts. We experim"
    }
   ]
  },
@@ -10137,10 +10392,10 @@
   ]
  },
  {
-  "id": "RchMr2B1KuU",
-  "title": "Cryptophone 500 Demo Call",
-  "channel": "CryptoPhone Australia",
-  "channel_url": "https://www.youtube.com/@CryptophoneAustralia",
+  "id": "8TIBtOdioYE",
+  "title": "Live Test of an Encrypted Call on Android phone using Cellcrypt Mobile",
+  "channel": "MobileAppTester",
+  "channel_url": "https://www.youtube.com/@MobileAppTester",
   "mentions": 1,
   "points": 0,
   "first_seen": "2016-07-03T01:20:17Z",
@@ -10161,10 +10416,10 @@
   ]
  },
  {
-  "id": "8TIBtOdioYE",
-  "title": "Live Test of an Encrypted Call on Android phone using Cellcrypt Mobile",
-  "channel": "MobileAppTester",
-  "channel_url": "https://www.youtube.com/@MobileAppTester",
+  "id": "RchMr2B1KuU",
+  "title": "Cryptophone 500 Demo Call",
+  "channel": "CryptoPhone Australia",
+  "channel_url": "https://www.youtube.com/@CryptophoneAustralia",
   "mentions": 1,
   "points": 0,
   "first_seen": "2016-07-03T01:20:17Z",
@@ -10350,6 +10605,30 @@
   ]
  },
  {
+  "id": "JV4BwRxDZi0",
+  "title": "Inside the Robotics Data Gold Rush",
+  "channel": "Andreas Klinger @ PROTOTYPE",
+  "channel_url": "https://www.youtube.com/@prototypecap",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-21T22:54:54Z",
+  "last_seen": "2026-11-21T22:54:54Z",
+  "keywords": [
+   "model stealing"
+  ],
+  "hn": [
+   {
+    "id": "50594455",
+    "story_id": 50591853,
+    "story_title": "Inkling-2-Mini in 5.4 GB Memory",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-21",
+    "text": "Every model is now distillation in a way. The US models are now hiring people do, well do their job and make traces of that available to them. This is a desperation move since: 1) this takes away the advantage they AI labs had (\"distilling humans\" by stealing data, essentially) (or to put it bluntly"
+   }
+  ]
+ },
+ {
   "id": "-y2gKIGFTns",
   "title": "\"Functional unemployment\" nearing 25% in U.S., analysis finds",
   "channel": "CBS News",
@@ -10423,6 +10702,30 @@
   ]
  },
  {
+  "id": "OUE3FSIk46g",
+  "title": "EXPOSED: The Dirty Little Secret of AI (On a 1979 PDP-11)",
+  "channel": "Dave's Garage",
+  "channel_url": "https://www.youtube.com/@DavesGarage",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-04-16T21:52:05Z",
+  "last_seen": "2026-04-16T21:52:05Z",
+  "keywords": [
+   "model stealing"
+  ],
+  "hn": [
+   {
+    "id": "47799974",
+    "story_id": 47721953,
+    "story_title": "AI assistance when contributing to the Linux kernel",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-04-16",
+    "text": "You were provided with the context to educate yourself about what \"uncopyrightable\" means, and indeed most LLM output is >20% nonsense. Data theft of service or piracy from the web and \"AI\" users content are used in the model training sets, and when codified the statistical saliency is significant i"
+   }
+  ]
+ },
+ {
   "id": "YhgYMH6n004",
   "title": "OpenAI Stole Scarlet Johansson's Voice",
   "channel": "LegalEagle",
@@ -10445,30 +10748,6 @@
     "date": "2026-01-10",
     "text": ">    1. I scrape the whole internet onto my disk. This is illegal under theft-of-service laws, and a violation of most sites terms-of-service.  If these spider scapers respected the robot exclusion standard under its intended use-case for search-engines, than getting successfully sued for overt copy"
    },
-   {
-    "id": "47799974",
-    "story_id": 47721953,
-    "story_title": "AI assistance when contributing to the Linux kernel",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-04-16",
-    "text": "You were provided with the context to educate yourself about what \"uncopyrightable\" means, and indeed most LLM output is >20% nonsense. Data theft of service or piracy from the web and \"AI\" users content are used in the model training sets, and when codified the statistical saliency is significant i"
-   }
-  ]
- },
- {
-  "id": "OUE3FSIk46g",
-  "title": "EXPOSED: The Dirty Little Secret of AI (On a 1979 PDP-11)",
-  "channel": "Dave's Garage",
-  "channel_url": "https://www.youtube.com/@DavesGarage",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-04-16T21:52:05Z",
-  "last_seen": "2026-04-16T21:52:05Z",
-  "keywords": [
-   "model stealing"
-  ],
-  "hn": [
    {
     "id": "47799974",
     "story_id": 47721953,
@@ -10834,8 +11113,8 @@
   ]
  },
  {
-  "id": "TTa4BOVG7VA",
-  "title": "LLOOOOMM EMOJIS",
+  "id": "Sn057QrCUm8",
+  "title": "LLOOOOMM Cynthia Solomon Videos",
   "channel": "Don Hopkins",
   "channel_url": "https://www.youtube.com/@a2deh",
   "mentions": 1,
@@ -10863,8 +11142,8 @@
   ]
  },
  {
-  "id": "Sn057QrCUm8",
-  "title": "LLOOOOMM Cynthia Solomon Videos",
+  "id": "TTa4BOVG7VA",
+  "title": "LLOOOOMM EMOJIS",
   "channel": "Don Hopkins",
   "channel_url": "https://www.youtube.com/@a2deh",
   "mentions": 1,
@@ -11495,6 +11774,31 @@
   ]
  },
  {
+  "id": "-exdu4ETscs",
+  "title": "The Sims, Pie Menus, Edith Editing, and SimAntics Visual Programming Demo",
+  "channel": "Don Hopkins",
+  "channel_url": "https://www.youtube.com/@a2deh",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-01-24T15:53:00Z",
+  "last_seen": "2026-01-24T15:53:00Z",
+  "keywords": [
+   "ai security",
+   "llm security"
+  ],
+  "hn": [
+   {
+    "id": "46744594",
+    "story_id": 46734302,
+    "story_title": "Gas Town's agent patterns, design bottlenecks, and vibecoding at scale",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-01-24",
+    "text": "I appreciate your earnest Harumph, kind cross-armed sir! I take it you never played The Sims? The simulation madness ship sailed 26 years ago, and made well over $5 billion in revenue for Maxis/EA (as of 2019), and that's if you don't even count SimCity that shipped in 1986! ;) The Sims Franchise Ha"
+   }
+  ]
+ },
+ {
   "id": "zC52jE60KjY",
   "title": "The Sims Steering Committee - June 4 1998",
   "channel": "Don Hopkins",
@@ -11541,36 +11845,11 @@
   ]
  },
  {
-  "id": "-exdu4ETscs",
-  "title": "The Sims, Pie Menus, Edith Editing, and SimAntics Visual Programming Demo",
-  "channel": "Don Hopkins",
-  "channel_url": "https://www.youtube.com/@a2deh",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-01-24T15:53:00Z",
-  "last_seen": "2026-01-24T15:53:00Z",
-  "keywords": [
-   "ai security",
-   "llm security"
-  ],
-  "hn": [
-   {
-    "id": "46744594",
-    "story_id": 46734302,
-    "story_title": "Gas Town's agent patterns, design bottlenecks, and vibecoding at scale",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-01-24",
-    "text": "I appreciate your earnest Harumph, kind cross-armed sir! I take it you never played The Sims? The simulation madness ship sailed 26 years ago, and made well over $5 billion in revenue for Maxis/EA (as of 2019), and that's if you don't even count SimCity that shipped in 1986! ;) The Sims Franchise Ha"
-   }
-  ]
- },
- {
   "id": "1sd26pWhfmg",
   "title": "Nicholas Carlini - Black-hat LLMs | [un]prompted 2026",
   "channel": "unprompted",
   "channel_url": "https://www.youtube.com/@un_prompted",
-  "mentions": 14,
+  "mentions": 7,
   "points": 31,
   "first_seen": "2026-03-28T09:18:50Z",
   "last_seen": "2026-09-28T13:34:56Z",
@@ -11601,15 +11880,6 @@
     "text": ""
    },
    {
-    "id": "47605205",
-    "story_id": 47597119,
-    "story_title": "Claude wrote a full FreeBSD remote kernel RCE with root shell",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-04-01",
-    "text": "This very question was asked to Nicholas Carlini from Anthropic at this talk:  https://www.youtube.com/watch?v=1sd26pWhfmg  The answer is complex, worth watching the video. But mainly, they don't know where to place the line. Defenders need tools, as good as attackers. Attackers will jailbreak model"
-   },
-   {
     "id": "47610545",
     "story_id": 47609294,
     "story_title": "The Claude Code Leak",
@@ -11619,13 +11889,71 @@
     "text": "Intrinsically simple and straight forward problems are easier to secure even with mediocre or bad code. They've already shown that Opus 4.6 can find and report on very sophisticated security issues[0] so I'm not sure that analysis (and perhaps especially security analysis) is the biggest issue with "
    },
    {
-    "id": "47626709",
-    "story_id": 47617376,
-    "story_title": "OpenAI Acquires TBPN",
+    "id": "47732549",
+    "story_id": 47732020,
+    "story_title": "Small models also found the vulnerabilities that Mythos found",
     "type": "comment",
     "points": 0,
-    "date": "2026-04-03",
-    "text": "What I found is that the \"For You\" algorithm on X was better than I thought. Yes, it starts off as terrible, and remains terrible without very careful steering. I'm treating X as read-only and not interacting. But after liking a few posts by Amanda Askell, Simon Willison, Ethan Mollick, Boris Cherny"
+    "date": "2026-04-11",
+    "text": "The technique Anthropic uses was demonstrated by Nicholas Carlini in a talk he gave 2 weeks ago and it's very simple, when asking LLMs to review code, ask them to focus its review on one file in a single session. Here is the video with the timestamp (watch through to ~5:30, they show two different w"
+   },
+   {
+    "id": "47758283",
+    "story_id": 47758283,
+    "story_title": "Nicholas Carlini \u2013 Black-hat LLMs \u2013 [un]prompted 2026",
+    "type": "story",
+    "points": 2,
+    "date": "2026-04-13",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "5cWck_xcH64",
+  "title": "Defcon 20 - Dan Tentler - Drinking from the caffeine firehose we know as shodan",
+  "channel": "vissago",
+  "channel_url": "https://www.youtube.com/@vissago",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-14T11:01:44Z",
+  "last_seen": "2026-11-14T11:01:44Z",
+  "keywords": [
+   "llm security"
+  ],
+  "hn": [
+   {
+    "id": "50495998",
+    "story_id": 50474959,
+    "story_title": "Reverse engineering my Coway air purifier to ditch the cloud",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-14",
+    "text": "> The most fascinating part of this wave of LLM reverse engineering is seeing how many weird and poor choices were lying in plain sight. \"The S in IoT stands for security\" has been a joke for 20 years now. It's  always  been in plain sight. There's a whole search engine dedicated to it:  https://www"
+   }
+  ]
+ },
+ {
+  "id": "YqgEtpJ8tGI",
+  "title": "hyperconsole cpp",
+  "channel": "BENJAMVN REESMVN",
+  "channel_url": "https://www.youtube.com/@BENJAMVNREESMVN",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-06-14T20:06:36Z",
+  "last_seen": "2026-06-14T20:06:36Z",
+  "keywords": [
+   "agent security",
+   "llm security"
+  ],
+  "hn": [
+   {
+    "id": "48532055",
+    "story_id": 48526633,
+    "story_title": "Formal methods and the future of programming",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-06-14",
+    "text": "This is all pre-release but a few highlights: - `continuity` is a `lean4` metaprogramming system that we use all kinds of ways but the real meat is it allows formal specification of codecs and state machines in ways that make security and performance properties proof amenable, the key trick here is "
    }
   ]
  },
@@ -11651,6 +11979,31 @@
     "points": 0,
     "date": "2026-01-19",
     "text": "A few days ago  https://news.ycombinator.com/item?id=46629682  while reading through all that I started thinking...      https://youtu.be/97NqTHOuXK8  For some devices, you may need a BLE-connected smart phone or even a Jet$on Thor to run LLMs and World/Physics Model API servers, but at the other en"
+   }
+  ]
+ },
+ {
+  "id": "5jijlWkozh8",
+  "title": "Beyond the LLM Top 10: Putting AI security into practice - Scott Clinton",
+  "channel": "CyberRisk TV",
+  "channel_url": "https://www.youtube.com/@cyberrisktv",
+  "mentions": 1,
+  "points": 1,
+  "first_seen": "2026-11-18T17:14:34Z",
+  "last_seen": "2026-11-18T17:14:34Z",
+  "keywords": [
+   "ai security",
+   "llm security"
+  ],
+  "hn": [
+   {
+    "id": "50548992",
+    "story_id": 50548992,
+    "story_title": "Beyond the LLM Top: Putting AI security into practice [video]",
+    "type": "story",
+    "points": 1,
+    "date": "2026-11-18",
+    "text": ""
    }
   ]
  },
@@ -11764,10 +12117,10 @@
   "title": "Arpanet Bullshit",
   "channel": "Don Hopkins",
   "channel_url": "https://www.youtube.com/@a2deh",
-  "mentions": 8,
+  "mentions": 9,
   "points": 0,
   "first_seen": "2017-01-30T08:37:48Z",
-  "last_seen": "2025-01-20T19:11:20Z",
+  "last_seen": "2026-11-30T13:29:45Z",
   "keywords": [
    "agent security",
    "ai hacking",
@@ -11939,6 +12292,102 @@
   ]
  },
  {
+  "id": "BRvj8PykSc4",
+  "title": "\"Keeping Time in Real Systems\" by Kavya Joshi",
+  "channel": "Strange Loop Conference",
+  "channel_url": "https://www.youtube.com/@StrangeLoopConf",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2018-01-01T20:01:35Z",
+  "last_seen": "2018-01-01T20:01:35Z",
+  "keywords": [
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "16047724",
+    "story_id": 16045859,
+    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+    "type": "comment",
+    "points": 0,
+    "date": "2018-01-01",
+    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
+   }
+  ]
+ },
+ {
+  "id": "65crLKNQR0E",
+  "title": "The Flash Games Postmortem",
+  "channel": "GDC Festival of Gaming",
+  "channel_url": "https://www.youtube.com/@GDCFestivalofGaming",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2018-01-01T20:01:35Z",
+  "last_seen": "2018-01-01T20:01:35Z",
+  "keywords": [
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "16047724",
+    "story_id": 16045859,
+    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+    "type": "comment",
+    "points": 0,
+    "date": "2018-01-01",
+    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
+   }
+  ]
+ },
+ {
+  "id": "2Cm3N4Yi3b0",
+  "title": "\"To Serve The People: Public Interest Technologists\" by Matt Mitchell",
+  "channel": "Strange Loop Conference",
+  "channel_url": "https://www.youtube.com/@StrangeLoopConf",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2018-01-01T20:01:35Z",
+  "last_seen": "2018-01-01T20:01:35Z",
+  "keywords": [
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "16047724",
+    "story_id": 16045859,
+    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+    "type": "comment",
+    "points": 0,
+    "date": "2018-01-01",
+    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
+   }
+  ]
+ },
+ {
+  "id": "sHolirTf9CI",
+  "title": "Siege Battle AI in Total War: Warhammer",
+  "channel": "GDC Festival of Gaming",
+  "channel_url": "https://www.youtube.com/@GDCFestivalofGaming",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2018-01-01T20:01:35Z",
+  "last_seen": "2018-01-01T20:01:35Z",
+  "keywords": [
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "16047724",
+    "story_id": 16045859,
+    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+    "type": "comment",
+    "points": 0,
+    "date": "2018-01-01",
+    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
+   }
+  ]
+ },
+ {
   "id": "oIikwmeGVYY",
   "title": "\"Level Up Your Concurrency Skills With Rust\" by David Sullins",
   "channel": "Strange Loop Conference",
@@ -11987,106 +12436,10 @@
   ]
  },
  {
-  "id": "BRvj8PykSc4",
-  "title": "\"Keeping Time in Real Systems\" by Kavya Joshi",
-  "channel": "Strange Loop Conference",
-  "channel_url": "https://www.youtube.com/@StrangeLoopConf",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2018-01-01T20:01:35Z",
-  "last_seen": "2018-01-01T20:01:35Z",
-  "keywords": [
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "16047724",
-    "story_id": 16045859,
-    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-    "type": "comment",
-    "points": 0,
-    "date": "2018-01-01",
-    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
-   }
-  ]
- },
- {
-  "id": "sHolirTf9CI",
-  "title": "Siege Battle AI in Total War: Warhammer",
-  "channel": "GDC Festival of Gaming",
-  "channel_url": "https://www.youtube.com/@GDCFestivalofGaming",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2018-01-01T20:01:35Z",
-  "last_seen": "2018-01-01T20:01:35Z",
-  "keywords": [
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "16047724",
-    "story_id": 16045859,
-    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-    "type": "comment",
-    "points": 0,
-    "date": "2018-01-01",
-    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
-   }
-  ]
- },
- {
-  "id": "65crLKNQR0E",
-  "title": "The Flash Games Postmortem",
-  "channel": "GDC Festival of Gaming",
-  "channel_url": "https://www.youtube.com/@GDCFestivalofGaming",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2018-01-01T20:01:35Z",
-  "last_seen": "2018-01-01T20:01:35Z",
-  "keywords": [
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "16047724",
-    "story_id": 16045859,
-    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-    "type": "comment",
-    "points": 0,
-    "date": "2018-01-01",
-    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
-   }
-  ]
- },
- {
   "id": "VscdPA6sUkc",
   "title": "'Diablo':  A Classic Game Postmortem",
   "channel": "GDC Festival of Gaming",
   "channel_url": "https://www.youtube.com/@GDCFestivalofGaming",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2018-01-01T20:01:35Z",
-  "last_seen": "2018-01-01T20:01:35Z",
-  "keywords": [
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "16047724",
-    "story_id": 16045859,
-    "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-    "type": "comment",
-    "points": 0,
-    "date": "2018-01-01",
-    "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper M"
-   }
-  ]
- },
- {
-  "id": "2Cm3N4Yi3b0",
-  "title": "\"To Serve The People: Public Interest Technologists\" by Matt Mitchell",
-  "channel": "Strange Loop Conference",
-  "channel_url": "https://www.youtube.com/@StrangeLoopConf",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-01-01T20:01:35Z",
@@ -12355,8 +12708,8 @@
   ]
  },
  {
-  "id": "SNx42ajNnug",
-  "title": "Track your risk to OSS hackers",
+  "id": "_AIQ75fdetM",
+  "title": "Haiphen VS Code IDE plugin",
   "channel": "Haiphen",
   "channel_url": "https://www.youtube.com/@haiphen9143",
   "mentions": 1,
@@ -12381,8 +12734,8 @@
   ]
  },
  {
-  "id": "_AIQ75fdetM",
-  "title": "Haiphen VS Code IDE plugin",
+  "id": "SNx42ajNnug",
+  "title": "Track your risk to OSS hackers",
   "channel": "Haiphen",
   "channel_url": "https://www.youtube.com/@haiphen9143",
   "mentions": 1,
@@ -12489,31 +12842,6 @@
   ]
  },
  {
-  "id": "ZTdfnUDMO9k",
-  "title": "Introducing: Kando",
-  "channel": "Simon Schneegans",
-  "channel_url": "https://www.youtube.com/@simonschneegans",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-11-28T12:56:29Z",
-  "last_seen": "2023-11-28T12:56:29Z",
-  "keywords": [
-   "ai control problem",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "38445174",
-    "story_id": 38440607,
-    "story_title": "Red Hat Enterprise Linux 10 Plans for Wayland and Xorg Server",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-11-28",
-    "text": "I love your dedication to customizing your own environment! I'm frustrated that Wayland doesn't support all the good ideas (and avoid all the bad ideas) of X-Windows or NeWS, and doesn't even have a built-in extension language like emacs and web browsers do. (What were they even thinking, not making"
-   }
-  ]
- },
- {
   "id": "BGXtckqhEIk",
   "title": "Fly-Pie 10: A new Clipboard Menu, proper touch support & much more!",
   "channel": "Simon Schneegans",
@@ -12541,6 +12869,31 @@
  {
   "id": "sRT3O9-H5Xs",
   "title": "Fly-Pie 7: GNOME Shell 40+ and a new WYSIWYG Menu Editor!",
+  "channel": "Simon Schneegans",
+  "channel_url": "https://www.youtube.com/@simonschneegans",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-11-28T12:56:29Z",
+  "last_seen": "2023-11-28T12:56:29Z",
+  "keywords": [
+   "ai control problem",
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "38445174",
+    "story_id": 38440607,
+    "story_title": "Red Hat Enterprise Linux 10 Plans for Wayland and Xorg Server",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-11-28",
+    "text": "I love your dedication to customizing your own environment! I'm frustrated that Wayland doesn't support all the good ideas (and avoid all the bad ideas) of X-Windows or NeWS, and doesn't even have a built-in extension language like emacs and web browsers do. (What were they even thinking, not making"
+   }
+  ]
+ },
+ {
+  "id": "ZTdfnUDMO9k",
+  "title": "Introducing: Kando",
   "channel": "Simon Schneegans",
   "channel_url": "https://www.youtube.com/@simonschneegans",
   "mentions": 1,
@@ -12771,10 +13124,10 @@
   "title": "Sci-Fi Short Film \u201cSlaughterbots\u201d | DUST",
   "channel": "DUST",
   "channel_url": "https://www.youtube.com/@watchdust",
-  "mentions": 5,
+  "mentions": 6,
   "points": 0,
   "first_seen": "2023-02-14T15:32:47Z",
-  "last_seen": "2026-07-20T20:21:24Z",
+  "last_seen": "2026-12-04T18:46:26Z",
   "keywords": [
    "agent security",
    "ai act",
@@ -12783,7 +13136,8 @@
    "ai risk",
    "ai security",
    "llm attack",
-   "sleeper agents"
+   "sleeper agents",
+   "stuart russell"
   ],
   "hn": [
    {
@@ -12934,10 +13288,10 @@
   ]
  },
  {
-  "id": "evhkvGBljWI",
-  "title": "Intel Raptor Lake & Xeon Issues, AMD Zen 5, RDNA 4, Nvidia AI | Server Engineer | Broken Silicon 271",
-  "channel": "Moore's Law Is Dead",
-  "channel_url": "https://www.youtube.com/@MooresLawIsDead",
+  "id": "7HxkLlmh4EY",
+  "title": "Suspicious AMD Ryzen Security Flaws, We\u2019re Calling BS",
+  "channel": "Hardware Unboxed",
+  "channel_url": "https://www.youtube.com/@Hardwareunboxed",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-08-26T19:41:04Z",
@@ -12959,10 +13313,10 @@
   ]
  },
  {
-  "id": "7HxkLlmh4EY",
-  "title": "Suspicious AMD Ryzen Security Flaws, We\u2019re Calling BS",
-  "channel": "Hardware Unboxed",
-  "channel_url": "https://www.youtube.com/@Hardwareunboxed",
+  "id": "evhkvGBljWI",
+  "title": "Intel Raptor Lake & Xeon Issues, AMD Zen 5, RDNA 4, Nvidia AI | Server Engineer | Broken Silicon 271",
+  "channel": "Moore's Law Is Dead",
+  "channel_url": "https://www.youtube.com/@MooresLawIsDead",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-08-26T19:41:04Z",
@@ -13114,6 +13468,31 @@
   ]
  },
  {
+  "id": "dgrNeyuwA8k",
+  "title": "James Gosling -  Sun Microsystems - Bringing Behavior to the Internet - 1995-12-1",
+  "channel": "Don Hopkins",
+  "channel_url": "https://www.youtube.com/@a2deh",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2024-02-04T17:13:13Z",
+  "last_seen": "2024-02-04T17:13:13Z",
+  "keywords": [
+   "agent security",
+   "ai security"
+  ],
+  "hn": [
+   {
+    "id": "39252103",
+    "story_id": 39173528,
+    "story_title": "41 Years in UX: A Career Retrospective",
+    "type": "comment",
+    "points": 0,
+    "date": "2024-02-04",
+    "text": ">The background is that Terry Winograd, a professor of Human-Computer Interaction at Stanford University in Silicon Valley, had invited me to lecture on some of my work in 1998. After my talk, Terry invited me to tour his lab and meet some of his graduate students. One of the Ph.D. students was a br"
+   }
+  ]
+ },
+ {
   "id": "nsxoZXaYJSk",
   "title": "Will Wright  - Maxis -  Interfacing to Microworlds  - 1996-4-26",
   "channel": "Don Hopkins",
@@ -13145,31 +13524,6 @@
     "points": 0,
     "date": "2025-02-16",
     "text": "Thank you! Here's some more stuff: I attended this talk by Will Wright in 1996 at Stanford, and went to work on him at Maxis soon thereafter. Years later looking back and watching this after working on and shipping the game he demonstrated for the first time in public in this talk, I was surprised b"
-   }
-  ]
- },
- {
-  "id": "dgrNeyuwA8k",
-  "title": "James Gosling -  Sun Microsystems - Bringing Behavior to the Internet - 1995-12-1",
-  "channel": "Don Hopkins",
-  "channel_url": "https://www.youtube.com/@a2deh",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2024-02-04T17:13:13Z",
-  "last_seen": "2024-02-04T17:13:13Z",
-  "keywords": [
-   "agent security",
-   "ai security"
-  ],
-  "hn": [
-   {
-    "id": "39252103",
-    "story_id": 39173528,
-    "story_title": "41 Years in UX: A Career Retrospective",
-    "type": "comment",
-    "points": 0,
-    "date": "2024-02-04",
-    "text": ">The background is that Terry Winograd, a professor of Human-Computer Interaction at Stanford University in Silicon Valley, had invited me to lecture on some of my work in 1998. After my talk, Terry invited me to tour his lab and meet some of his graduate students. One of the Ph.D. students was a br"
    }
   ]
  },
@@ -13348,10 +13702,10 @@
   ]
  },
  {
-  "id": "IuaNw8Tpn7Q",
-  "title": "Windows Utility in 2025",
-  "channel": "Chris Titus Tech",
-  "channel_url": "https://www.youtube.com/@ChrisTitusTech",
+  "id": "i43BZyJ4azc",
+  "title": "Download this Utility NOW!",
+  "channel": "JayzTwoCents",
+  "channel_url": "https://www.youtube.com/@Jayztwocents",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-09-20T11:07:00Z",
@@ -13372,10 +13726,10 @@
   ]
  },
  {
-  "id": "i43BZyJ4azc",
-  "title": "Download this Utility NOW!",
-  "channel": "JayzTwoCents",
-  "channel_url": "https://www.youtube.com/@Jayztwocents",
+  "id": "IuaNw8Tpn7Q",
+  "title": "Windows Utility in 2025",
+  "channel": "Chris Titus Tech",
+  "channel_url": "https://www.youtube.com/@ChrisTitusTech",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-09-20T11:07:00Z",
@@ -14352,25 +14706,15 @@
   "title": "Heather Adkins &  Four Flynn - Evaluating Threats & Automating Defense at Google | [un]prompted 2026",
   "channel": "unprompted",
   "channel_url": "https://www.youtube.com/@un_prompted",
-  "mentions": 2,
+  "mentions": 1,
   "points": 0,
-  "first_seen": "2026-04-07T23:11:10Z",
+  "first_seen": "2026-07-27T13:46:59Z",
   "last_seen": "2026-07-27T13:46:59Z",
   "keywords": [
    "agent security",
-   "ai security",
-   "carlini"
+   "ai security"
   ],
   "hn": [
-   {
-    "id": "47682507",
-    "story_id": 47679121,
-    "story_title": "Project Glasswing: Securing critical software for the AI era",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-04-07",
-    "text": "I would suggest watching Nicholas Carlini's talk and Heather Adkins and Four Flynn's talks from unprompted:  https://youtu.be/1sd26pWhfmg?si=onOai_ocxkZeNWP0   https://youtu.be/B_7RpP90rUk?si=HkRBhw95DbbKX9lL  My takeaway is that fuzzing is not just complementary, it also gives a stronger AI a start"
-   },
    {
     "id": "49069653",
     "story_id": 49033114,
@@ -14530,10 +14874,10 @@
   ]
  },
  {
-  "id": "7prUFflX0_E",
-  "title": "Otto Klemperer: Prelude to Richard Wagner's Lohengrin",
-  "channel": "primobaritono",
-  "channel_url": "https://www.youtube.com/@primobaritono",
+  "id": "2KYRdRnnBYw",
+  "title": "Hilary Hahn-Bach partita N\u00b03 prelude",
+  "channel": "opheliackirsche13",
+  "channel_url": "https://www.youtube.com/@opheliackirsche13",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-01-16T14:23:21Z",
@@ -14554,10 +14898,10 @@
   ]
  },
  {
-  "id": "2KYRdRnnBYw",
-  "title": "Hilary Hahn-Bach partita N\u00b03 prelude",
-  "channel": "opheliackirsche13",
-  "channel_url": "https://www.youtube.com/@opheliackirsche13",
+  "id": "7prUFflX0_E",
+  "title": "Otto Klemperer: Prelude to Richard Wagner's Lohengrin",
+  "channel": "primobaritono",
+  "channel_url": "https://www.youtube.com/@primobaritono",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-01-16T14:23:21Z",
@@ -15371,54 +15715,6 @@
   ]
  },
  {
-  "id": "iBpqJF5LXX4",
-  "title": "SpongeBob sings Money Machine by 100 gecs feat. Homer Simpson",
-  "channel": "The Frog101 Archive",
-  "channel_url": "https://www.youtube.com/@Frog101_Real",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2020-11-02T16:11:09Z",
-  "last_seen": "2020-11-02T16:11:09Z",
-  "keywords": [
-   "deepfake"
-  ],
-  "hn": [
-   {
-    "id": "24969631",
-    "story_id": 24968197,
-    "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-11-02",
-    "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is enti"
-   }
-  ]
- },
- {
-  "id": "3qR8I5zlMHs",
-  "title": "Mister Rogers Sings What a Wonderful World (autotune)",
-  "channel": "roymakesmusic",
-  "channel_url": "https://www.youtube.com/@roymakesmusic",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2020-11-02T16:11:09Z",
-  "last_seen": "2020-11-02T16:11:09Z",
-  "keywords": [
-   "deepfake"
-  ],
-  "hn": [
-   {
-    "id": "24969631",
-    "story_id": 24968197,
-    "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-11-02",
-    "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is enti"
-   }
-  ]
- },
- {
   "id": "mS0v2zbjtTg",
   "title": "My Little Pony except it's Mitch McConnell",
   "channel": "Adam is cool and stuff",
@@ -15443,10 +15739,58 @@
   ]
  },
  {
+  "id": "iBpqJF5LXX4",
+  "title": "SpongeBob sings Money Machine by 100 gecs feat. Homer Simpson",
+  "channel": "The Frog101 Archive",
+  "channel_url": "https://www.youtube.com/@Frog101_Real",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2020-11-02T16:11:09Z",
+  "last_seen": "2020-11-02T16:11:09Z",
+  "keywords": [
+   "deepfake"
+  ],
+  "hn": [
+   {
+    "id": "24969631",
+    "story_id": 24968197,
+    "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-11-02",
+    "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is enti"
+   }
+  ]
+ },
+ {
   "id": "LCKcrSrPYcw",
   "title": "MMD Adobe Flash Player Is Shut Down? (Vo.Codes)",
   "channel": "Cahaya Mahardika",
   "channel_url": "https://www.youtube.com/@CahayaMahardika16",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2020-11-02T16:11:09Z",
+  "last_seen": "2020-11-02T16:11:09Z",
+  "keywords": [
+   "deepfake"
+  ],
+  "hn": [
+   {
+    "id": "24969631",
+    "story_id": 24968197,
+    "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-11-02",
+    "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is enti"
+   }
+  ]
+ },
+ {
+  "id": "3qR8I5zlMHs",
+  "title": "Mister Rogers Sings What a Wonderful World (autotune)",
+  "channel": "roymakesmusic",
+  "channel_url": "https://www.youtube.com/@roymakesmusic",
   "mentions": 1,
   "points": 0,
   "first_seen": "2020-11-02T16:11:09Z",
@@ -16251,6 +16595,30 @@
   ]
  },
  {
+  "id": "krAU3C9jhj8",
+  "title": "Jay Pharoah Killing With Impressions on Steve Harvey - Chris Rock, Eddie Murphy and Kevin Hart",
+  "channel": "brianmonarch",
+  "channel_url": "https://www.youtube.com/@brianmonarchcomedy",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2021-07-27T14:10:06Z",
+  "last_seen": "2021-07-27T14:10:06Z",
+  "keywords": [
+   "deepfake"
+  ],
+  "hn": [
+   {
+    "id": "27972655",
+    "story_id": 27971421,
+    "story_title": "Lucasfilm hires YouTuber who specializes in deepfaking big-budget movies",
+    "type": "comment",
+    "points": 0,
+    "date": "2021-07-27",
+    "text": "The worst thing a lot of these deepfake folks do with movie clips is hire impersonators to try to make it more realistic.  The problem is that a) the impersonator is usually off a bit in timing or character and b) the soundstage is nothing like the rest of the movie, it just sounds like cuts to a po"
+   }
+  ]
+ },
+ {
   "id": "A8TmqvTVQFQ",
   "title": "Tom Cruise is Iron Man [DeepFake]",
   "channel": "Shamook",
@@ -16277,30 +16645,6 @@
  {
   "id": "ybasoc6LxIU",
   "title": "Who Has The BEST Denzel Washington Impression?  Vote In Comments",
-  "channel": "brianmonarch",
-  "channel_url": "https://www.youtube.com/@brianmonarchcomedy",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2021-07-27T14:10:06Z",
-  "last_seen": "2021-07-27T14:10:06Z",
-  "keywords": [
-   "deepfake"
-  ],
-  "hn": [
-   {
-    "id": "27972655",
-    "story_id": 27971421,
-    "story_title": "Lucasfilm hires YouTuber who specializes in deepfaking big-budget movies",
-    "type": "comment",
-    "points": 0,
-    "date": "2021-07-27",
-    "text": "The worst thing a lot of these deepfake folks do with movie clips is hire impersonators to try to make it more realistic.  The problem is that a) the impersonator is usually off a bit in timing or character and b) the soundstage is nothing like the rest of the movie, it just sounds like cuts to a po"
-   }
-  ]
- },
- {
-  "id": "krAU3C9jhj8",
-  "title": "Jay Pharoah Killing With Impressions on Steve Harvey - Chris Rock, Eddie Murphy and Kevin Hart",
   "channel": "brianmonarch",
   "channel_url": "https://www.youtube.com/@brianmonarchcomedy",
   "mentions": 1,
@@ -17016,8 +17360,8 @@
   ]
  },
  {
-  "id": "9Nu5tUl2zQw",
-  "title": "DreamBooth for Automatic 1111 - Super Easy AI MODEL TRAINING!",
+  "id": "kJEHJXiwGVU",
+  "title": "I faked JENNIFER LAWRENCE to educate you - Stable Diffusion Inpaint Tutorial",
   "channel": "Olivio Sarikas",
   "channel_url": "https://www.youtube.com/@OlivioSarikas",
   "mentions": 1,
@@ -17040,8 +17384,8 @@
   ]
  },
  {
-  "id": "kJEHJXiwGVU",
-  "title": "I faked JENNIFER LAWRENCE to educate you - Stable Diffusion Inpaint Tutorial",
+  "id": "9Nu5tUl2zQw",
+  "title": "DreamBooth for Automatic 1111 - Super Easy AI MODEL TRAINING!",
   "channel": "Olivio Sarikas",
   "channel_url": "https://www.youtube.com/@OlivioSarikas",
   "mentions": 1,
@@ -17732,10 +18076,10 @@
   ]
  },
  {
-  "id": "TkxMjfYOE-g",
-  "title": "Big Gigantic - live 2016 HD",
-  "channel": "Alexander McYates",
-  "channel_url": "https://www.youtube.com/@McYates24",
+  "id": "vwf2uvWlL_c",
+  "title": "Daft Punk - Harder Better Faster Stronger (Lorenz Rhode talkbox cover)",
+  "channel": "Lorenz Rhode",
+  "channel_url": "https://www.youtube.com/@LorenzRhode",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-08-27T13:16:53Z",
@@ -17756,10 +18100,10 @@
   ]
  },
  {
-  "id": "wmCFPjwlxIU",
-  "title": "Gallago - Lost Signal (Live Version)",
-  "channel": "Anjunadeep",
-  "channel_url": "https://www.youtube.com/@anjunadeep",
+  "id": "TkxMjfYOE-g",
+  "title": "Big Gigantic - live 2016 HD",
+  "channel": "Alexander McYates",
+  "channel_url": "https://www.youtube.com/@McYates24",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-08-27T13:16:53Z",
@@ -17804,10 +18148,10 @@
   ]
  },
  {
-  "id": "vwf2uvWlL_c",
-  "title": "Daft Punk - Harder Better Faster Stronger (Lorenz Rhode talkbox cover)",
-  "channel": "Lorenz Rhode",
-  "channel_url": "https://www.youtube.com/@LorenzRhode",
+  "id": "wmCFPjwlxIU",
+  "title": "Gallago - Lost Signal (Live Version)",
+  "channel": "Anjunadeep",
+  "channel_url": "https://www.youtube.com/@anjunadeep",
   "mentions": 1,
   "points": 0,
   "first_seen": "2018-08-27T13:16:53Z",
@@ -17901,32 +18245,6 @@
   ]
  },
  {
-  "id": "RVT5i4nhIGs",
-  "title": "Flywheel Trebuchet",
-  "channel": "Tom Stanton",
-  "channel_url": "https://www.youtube.com/@TomStantonEngineering",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2020-12-09T02:53:09Z",
-  "last_seen": "2020-12-09T02:53:09Z",
-  "keywords": [
-   "ai hacking",
-   "ai regulation",
-   "ai risk"
-  ],
-  "hn": [
-   {
-    "id": "25354765",
-    "story_id": 25314106,
-    "story_title": "Exotic Programming Ideas",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-12-09",
-    "text": "> \" If it's not too much to ask, can you better explain me your reasons? Is $500 a large amount of money for your budget? \" BitCoin has no associations in my mind except distasteful scams, hustle and the seedier side of life. The  feeling  is that you're trying to convince me to buy into Amway or an"
-   }
-  ]
- },
- {
   "id": "8wZ1v4PIsYI",
   "title": "How the pantorouter works",
   "channel": "MatthiasWandel",
@@ -17953,10 +18271,36 @@
   ]
  },
  {
-  "id": "g4Gh_IcK8UM",
-  "title": "Old Glory Insurance - SNL",
-  "channel": "Saturday Night Live",
-  "channel_url": "https://www.youtube.com/@SaturdayNightLive",
+  "id": "RVT5i4nhIGs",
+  "title": "Flywheel Trebuchet",
+  "channel": "Tom Stanton",
+  "channel_url": "https://www.youtube.com/@TomStantonEngineering",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2020-12-09T02:53:09Z",
+  "last_seen": "2020-12-09T02:53:09Z",
+  "keywords": [
+   "ai hacking",
+   "ai regulation",
+   "ai risk"
+  ],
+  "hn": [
+   {
+    "id": "25354765",
+    "story_id": 25314106,
+    "story_title": "Exotic Programming Ideas",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-12-09",
+    "text": "> \" If it's not too much to ask, can you better explain me your reasons? Is $500 a large amount of money for your budget? \" BitCoin has no associations in my mind except distasteful scams, hustle and the seedier side of life. The  feeling  is that you're trying to convince me to buy into Amway or an"
+   }
+  ]
+ },
+ {
+  "id": "NXsUetUzXlg",
+  "title": "Servitude",
+  "channel": "Don Hopkins",
+  "channel_url": "https://www.youtube.com/@a2deh",
   "mentions": 1,
   "points": 0,
   "first_seen": "2020-06-16T22:38:45Z",
@@ -17977,10 +18321,10 @@
   ]
  },
  {
-  "id": "NXsUetUzXlg",
-  "title": "Servitude",
-  "channel": "Don Hopkins",
-  "channel_url": "https://www.youtube.com/@a2deh",
+  "id": "g4Gh_IcK8UM",
+  "title": "Old Glory Insurance - SNL",
+  "channel": "Saturday Night Live",
+  "channel_url": "https://www.youtube.com/@SaturdayNightLive",
   "mentions": 1,
   "points": 0,
   "first_seen": "2020-06-16T22:38:45Z",
@@ -18073,10 +18417,10 @@
   ]
  },
  {
-  "id": "Jycdks836bY",
-  "title": "Made for Work",
-  "channel": "Agility",
-  "channel_url": "https://www.youtube.com/@AgilityRobotics",
+  "id": "tF4DML7FIWk",
+  "title": "Atlas | Partners in Parkour",
+  "channel": "Boston Dynamics",
+  "channel_url": "https://www.youtube.com/@BostonDynamics",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-12-16T04:42:07Z",
@@ -18097,10 +18441,10 @@
   ]
  },
  {
-  "id": "tF4DML7FIWk",
-  "title": "Atlas | Partners in Parkour",
-  "channel": "Boston Dynamics",
-  "channel_url": "https://www.youtube.com/@BostonDynamics",
+  "id": "Jycdks836bY",
+  "title": "Made for Work",
+  "channel": "Agility",
+  "channel_url": "https://www.youtube.com/@AgilityRobotics",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-12-16T04:42:07Z",
@@ -19132,8 +19476,8 @@
   ]
  },
  {
-  "id": "nvGzCSor8Is",
-  "title": "This will change the way you watch Youtube!",
+  "id": "MSvUjJ09Mp8",
+  "title": "Audio Canvas - AI Jingle Maker, inspired by Canva & Figma, but for audio jingles.",
   "channel": "cmf",
   "channel_url": "https://www.youtube.com/@callmefred",
   "mentions": 1,
@@ -19156,8 +19500,8 @@
   ]
  },
  {
-  "id": "MSvUjJ09Mp8",
-  "title": "Audio Canvas - AI Jingle Maker, inspired by Canva & Figma, but for audio jingles.",
+  "id": "nvGzCSor8Is",
+  "title": "This will change the way you watch Youtube!",
   "channel": "cmf",
   "channel_url": "https://www.youtube.com/@callmefred",
   "mentions": 1,
@@ -20171,38 +20515,14 @@
   ]
  },
  {
-  "id": "FLcrvMfHUJM",
-  "title": "MIT Explains the 12 Possible Endings for AI",
-  "channel": "Species | Documenting AGI",
-  "channel_url": "https://www.youtube.com/@AISpecies",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-11-06T22:56:54Z",
-  "last_seen": "2026-11-06T22:56:54Z",
-  "keywords": [
-   "ai risk"
-  ],
-  "hn": [
-   {
-    "id": "50399623",
-    "story_id": 50395877,
-    "story_title": "An AI Rant",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-11-06",
-    "text": "Not an expert on this by any means, but this might be one via MIT's Max Tegmark Life 3.0 book:  https://www.youtube.com/watch?v=FLcrvMfHUJM  And some Zak Stein covers some interesting points in these, not least the increasing risk of kids becoming more emotionally attached to their friendly always o"
-   }
-  ]
- },
- {
   "id": "bRM_WR0yscI",
   "title": "Building a 4-Signal Specialty Resolution Algorithm on Public CMS Data",
   "channel": "Karan Krishnani",
   "channel_url": "https://www.youtube.com/@KrishnaniSolutions",
-  "mentions": 3,
+  "mentions": 4,
   "points": 0,
   "first_seen": "2026-09-12T12:19:40Z",
-  "last_seen": "2026-11-04T14:44:08Z",
+  "last_seen": "2026-12-01T16:06:00Z",
   "keywords": [
    "ai risk"
   ],
@@ -20233,6 +20553,82 @@
     "points": 0,
     "date": "2026-11-04",
     "text": "Location: Greater New York Area Remote: Yes (US-based) Willing to relocate: No Services: Healthcare data engineering, Data platform architecture, Clinical data pipelines, Analytics engineering, AI/ML integrations, Technical discovery About Me: I'm Karan Krishnani, an independent consultant (fraction"
+   },
+   {
+    "id": "50716698",
+    "story_id": 50716605,
+    "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-01",
+    "text": "Location: Greater New York Area Remote: Yes (US-based) Willing to relocate: No Services: Healthcare data engineering, Data platform architecture, Clinical data pipelines, Analytics engineering, AI/ML integrations, Technical discovery About Me: I'm Karan Krishnani, an independent consultant (fraction"
+   }
+  ]
+ },
+ {
+  "id": "9CO6M2HsoIA",
+  "title": "Slaughterbots",
+  "channel": "Stop Autonomous Weapons",
+  "channel_url": "https://www.youtube.com/@stopautonomousweapons7145",
+  "mentions": 3,
+  "points": 2,
+  "first_seen": "2017-11-18T21:24:56Z",
+  "last_seen": "2026-11-29T21:15:42Z",
+  "keywords": [
+   "ai risk",
+   "stuart russell"
+  ],
+  "hn": [
+   {
+    "id": "15730785",
+    "story_id": 15730785,
+    "story_title": "Slaughterbots - Stuart Russell and Autonomous Weapons [video]",
+    "type": "story",
+    "points": 2,
+    "date": "2017-11-18",
+    "text": ""
+   },
+   {
+    "id": "22051864",
+    "story_id": 22051257,
+    "story_title": "How the U.S. military thinks about AI [audio]",
+    "type": "comment",
+    "points": 0,
+    "date": "2020-01-15",
+    "text": "The substantive part of this conversation comes about 35 minutes in, when Allen describes the DoD's five AI ethics principles: that any deployed AI systems must be \"Responsible, Equitable, Traceable, Reliable, and Governable.\" [1]. I think \"Responsible\" raises some hard questions. Today, any weapons"
+   },
+   {
+    "id": "50692216",
+    "story_id": 50690404,
+    "story_title": "Underrated reasons to be thankful VI",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-29",
+    "text": "Spain only has 50 million people. If you just wanted to kill them all instead of setting the country on fire, you could use drones.  As the original Slaughterbots video  https://www.youtube.com/watch?v=9CO6M2HsoIA  said, \"A 25-million-dollar order now buys this. Enough to kill half a city.  The bad "
+   }
+  ]
+ },
+ {
+  "id": "FLcrvMfHUJM",
+  "title": "MIT Explains the 12 Possible Endings for AI",
+  "channel": "Species | Documenting AGI",
+  "channel_url": "https://www.youtube.com/@AISpecies",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-06T22:56:54Z",
+  "last_seen": "2026-11-06T22:56:54Z",
+  "keywords": [
+   "ai risk"
+  ],
+  "hn": [
+   {
+    "id": "50399623",
+    "story_id": 50395877,
+    "story_title": "An AI Rant",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-06",
+    "text": "Not an expert on this by any means, but this might be one via MIT's Max Tegmark Life 3.0 book:  https://www.youtube.com/watch?v=FLcrvMfHUJM  And some Zak Stein covers some interesting points in these, not least the increasing risk of kids becoming more emotionally attached to their friendly always o"
    }
   ]
  },
@@ -20920,6 +21316,54 @@
   ]
  },
  {
+  "id": "B7B0FaxazeI",
+  "title": "British spies tracking 'potentially catastrophic risks' involving AI and biological weapons",
+  "channel": "Sky News",
+  "channel_url": "https://www.youtube.com/@SkyNews",
+  "mentions": 1,
+  "points": 2,
+  "first_seen": "2026-12-06T18:18:56Z",
+  "last_seen": "2026-12-06T18:18:56Z",
+  "keywords": [
+   "ai risk"
+  ],
+  "hn": [
+   {
+    "id": "50786092",
+    "story_id": 50786092,
+    "story_title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+    "type": "story",
+    "points": 2,
+    "date": "2026-12-06",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "id": "L8HdlknRkA4",
+  "title": "The \u201cGodfather of AI\u201d on the Risks That Worry Him Most | Geoffrey Hinton | TED",
+  "channel": "TED",
+  "channel_url": "https://www.youtube.com/@TED",
+  "mentions": 1,
+  "points": 2,
+  "first_seen": "2026-11-26T12:48:43Z",
+  "last_seen": "2026-11-26T12:48:43Z",
+  "keywords": [
+   "ai risk"
+  ],
+  "hn": [
+   {
+    "id": "50654743",
+    "story_id": 50654743,
+    "story_title": "The \"Godfather of AI\" on the Risks That Worry Him Most [video]",
+    "type": "story",
+    "points": 2,
+    "date": "2026-11-26",
+    "text": ""
+   }
+  ]
+ },
+ {
   "id": "3sDzlv-VI2U",
   "title": "Data Centers, Debt & the Risks of AI\u2019s Finances w/ Ed Zitron | The Weekly Show with Jon Stewart",
   "channel": "The Weekly Show with Jon Stewart",
@@ -21016,10 +21460,10 @@
   ]
  },
  {
-  "id": "PagNM_oxssE",
-  "title": "Jordan Peterson, Ben Shapiro, Eric Weinstein, and Dave Rubin LIVE! | POLITICS | Rubin Report",
-  "channel": "The Rubin Report",
-  "channel_url": "https://www.youtube.com/@RubinReport",
+  "id": "kZA9Hnp3aV4",
+  "title": "Exponential Growth Arithmetic, Population and Energy, Dr. Albert A. Bartlett",
+  "channel": "Hiroob",
+  "channel_url": "https://www.youtube.com/@hiroobidoo",
   "mentions": 1,
   "points": 0,
   "first_seen": "2019-05-29T08:23:42Z",
@@ -21040,10 +21484,10 @@
   ]
  },
  {
-  "id": "kZA9Hnp3aV4",
-  "title": "Exponential Growth Arithmetic, Population and Energy, Dr. Albert A. Bartlett",
-  "channel": "Hiroob",
-  "channel_url": "https://www.youtube.com/@hiroobidoo",
+  "id": "PagNM_oxssE",
+  "title": "Jordan Peterson, Ben Shapiro, Eric Weinstein, and Dave Rubin LIVE! | POLITICS | Rubin Report",
+  "channel": "The Rubin Report",
+  "channel_url": "https://www.youtube.com/@RubinReport",
   "mentions": 1,
   "points": 0,
   "first_seen": "2019-05-29T08:23:42Z",
@@ -21304,10 +21748,10 @@
   ]
  },
  {
-  "id": "1QYYOuQGEp0",
-  "title": "Walt Disney's \"Aladdin\" Subliminal Message?",
-  "channel": "AZDigitalTransfers",
-  "channel_url": "https://www.youtube.com/@AZDigitalTransfers",
+  "id": "rnXs30BHtFA",
+  "title": "LDT EP 135 - They Are Coming For Your Children",
+  "channel": "Latter Day Takes",
+  "channel_url": "https://www.youtube.com/@latterdaytakes",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-04-10T10:59:12Z",
@@ -21328,10 +21772,10 @@
   ]
  },
  {
-  "id": "rnXs30BHtFA",
-  "title": "LDT EP 135 - They Are Coming For Your Children",
-  "channel": "Latter Day Takes",
-  "channel_url": "https://www.youtube.com/@latterdaytakes",
+  "id": "1QYYOuQGEp0",
+  "title": "Walt Disney's \"Aladdin\" Subliminal Message?",
+  "channel": "AZDigitalTransfers",
+  "channel_url": "https://www.youtube.com/@AZDigitalTransfers",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-04-10T10:59:12Z",
@@ -21420,6 +21864,49 @@
     "points": 0,
     "date": "2026-06-02",
     "text": "Jack Clark, co-founder of Anthropic said the following at an Oxford lecture last week ([0], at around 10 and 12 mins):       \"It's a technology that we do not fully understand because it's more grown than made. And it is a technology that you can concoct plausible scenarios where it could kill every"
+   }
+  ]
+ },
+ {
+  "id": "SyHM5hNPAEo",
+  "title": "AIs might overthrow the government within a year \u2013 Paul Christiano",
+  "channel": "Dwarkesh Patel",
+  "channel_url": "https://www.youtube.com/@DwarkeshPatel",
+  "mentions": 3,
+  "points": 4,
+  "first_seen": "2026-11-16T20:15:59Z",
+  "last_seen": "2026-12-01T10:07:02Z",
+  "keywords": [
+   "existential risk",
+   "paul christiano"
+  ],
+  "hn": [
+   {
+    "id": "50522546",
+    "story_id": 50522546,
+    "story_title": "AIs might overthrow the government within a year \u2013 Paul Christiano [video]",
+    "type": "story",
+    "points": 1,
+    "date": "2026-11-16",
+    "text": ""
+   },
+   {
+    "id": "50567881",
+    "story_id": 50567881,
+    "story_title": "AIs might overthrow the government in one year, says Paul Christiano [video]",
+    "type": "story",
+    "points": 3,
+    "date": "2026-11-19",
+    "text": ""
+   },
+   {
+    "id": "50712956",
+    "story_id": 50699609,
+    "story_title": "We Must Pace the Frontier, Part 2",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-01",
+    "text": "I found this conversation between Dwarkesh and Paul Christiano interesting and gave me some perspective into the \"existential risk\" that I had not considered before. It's not a story, but they go through a plausible sequence of events that would lead to a bad situation. Here's the link  https://yout"
    }
   ]
  },
@@ -21698,30 +22185,6 @@
   ]
  },
  {
-  "id": "JBgG_VSP7f8",
-  "title": "Karl Sims - Evolved Virtual Creatures, Evolution Simulation, 1994",
-  "channel": "MediaArtTube",
-  "channel_url": "https://www.youtube.com/@MediaArtTube",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2022-03-27T14:06:44Z",
-  "last_seen": "2022-03-27T14:06:44Z",
-  "keywords": [
-   "superintelligence"
-  ],
-  "hn": [
-   {
-    "id": "30820348",
-    "story_id": 30818895,
-    "story_title": "It looks like you\u2019re trying to take over the world",
-    "type": "comment",
-    "points": 0,
-    "date": "2022-03-27",
-    "text": "I think evolution is not an undirected process in that sense because it's an optimization process, that optimizes to create more copies of itself. Superintelligence will likely use some Evolutionary Computation (see  en.wikipedia.org/wiki/Evolutionary_computation ). Also see Karl Sims 'Creatures' fr"
-   }
-  ]
- },
- {
   "id": "kopoLzvh5jY",
   "title": "Multi-Agent Hide and Seek",
   "channel": "OpenAI",
@@ -21753,6 +22216,30 @@
     "points": 0,
     "date": "2024-07-18",
     "text": "True RL is not limited by being tethered to human-annotated data, and it is able to create novel approaches to solve problems. True RL requires a very clear objective function (such as the rules of Go, or Starcraft, or Taboo!) that the model can evaluate itself against. Andrej Karpathy talks about t"
+   }
+  ]
+ },
+ {
+  "id": "JBgG_VSP7f8",
+  "title": "Karl Sims - Evolved Virtual Creatures, Evolution Simulation, 1994",
+  "channel": "MediaArtTube",
+  "channel_url": "https://www.youtube.com/@MediaArtTube",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2022-03-27T14:06:44Z",
+  "last_seen": "2022-03-27T14:06:44Z",
+  "keywords": [
+   "superintelligence"
+  ],
+  "hn": [
+   {
+    "id": "30820348",
+    "story_id": 30818895,
+    "story_title": "It looks like you\u2019re trying to take over the world",
+    "type": "comment",
+    "points": 0,
+    "date": "2022-03-27",
+    "text": "I think evolution is not an undirected process in that sense because it's an optimization process, that optimizes to create more copies of itself. Superintelligence will likely use some Evolutionary Computation (see  en.wikipedia.org/wiki/Evolutionary_computation ). Also see Karl Sims 'Creatures' fr"
    }
   ]
  },
@@ -22432,10 +22919,10 @@
   ]
  },
  {
-  "id": "Y-aPS2AwMbc",
-  "title": "World's First All-Solid-State Battery in Production Vehicles | Donut Battery",
-  "channel": "Donut Lab",
-  "channel_url": "https://www.youtube.com/@DonutLabOfficial",
+  "id": "ilgJKjiDLV8",
+  "title": "The World's First True Artificial Superintelligence |\u00a0Asinoid by ASILAB",
+  "channel": "Asilab - A new kind of superintelligence",
+  "channel_url": "https://www.youtube.com/@AsilabOfficial",
   "mentions": 1,
   "points": 0,
   "first_seen": "2026-01-08T19:26:59Z",
@@ -22456,10 +22943,10 @@
   ]
  },
  {
-  "id": "ilgJKjiDLV8",
-  "title": "The World's First True Artificial Superintelligence |\u00a0Asinoid by ASILAB",
-  "channel": "Asilab - A new kind of superintelligence",
-  "channel_url": "https://www.youtube.com/@AsilabOfficial",
+  "id": "Y-aPS2AwMbc",
+  "title": "World's First All-Solid-State Battery in Production Vehicles | Donut Battery",
+  "channel": "Donut Lab",
+  "channel_url": "https://www.youtube.com/@DonutLabOfficial",
   "mentions": 1,
   "points": 0,
   "first_seen": "2026-01-08T19:26:59Z",
@@ -22747,30 +23234,6 @@
   ]
  },
  {
-  "id": "vEnetcj_728",
-  "title": "Stable diffusion dreams of \"blueberry spaghetti\" for one night",
-  "channel": "Andrej Karpathy",
-  "channel_url": "https://www.youtube.com/@AndrejKarpathy",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-10-26T10:18:11Z",
-  "last_seen": "2023-10-26T10:18:11Z",
-  "keywords": [
-   "interpretability"
-  ],
-  "hn": [
-   {
-    "id": "38023747",
-    "story_id": 37985489,
-    "story_title": "Embeddings: What they are and why they matter",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-10-26",
-    "text": "Here's an example from a Normalizing Flow. Good at density, not great at sampling.  https://openai.com/research/glow  Here's a video of moving around in the latent space of a diffusion model  https://www.youtube.com/watch?v=vEnetcj_728  Here's a stylegan one  https://www.youtube.com/watch?v=bRrS74RX"
-   }
-  ]
- },
- {
   "id": "bRrS74RXsSM",
   "title": "StyleGan2 real time latent space exploration",
   "channel": "Cory Efird",
@@ -22819,10 +23282,34 @@
   ]
  },
  {
-  "id": "HJn-OTNLnoE",
-  "title": "Probing Classifiers: A Gentle Intro (Explainable AI for Deep Learning)",
-  "channel": "Jay Alammar",
-  "channel_url": "https://www.youtube.com/@arp_ai",
+  "id": "vEnetcj_728",
+  "title": "Stable diffusion dreams of \"blueberry spaghetti\" for one night",
+  "channel": "Andrej Karpathy",
+  "channel_url": "https://www.youtube.com/@AndrejKarpathy",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-10-26T10:18:11Z",
+  "last_seen": "2023-10-26T10:18:11Z",
+  "keywords": [
+   "interpretability"
+  ],
+  "hn": [
+   {
+    "id": "38023747",
+    "story_id": 37985489,
+    "story_title": "Embeddings: What they are and why they matter",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-10-26",
+    "text": "Here's an example from a Normalizing Flow. Good at density, not great at sampling.  https://openai.com/research/glow  Here's a video of moving around in the latent space of a diffusion model  https://www.youtube.com/watch?v=vEnetcj_728  Here's a stylegan one  https://www.youtube.com/watch?v=bRrS74RX"
+   }
+  ]
+ },
+ {
+  "id": "I1ELSZNFeHc",
+  "title": "David Bau - Direct Model Editing and Mechanistic Interpretability",
+  "channel": "BlackboxNLP",
+  "channel_url": "https://www.youtube.com/@blackboxnlp",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-05-25T20:27:55Z",
@@ -22843,10 +23330,10 @@
   ]
  },
  {
-  "id": "I1ELSZNFeHc",
-  "title": "David Bau - Direct Model Editing and Mechanistic Interpretability",
-  "channel": "BlackboxNLP",
-  "channel_url": "https://www.youtube.com/@blackboxnlp",
+  "id": "HJn-OTNLnoE",
+  "title": "Probing Classifiers: A Gentle Intro (Explainable AI for Deep Learning)",
+  "channel": "Jay Alammar",
+  "channel_url": "https://www.youtube.com/@arp_ai",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-05-25T20:27:55Z",
@@ -22972,10 +23459,10 @@
   ]
  },
  {
-  "id": "2Rdp9GvcYOE",
-  "title": "Chris Olah - Looking Inside Neural Networks with Mechanistic Interpretability",
-  "channel": "FAR\u2024AI",
-  "channel_url": "https://www.youtube.com/@FARAIResearch",
+  "id": "P7sjVMtb5Sg",
+  "title": "Mechanistic Interpretability  - Stella Biderman  | Stanford MLSys #70",
+  "channel": "Stanford MLSys Seminars",
+  "channel_url": "https://www.youtube.com/@StanfordMLSysSeminars",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-05-08T17:14:26Z",
@@ -23020,10 +23507,10 @@
   ]
  },
  {
-  "id": "P7sjVMtb5Sg",
-  "title": "Mechanistic Interpretability  - Stella Biderman  | Stanford MLSys #70",
-  "channel": "Stanford MLSys Seminars",
-  "channel_url": "https://www.youtube.com/@StanfordMLSysSeminars",
+  "id": "2Rdp9GvcYOE",
+  "title": "Chris Olah - Looking Inside Neural Networks with Mechanistic Interpretability",
+  "channel": "FAR\u2024AI",
+  "channel_url": "https://www.youtube.com/@FARAIResearch",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-05-08T17:14:26Z",
@@ -23559,30 +24046,6 @@
     "points": 0,
     "date": "2024-01-03",
     "text": "Sugar is poison. Check out the latest talk from Dr Robert Lustig  https://www.youtube.com/watch?v=n28W4AmvMDE&pp=ygUGbHVzdGln  Its a 3.5h video, but roughly sugar is as toxic as alcohol and the food industry is adding it to most products. In short if it has a label (like most processed foods with ma"
-   }
-  ]
- },
- {
-  "id": "3P9vDAY0U0A",
-  "title": "Moto E vs. Samsung Galaxy S5 - Surprising! (Speed Test Review!)",
-  "channel": "Tom Richardson",
-  "channel_url": "https://www.youtube.com/@TomRichOld",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2014-10-16T18:23:24Z",
-  "last_seen": "2014-10-16T18:23:24Z",
-  "keywords": [
-   "specification gaming"
-  ],
-  "hn": [
-   {
-    "id": "8466420",
-    "story_id": 8459205,
-    "story_title": "Nexus 6",
-    "type": "comment",
-    "points": 0,
-    "date": "2014-10-16",
-    "text": "RAM really doesn't matter for most people, IME, at least after Project Svelte. For example, here's a video [0] of the Moto E (not G, but lower-class, 125$ E) outpacing a Samsung S5 at simple tasks like opening Facebook, etc. With 1GB of RAM, I've noticed the Moto G can multi-task between low-RAM app"
    }
   ]
  },
@@ -24163,6 +24626,30 @@
   ]
  },
  {
+  "id": "RaDAoaHBmos",
+  "title": "\u2018I Don\u2019t Write Like ChatGPT. ChatGPT Writes Like Me.\u2019",
+  "channel": "New York Times Opinion",
+  "channel_url": "https://www.youtube.com/@NYTOpinion",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-05T11:17:37Z",
+  "last_seen": "2026-12-05T11:17:37Z",
+  "keywords": [
+   "rlhf"
+  ],
+  "hn": [
+   {
+    "id": "50772345",
+    "story_id": 50760520,
+    "story_title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-05",
+    "text": "I Don\u2019t Write Like ChatGPT. ChatGPT Writes Like Me\n https://www.youtube.com/watch?v=RaDAoaHBmos&t=1s  Basically : Formal education of RLHF / model evaluators in lower COL countries who are former British colonies."
+   }
+  ]
+ },
+ {
   "id": "LE3bGTaAgOE",
   "title": "Diogo Almeida - TypeSafe AI",
   "channel": "Founders You Should Know",
@@ -24414,8 +24901,8 @@
   ]
  },
  {
-  "id": "-Keu8aE8t08",
-  "title": "FOSDEM 2026 - Matrix State of the Union",
+  "id": "lkCKhP1jxdk",
+  "title": "FOSDEM 2025 - The Road To Mainstream Matrix",
   "channel": "Matrixdotorg",
   "channel_url": "https://www.youtube.com/@Matrixdotorg",
   "mentions": 1,
@@ -24438,8 +24925,8 @@
   ]
  },
  {
-  "id": "lkCKhP1jxdk",
-  "title": "FOSDEM 2025 - The Road To Mainstream Matrix",
+  "id": "-Keu8aE8t08",
+  "title": "FOSDEM 2026 - Matrix State of the Union",
   "channel": "Matrixdotorg",
   "channel_url": "https://www.youtube.com/@Matrixdotorg",
   "mentions": 1,
@@ -24896,133 +25383,8 @@
   ]
  },
  {
-  "id": "4LLmF9tZoEE",
-  "title": "STOLEN DASH-8 MAKES AN UNAUTHORIZED TAKEOFF at SeaTac",
-  "channel": "VASAviation -",
-  "channel_url": "https://www.youtube.com/@VASAviation",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-05-26T07:34:56Z",
-  "last_seen": "2025-05-26T07:34:56Z",
-  "keywords": [
-   "ai control problem",
-   "ai regulation"
-  ],
-  "hn": [
-   {
-    "id": "44094942",
-    "story_id": 44089134,
-    "story_title": "The Newark airport crisis",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-05-26",
-    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
-   }
-  ]
- },
- {
-  "id": "o80cNJ_XhX0",
-  "title": "[REAL ATC] Major Earthquake strikes Anchorage, Alaska | AIRPORT CLOSED",
-  "channel": "VASAviation -",
-  "channel_url": "https://www.youtube.com/@VASAviation",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-05-26T07:34:56Z",
-  "last_seen": "2025-05-26T07:34:56Z",
-  "keywords": [
-   "ai control problem",
-   "ai regulation"
-  ],
-  "hn": [
-   {
-    "id": "44094942",
-    "story_id": 44089134,
-    "story_title": "The Newark airport crisis",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-05-26",
-    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
-   }
-  ]
- },
- {
-  "id": "dgc2Wh4cOgo",
-  "title": "Student Pilot SOLO STARTS PANICKING after Failed Landing attempt",
-  "channel": "VASAviation -",
-  "channel_url": "https://www.youtube.com/@VASAviation",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-05-26T07:34:56Z",
-  "last_seen": "2025-05-26T07:34:56Z",
-  "keywords": [
-   "ai control problem",
-   "ai regulation"
-  ],
-  "hn": [
-   {
-    "id": "44094942",
-    "story_id": 44089134,
-    "story_title": "The Newark airport crisis",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-05-26",
-    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
-   }
-  ]
- },
- {
   "id": "cXNWwKx9c1o",
   "title": "Air Canada A320 lands at SFO after being instructed to go around!",
-  "channel": "VASAviation -",
-  "channel_url": "https://www.youtube.com/@VASAviation",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-05-26T07:34:56Z",
-  "last_seen": "2025-05-26T07:34:56Z",
-  "keywords": [
-   "ai control problem",
-   "ai regulation"
-  ],
-  "hn": [
-   {
-    "id": "44094942",
-    "story_id": 44089134,
-    "story_title": "The Newark airport crisis",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-05-26",
-    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
-   }
-  ]
- },
- {
-  "id": "0ma0JzO43Ig",
-  "title": "[REAL ATC] \"Our door FLEW OFF the aircraft!!!\" @SFO",
-  "channel": "VASAviation -",
-  "channel_url": "https://www.youtube.com/@VASAviation",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-05-26T07:34:56Z",
-  "last_seen": "2025-05-26T07:34:56Z",
-  "keywords": [
-   "ai control problem",
-   "ai regulation"
-  ],
-  "hn": [
-   {
-    "id": "44094942",
-    "story_id": 44089134,
-    "story_title": "The Newark airport crisis",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-05-26",
-    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
-   }
-  ]
- },
- {
-  "id": "aAW2JbqxLRM",
-  "title": "BOMB THREAT on British Aircraft & Terminal Building | Stuck for 1 HOUR!",
   "channel": "VASAviation -",
   "channel_url": "https://www.youtube.com/@VASAviation",
   "mentions": 1,
@@ -25071,8 +25433,133 @@
   ]
  },
  {
+  "id": "dgc2Wh4cOgo",
+  "title": "Student Pilot SOLO STARTS PANICKING after Failed Landing attempt",
+  "channel": "VASAviation -",
+  "channel_url": "https://www.youtube.com/@VASAviation",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-05-26T07:34:56Z",
+  "last_seen": "2025-05-26T07:34:56Z",
+  "keywords": [
+   "ai control problem",
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "44094942",
+    "story_id": 44089134,
+    "story_title": "The Newark airport crisis",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-05-26",
+    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
+   }
+  ]
+ },
+ {
+  "id": "aAW2JbqxLRM",
+  "title": "BOMB THREAT on British Aircraft & Terminal Building | Stuck for 1 HOUR!",
+  "channel": "VASAviation -",
+  "channel_url": "https://www.youtube.com/@VASAviation",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-05-26T07:34:56Z",
+  "last_seen": "2025-05-26T07:34:56Z",
+  "keywords": [
+   "ai control problem",
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "44094942",
+    "story_id": 44089134,
+    "story_title": "The Newark airport crisis",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-05-26",
+    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
+   }
+  ]
+ },
+ {
+  "id": "4LLmF9tZoEE",
+  "title": "STOLEN DASH-8 MAKES AN UNAUTHORIZED TAKEOFF at SeaTac",
+  "channel": "VASAviation -",
+  "channel_url": "https://www.youtube.com/@VASAviation",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-05-26T07:34:56Z",
+  "last_seen": "2025-05-26T07:34:56Z",
+  "keywords": [
+   "ai control problem",
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "44094942",
+    "story_id": 44089134,
+    "story_title": "The Newark airport crisis",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-05-26",
+    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
+   }
+  ]
+ },
+ {
+  "id": "x04kRUIgXpQ",
+  "title": "[REAL ATC] American Eagle HITS A DEER on takeoff | 3D visuals",
+  "channel": "VASAviation -",
+  "channel_url": "https://www.youtube.com/@VASAviation",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-05-26T07:34:56Z",
+  "last_seen": "2025-05-26T07:34:56Z",
+  "keywords": [
+   "ai control problem",
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "44094942",
+    "story_id": 44089134,
+    "story_title": "The Newark airport crisis",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-05-26",
+    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
+   }
+  ]
+ },
+ {
   "id": "5pZ3VOPlarw",
   "title": "[REAL ATC] Aeroflot has PREGNANT WOMAN on board GIVING BIRTH!!",
+  "channel": "VASAviation -",
+  "channel_url": "https://www.youtube.com/@VASAviation",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-05-26T07:34:56Z",
+  "last_seen": "2025-05-26T07:34:56Z",
+  "keywords": [
+   "ai control problem",
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "44094942",
+    "story_id": 44089134,
+    "story_title": "The Newark airport crisis",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-05-26",
+    "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and tak"
+   }
+  ]
+ },
+ {
+  "id": "0ma0JzO43Ig",
+  "title": "[REAL ATC] \"Our door FLEW OFF the aircraft!!!\" @SFO",
   "channel": "VASAviation -",
   "channel_url": "https://www.youtube.com/@VASAviation",
   "mentions": 1,
@@ -25121,8 +25608,8 @@
   ]
  },
  {
-  "id": "x04kRUIgXpQ",
-  "title": "[REAL ATC] American Eagle HITS A DEER on takeoff | 3D visuals",
+  "id": "o80cNJ_XhX0",
+  "title": "[REAL ATC] Major Earthquake strikes Anchorage, Alaska | AIRPORT CLOSED",
   "channel": "VASAviation -",
   "channel_url": "https://www.youtube.com/@VASAviation",
   "mentions": 1,
@@ -25190,6 +25677,54 @@
     "points": 0,
     "date": "2026-02-11",
     "text": "> For whatever reason, legislation is lax right now if you claim the purpose of scraping is for AI training even for copyrighted material I think the reason is that America & China for the most part are also in AI arms race combined with an AI bubble and neither side would wish to lose literally any"
+   }
+  ]
+ },
+ {
+  "id": "ye8MOfxD5nU",
+  "title": "Joe Rogan Experience #2234 - Marc Andreessen",
+  "channel": "PowerfulJRE",
+  "channel_url": "https://www.youtube.com/@joerogan",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-02T18:27:00Z",
+  "last_seen": "2026-12-02T18:27:00Z",
+  "keywords": [
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "50733297",
+    "story_id": 50731700,
+    "story_title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-02",
+    "text": "Jensen is the biggest advocate for open models. He's a threat to the regulators. The Biden admin was openly telling people not to pursue AI because it was going to be government controlled. You'll see a dog and pony show of public hearings as soon as the Democrats have the house going after every fi"
+   }
+  ]
+ },
+ {
+  "id": "b3y-snYz-h8",
+  "title": "Chicken Cage Simulator",
+  "channel": "WhatsItLike",
+  "channel_url": "https://www.youtube.com/@_WhatsItLike",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-28T15:10:42Z",
+  "last_seen": "2026-11-28T15:10:42Z",
+  "keywords": [
+   "ai regulation"
+  ],
+  "hn": [
+   {
+    "id": "50678461",
+    "story_id": 50670757,
+    "story_title": "Michael Nielsen took down his book on neural nets",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-28",
+    "text": "Moloch is basically the outcomes that nobody wants but that the systems we have built keep producing. Nobody designed it to do that. They just didn't design it not to. It's basically the \"anti-illuminati.\" Any time you see something that sucks, and makes no sense, it's logical to think \"some asshole"
    }
   ]
  },
@@ -25604,10 +26139,10 @@
   ]
  },
  {
-  "id": "CX6LlEcJ4nw",
-  "title": "Sen. Cruz Grills Google Executive on Alleged Censorship Bias",
-  "channel": "Senator Ted Cruz",
-  "channel_url": "https://www.youtube.com/@SenTedCruz",
+  "id": "csP4z8dR6X0",
+  "title": "Veritas Re-Uploads Google Expos\u00e9 Taken Down By YouTube Ahead of White House Social Media Summit",
+  "channel": "Project Veritas",
+  "channel_url": "https://www.youtube.com/@veritasvisuals",
   "mentions": 1,
   "points": 0,
   "first_seen": "2019-11-22T05:56:05Z",
@@ -25628,10 +26163,10 @@
   ]
  },
  {
-  "id": "csP4z8dR6X0",
-  "title": "Veritas Re-Uploads Google Expos\u00e9 Taken Down By YouTube Ahead of White House Social Media Summit",
-  "channel": "Project Veritas",
-  "channel_url": "https://www.youtube.com/@veritasvisuals",
+  "id": "CX6LlEcJ4nw",
+  "title": "Sen. Cruz Grills Google Executive on Alleged Censorship Bias",
+  "channel": "Senator Ted Cruz",
+  "channel_url": "https://www.youtube.com/@SenTedCruz",
   "mentions": 1,
   "points": 0,
   "first_seen": "2019-11-22T05:56:05Z",
@@ -25677,8 +26212,8 @@
   ]
  },
  {
-  "id": "-Wq6SQTVM9M",
-  "title": "Atari Cambridge Research- part 2",
+  "id": "ha8sTgtUejM",
+  "title": "giraffestory2",
   "channel": "Cynthia Solomon",
   "channel_url": "https://www.youtube.com/@cynthiaso",
   "mentions": 1,
@@ -25725,8 +26260,8 @@
   ]
  },
  {
-  "id": "ha8sTgtUejM",
-  "title": "giraffestory2",
+  "id": "-Wq6SQTVM9M",
+  "title": "Atari Cambridge Research- part 2",
   "channel": "Cynthia Solomon",
   "channel_url": "https://www.youtube.com/@cynthiaso",
   "mentions": 1,
@@ -26619,6 +27154,30 @@
   ]
  },
  {
+  "id": "7x7IZkHiGD8",
+  "title": "Halo: Stop The Squat",
+  "channel": "ArtCraft Studios",
+  "channel_url": "https://www.youtube.com/@OfficialArtCraftStudios",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2025-04-23T18:55:47Z",
+  "last_seen": "2025-04-23T18:55:47Z",
+  "keywords": [
+   "ai act"
+  ],
+  "hn": [
+   {
+    "id": "43775473",
+    "story_id": 43773813,
+    "story_title": "AI Horseless Carriages",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-04-23",
+    "text": "> > Seems like many, if not all, AI applications, when taken to the limit, reduce the need of interaction between humans to 0. > Same thing here. The better interface is a more capable faster horse. But it isn't an automobile. I'm over here in \"diffusion / generative video\" corner scratching my head"
+   }
+  ]
+ },
+ {
   "id": "Tii9uF0nAx4",
   "title": "A WIZARD gave it to you?",
   "channel": "Cool Giant",
@@ -26658,30 +27217,6 @@
     "points": 0,
     "date": "2026-01-11",
     "text": "> More of this, less AI The comment was great without this part. I'm sorry I'm going to go on a rant, but seeing this day in and day out really gets to me. I'm a filmmaker. AI is an incredible tool that is making VFX affordable to those of us with budgets. My friends and I are already using it in ro"
-   }
-  ]
- },
- {
-  "id": "7x7IZkHiGD8",
-  "title": "Halo: Stop The Squat",
-  "channel": "ArtCraft Studios",
-  "channel_url": "https://www.youtube.com/@OfficialArtCraftStudios",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2025-04-23T18:55:47Z",
-  "last_seen": "2025-04-23T18:55:47Z",
-  "keywords": [
-   "ai act"
-  ],
-  "hn": [
-   {
-    "id": "43775473",
-    "story_id": 43773813,
-    "story_title": "AI Horseless Carriages",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-04-23",
-    "text": "> > Seems like many, if not all, AI applications, when taken to the limit, reduce the need of interaction between humans to 0. > Same thing here. The better interface is a more capable faster horse. But it isn't an automobile. I'm over here in \"diffusion / generative video\" corner scratching my head"
    }
   ]
  },
@@ -26927,6 +27462,30 @@
   ]
  },
  {
+  "id": "imTnPhE20YQ",
+  "title": "The Hidden Realm of Patterns Animating Life & The Universe | Dr. Michael Levin",
+  "channel": "Jack Roycroft-Sherry ",
+  "channel_url": "https://www.youtube.com/@JackRoycroftSherry",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-02T04:13:24Z",
+  "last_seen": "2026-12-02T04:13:24Z",
+  "keywords": [
+   "ai act"
+  ],
+  "hn": [
+   {
+    "id": "50724907",
+    "story_id": 50718594,
+    "story_title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-02",
+    "text": "I had to ask ai what his actual theory was and ended up with: Michael Levin ( https://www.google.com/search?kgmid=%2Fg%2F11dxbnln86&q=2+mi... ) plans to test his theory by building novel synthetic organisms, chimeras, and minimal algorithms to act as \"pointers\" that map out the structure of Platonic"
+   }
+  ]
+ },
+ {
   "id": "Iur27O732w8",
   "title": "\"AI is a multipole Enron\" | David Gerard",
   "channel": "The Tech Report",
@@ -26975,8 +27534,8 @@
   ]
  },
  {
-  "id": "NEeFdDluEJ8",
-  "title": "Pantomime Everywhere on Mobile Laptops and Desktops",
+  "id": "T43b5ywnYpo",
+  "title": "Pantomime \u2013 Interactive Multiplayer Virtual Reality",
   "channel": "Pantomime Corporation",
   "channel_url": "https://www.youtube.com/@pantomimecorporation8222",
   "mentions": 1,
@@ -26999,8 +27558,8 @@
   ]
  },
  {
-  "id": "T43b5ywnYpo",
-  "title": "Pantomime \u2013 Interactive Multiplayer Virtual Reality",
+  "id": "NEeFdDluEJ8",
+  "title": "Pantomime Everywhere on Mobile Laptops and Desktops",
   "channel": "Pantomime Corporation",
   "channel_url": "https://www.youtube.com/@pantomimecorporation8222",
   "mentions": 1,
@@ -27217,28 +27776,18 @@
   ]
  },
  {
-  "id": "DSRrSO7QhXY",
-  "title": "I Turned my Friends Into LIVING TOYS",
-  "channel": "Corridor Crew",
-  "channel_url": "https://www.youtube.com/@CorridorCrew",
-  "mentions": 2,
+  "id": "tj-dJvGVb-w",
+  "title": "Is this sketch AI? (Short Film)",
+  "channel": "Cool Giant",
+  "channel_url": "https://www.youtube.com/@Cool_Giant",
+  "mentions": 1,
   "points": 0,
-  "first_seen": "2026-01-08T14:52:36Z",
+  "first_seen": "2026-01-11T15:38:24Z",
   "last_seen": "2026-01-11T15:38:24Z",
   "keywords": [
-   "ai act",
-   "ai control problem"
+   "ai act"
   ],
   "hn": [
-   {
-    "id": "46541704",
-    "story_id": 46540660,
-    "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-01-08",
-    "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and the"
-   },
    {
     "id": "46576633",
     "story_id": 46516807,
@@ -27319,18 +27868,28 @@
   ]
  },
  {
-  "id": "tj-dJvGVb-w",
-  "title": "Is this sketch AI? (Short Film)",
-  "channel": "Cool Giant",
-  "channel_url": "https://www.youtube.com/@Cool_Giant",
-  "mentions": 1,
+  "id": "DSRrSO7QhXY",
+  "title": "I Turned my Friends Into LIVING TOYS",
+  "channel": "Corridor Crew",
+  "channel_url": "https://www.youtube.com/@CorridorCrew",
+  "mentions": 2,
   "points": 0,
-  "first_seen": "2026-01-11T15:38:24Z",
+  "first_seen": "2026-01-08T14:52:36Z",
   "last_seen": "2026-01-11T15:38:24Z",
   "keywords": [
-   "ai act"
+   "ai act",
+   "ai control problem"
   ],
   "hn": [
+   {
+    "id": "46541704",
+    "story_id": 46540660,
+    "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-01-08",
+    "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and the"
+   },
    {
     "id": "46576633",
     "story_id": 46516807,
@@ -27415,6 +27974,30 @@
   ]
  },
  {
+  "id": "wtFE2GIubTQ",
+  "title": "Agente de voz con IA que atiende una tienda en l\u00ednea en tiempo real | ElevenLabs + Three.js",
+  "channel": "Aldo Pazzi",
+  "channel_url": "https://www.youtube.com/@AldoPazzi",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-03T05:55:44Z",
+  "last_seen": "2026-12-03T05:55:44Z",
+  "keywords": [
+   "ai act"
+  ],
+  "hn": [
+   {
+    "id": "50741310",
+    "story_id": 50716605,
+    "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-03",
+    "text": "Location: Puebla, Mexico (UTC-6, full overlap with US hours)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, TypeScript, React, Next.js, Node.js, LLM agents (tool calling, structured outputs), RAG (LlamaIndex, ChromaDB), Claude API, OpenAI API, Claude Code, MCP, n8n, Docker, L"
+   }
+  ]
+ },
+ {
   "id": "ZTC_RxWN_xo",
   "title": "Secret History of Silicon Valley",
   "channel": "Computer History Museum",
@@ -27492,7 +28075,7 @@
   "channel": "Christian Bird",
   "channel_url": "https://www.youtube.com/@christianbird2633",
   "mentions": 1,
-  "points": 128,
+  "points": 132,
   "first_seen": "2026-11-11T16:33:28Z",
   "last_seen": "2026-11-11T16:33:28Z",
   "keywords": [
@@ -27504,7 +28087,7 @@
     "story_id": 50455332,
     "story_title": "AI, activity, and outcomes in software engineering",
     "type": "story",
-    "points": 128,
+    "points": 132,
     "date": "2026-11-11",
     "text": "https://www.youtube.com/watch?v=0wumMeZsNsI"
    }
@@ -27745,30 +28328,6 @@
   ]
  },
  {
-  "id": "1BjKyVzRr_U",
-  "title": "The Music Industry Pushed Gangsta Rap BECAUSE THEY OWNED THE PRISONS! | David Bianchi Podcast Clip",
-  "channel": "Surviving Hollywood Podcast",
-  "channel_url": "https://www.youtube.com/@survivinghollywoodpodcast8235",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-11-26T14:40:27Z",
-  "last_seen": "2023-11-26T14:40:27Z",
-  "keywords": [
-   "ai village"
-  ],
-  "hn": [
-   {
-    "id": "38421914",
-    "story_id": 38420892,
-    "story_title": "The key to mother and child well-being may be many caregivers",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-11-26",
-    "text": "Corporations, just like governments, engage in pervasive propaganda, from impressionable school years all the way to adulthood. Edward Burnays said propaganda got a bad name after WW1, so they renamed it to \"PR\". It's how corporations got women to smoke, too:  https://en.wikipedia.org/wiki/Torches_o"
-   }
-  ]
- },
- {
   "id": "xNzXze5Yza8",
   "title": "Cadillac ELR Coupe 2014 Commercial",
   "channel": "Nenor",
@@ -27798,6 +28357,30 @@
     "points": 0,
     "date": "2025-03-19",
     "text": "What's toxic is the system, for both men and women. A lot of the modern feminists and redpillers are anti-marriage, and advocate for men and women to never get married, for various reasons. Usually both gender warriors claim it's an oppressive institution. Meanwhile people have less children, and ne"
+   }
+  ]
+ },
+ {
+  "id": "1BjKyVzRr_U",
+  "title": "The Music Industry Pushed Gangsta Rap BECAUSE THEY OWNED THE PRISONS! | David Bianchi Podcast Clip",
+  "channel": "Surviving Hollywood Podcast",
+  "channel_url": "https://www.youtube.com/@survivinghollywoodpodcast8235",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-11-26T14:40:27Z",
+  "last_seen": "2023-11-26T14:40:27Z",
+  "keywords": [
+   "ai village"
+  ],
+  "hn": [
+   {
+    "id": "38421914",
+    "story_id": 38420892,
+    "story_title": "The key to mother and child well-being may be many caregivers",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-11-26",
+    "text": "Corporations, just like governments, engage in pervasive propaganda, from impressionable school years all the way to adulthood. Edward Burnays said propaganda got a bad name after WW1, so they renamed it to \"PR\". It's how corporations got women to smoke, too:  https://en.wikipedia.org/wiki/Torches_o"
    }
   ]
  },
@@ -28008,7 +28591,6 @@
   "last_seen": "2026-03-07T14:04:11Z",
   "keywords": [
    "llm attack",
-   "llm vulnerabilities",
    "owasp llm"
   ],
   "hn": [
@@ -28109,8 +28691,8 @@
   ]
  },
  {
-  "id": "CKrCSgBTDbs",
-  "title": "Live! Hands-free hacking on new GPT-4 Turbo Code Interpreter",
+  "id": "t6IXM3sJaf8",
+  "title": "Hyper-multitasking! Hands-free hacking on chatgpt voice and code interpreter.",
   "channel": "Tommy Hughes",
   "channel_url": "https://www.youtube.com/@tommyhughes1166",
   "mentions": 1,
@@ -28133,8 +28715,8 @@
   ]
  },
  {
-  "id": "t6IXM3sJaf8",
-  "title": "Hyper-multitasking! Hands-free hacking on chatgpt voice and code interpreter.",
+  "id": "CKrCSgBTDbs",
+  "title": "Live! Hands-free hacking on new GPT-4 Turbo Code Interpreter",
   "channel": "Tommy Hughes",
   "channel_url": "https://www.youtube.com/@tommyhughes1166",
   "mentions": 1,
@@ -28367,6 +28949,54 @@
   ]
  },
  {
+  "id": "xHKk8oZLA1s",
+  "title": "Spokane City Council, Border Patrol agents at odds over bus searches",
+  "channel": "KREM 2 News",
+  "channel_url": "https://www.youtube.com/@KREM2NewsSpokane",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2019-10-10T09:08:34Z",
+  "last_seen": "2019-10-10T09:08:34Z",
+  "keywords": [
+   "agent security"
+  ],
+  "hn": [
+   {
+    "id": "21212389",
+    "story_id": 21208485,
+    "story_title": "Pair Locking Your iPhone",
+    "type": "comment",
+    "points": 0,
+    "date": "2019-10-10",
+    "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good"
+   }
+  ]
+ },
+ {
+  "id": "0SxHkFZV4fw",
+  "title": "Border Patrol asks travelers, 'Are you a U.S. citizen?'",
+  "channel": "syracuse.com",
+  "channel_url": "https://www.youtube.com/@syracusecom",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2019-10-10T09:08:34Z",
+  "last_seen": "2019-10-10T09:08:34Z",
+  "keywords": [
+   "agent security"
+  ],
+  "hn": [
+   {
+    "id": "21212389",
+    "story_id": 21208485,
+    "story_title": "Pair Locking Your iPhone",
+    "type": "comment",
+    "points": 0,
+    "date": "2019-10-10",
+    "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good"
+   }
+  ]
+ },
+ {
   "id": "U62XSk8uQtU",
   "title": "Border Patrol Defends Arrest On Greyhound Bus Amid Outcry",
   "channel": "CBS Miami",
@@ -28419,54 +29049,6 @@
   "title": "US Border Patrol boards Phoenix bound Valley Metro Bus for Immigration Inspection & Citizenship Test",
   "channel": "Robert Trudell",
   "channel_url": "https://www.youtube.com/@yuma310",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2019-10-10T09:08:34Z",
-  "last_seen": "2019-10-10T09:08:34Z",
-  "keywords": [
-   "agent security"
-  ],
-  "hn": [
-   {
-    "id": "21212389",
-    "story_id": 21208485,
-    "story_title": "Pair Locking Your iPhone",
-    "type": "comment",
-    "points": 0,
-    "date": "2019-10-10",
-    "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good"
-   }
-  ]
- },
- {
-  "id": "xHKk8oZLA1s",
-  "title": "Spokane City Council, Border Patrol agents at odds over bus searches",
-  "channel": "KREM 2 News",
-  "channel_url": "https://www.youtube.com/@KREM2NewsSpokane",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2019-10-10T09:08:34Z",
-  "last_seen": "2019-10-10T09:08:34Z",
-  "keywords": [
-   "agent security"
-  ],
-  "hn": [
-   {
-    "id": "21212389",
-    "story_id": 21208485,
-    "story_title": "Pair Locking Your iPhone",
-    "type": "comment",
-    "points": 0,
-    "date": "2019-10-10",
-    "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good"
-   }
-  ]
- },
- {
-  "id": "0SxHkFZV4fw",
-  "title": "Border Patrol asks travelers, 'Are you a U.S. citizen?'",
-  "channel": "syracuse.com",
-  "channel_url": "https://www.youtube.com/@syracusecom",
   "mentions": 1,
   "points": 0,
   "first_seen": "2019-10-10T09:08:34Z",
@@ -28631,8 +29213,8 @@
   ]
  },
  {
-  "id": "5eo8nz_niiM",
-  "title": "Over 200,000 Servers in One Place! Visiting Hetzner in Falkenstein (Germany)",
+  "id": "V2P8mjWRqpk",
+  "title": "Hetzner shows Special AM5 Board with 90\u00b0 Rotated Socket",
   "channel": "der8auer EN",
   "channel_url": "https://www.youtube.com/@der8auer-en",
   "mentions": 1,
@@ -28655,8 +29237,8 @@
   ]
  },
  {
-  "id": "V2P8mjWRqpk",
-  "title": "Hetzner shows Special AM5 Board with 90\u00b0 Rotated Socket",
+  "id": "5eo8nz_niiM",
+  "title": "Over 200,000 Servers in One Place! Visiting Hetzner in Falkenstein (Germany)",
   "channel": "der8auer EN",
   "channel_url": "https://www.youtube.com/@der8auer-en",
   "mentions": 1,
@@ -28967,8 +29549,8 @@
   ]
  },
  {
-  "id": "IHLx1Bc4lH0",
-  "title": "Unisys ClearPath Visual IDE 2.0 -  MCP Key Features Demo",
+  "id": "xatHCXEkOsY",
+  "title": "Rise above the competition with ClearPath\u00ae MCP Release 19.0",
   "channel": "unisysclearpath",
   "channel_url": "https://www.youtube.com/@unisysclearpath",
   "mentions": 1,
@@ -28991,8 +29573,8 @@
   ]
  },
  {
-  "id": "xatHCXEkOsY",
-  "title": "Rise above the competition with ClearPath\u00ae MCP Release 19.0",
+  "id": "IHLx1Bc4lH0",
+  "title": "Unisys ClearPath Visual IDE 2.0 -  MCP Key Features Demo",
   "channel": "unisysclearpath",
   "channel_url": "https://www.youtube.com/@unisysclearpath",
   "mentions": 1,
@@ -29362,8 +29944,8 @@
   ]
  },
  {
-  "id": "LKbpptFKaXc",
-  "title": "Biden Allows Corporate Prosecution Of Human Rights Lawyer",
+  "id": "R6kMtNjoR28",
+  "title": "Chevron Imprisons Lawyer Who Exposed Their Crimes Against Humanity",
   "channel": "The Jimmy Dore Show",
   "channel_url": "https://www.youtube.com/@thejimmydoreshow",
   "mentions": 1,
@@ -29386,8 +29968,8 @@
   ]
  },
  {
-  "id": "R6kMtNjoR28",
-  "title": "Chevron Imprisons Lawyer Who Exposed Their Crimes Against Humanity",
+  "id": "LKbpptFKaXc",
+  "title": "Biden Allows Corporate Prosecution Of Human Rights Lawyer",
   "channel": "The Jimmy Dore Show",
   "channel_url": "https://www.youtube.com/@thejimmydoreshow",
   "mentions": 1,
@@ -29530,10 +30112,10 @@
   ]
  },
  {
-  "id": "3y32ZxGfiXs",
-  "title": "Birth of TV at the 1939 New York World's Fair RCA Pavilion - David Sarnoff Address",
-  "channel": "MUSICOM PRODUCTIONS",
-  "channel_url": "https://www.youtube.com/@musicom67",
+  "id": "ombUhZHddho",
+  "title": "The Story Of Television (1956) David Sarnoff, Host",
+  "channel": "Audio Video",
+  "channel_url": "https://www.youtube.com/@AudioVideoOldies",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-04-09T11:23:56Z",
@@ -29554,10 +30136,10 @@
   ]
  },
  {
-  "id": "ombUhZHddho",
-  "title": "The Story Of Television (1956) David Sarnoff, Host",
-  "channel": "Audio Video",
-  "channel_url": "https://www.youtube.com/@AudioVideoOldies",
+  "id": "3y32ZxGfiXs",
+  "title": "Birth of TV at the 1939 New York World's Fair RCA Pavilion - David Sarnoff Address",
+  "channel": "MUSICOM PRODUCTIONS",
+  "channel_url": "https://www.youtube.com/@musicom67",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-04-09T11:23:56Z",
@@ -29732,10 +30314,10 @@
   ]
  },
  {
-  "id": "kCc8FmEb1nY",
-  "title": "Let's build GPT: from scratch, in code, spelled out.",
-  "channel": "Andrej Karpathy",
-  "channel_url": "https://www.youtube.com/@AndrejKarpathy",
+  "id": "89A4jGvaaKk",
+  "title": "Unicorn AI - Computerphile",
+  "channel": "Computerphile",
+  "channel_url": "https://www.youtube.com/@Computerphile",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-05-17T19:36:38Z",
@@ -29756,10 +30338,10 @@
   ]
  },
  {
-  "id": "89A4jGvaaKk",
-  "title": "Unicorn AI - Computerphile",
-  "channel": "Computerphile",
-  "channel_url": "https://www.youtube.com/@Computerphile",
+  "id": "kCc8FmEb1nY",
+  "title": "Let's build GPT: from scratch, in code, spelled out.",
+  "channel": "Andrej Karpathy",
+  "channel_url": "https://www.youtube.com/@AndrejKarpathy",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-05-17T19:36:38Z",
@@ -30326,39 +30908,6 @@
   ]
  },
  {
-  "id": "9CO6M2HsoIA",
-  "title": "Slaughterbots",
-  "channel": "Stop Autonomous Weapons",
-  "channel_url": "https://www.youtube.com/@stopautonomousweapons7145",
-  "mentions": 2,
-  "points": 2,
-  "first_seen": "2017-11-18T21:24:56Z",
-  "last_seen": "2020-01-15T05:01:03Z",
-  "keywords": [
-   "stuart russell"
-  ],
-  "hn": [
-   {
-    "id": "15730785",
-    "story_id": 15730785,
-    "story_title": "Slaughterbots - Stuart Russell and Autonomous Weapons [video]",
-    "type": "story",
-    "points": 2,
-    "date": "2017-11-18",
-    "text": ""
-   },
-   {
-    "id": "22051864",
-    "story_id": 22051257,
-    "story_title": "How the U.S. military thinks about AI [audio]",
-    "type": "comment",
-    "points": 0,
-    "date": "2020-01-15",
-    "text": "The substantive part of this conversation comes about 35 minutes in, when Allen describes the DoD's five AI ethics principles: that any deployed AI systems must be \"Responsible, Equitable, Traceable, Reliable, and Governable.\" [1]. I think \"Responsible\" raises some hard questions. Today, any weapons"
-   }
-  ]
- },
- {
   "id": "KsZI5oXBC0k",
   "title": "Stuart Russell: Long-Term Future of Artificial Intelligence | Lex Fridman Podcast #9",
   "channel": "Lex Fridman",
@@ -30482,6 +31031,30 @@
   ]
  },
  {
+  "id": "pMYYx_im5QI",
+  "title": "Daniel Suarez: The kill decision shouldn't belong to a robot",
+  "channel": "TED",
+  "channel_url": "https://www.youtube.com/@TED",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-17T00:50:17Z",
+  "last_seen": "2026-11-17T00:50:17Z",
+  "keywords": [
+   "stuart russell"
+  ],
+  "hn": [
+   {
+    "id": "50525897",
+    "story_id": 50524728,
+    "story_title": "US will say \"no\" to global ban on killer robots",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-17",
+    "text": "> When Stuart Russell did the Slaughterbots film in 2017, some people thought it was over-the-top, and yet here we are.  https://en.wikipedia.org/wiki/Slaughterbots  Slaughterbots was a great way of illustrating the issue, but I think Daniel Saurez's \"Kill Decision\" talk is a lot more useful and mor"
+   }
+  ]
+ },
+ {
   "id": "9AAhTLa0dT0",
   "title": "Paul Christiano \u2014 Preventing an AI takeover",
   "channel": "Dwarkesh Patel",
@@ -30530,10 +31103,10 @@
   ]
  },
  {
-  "id": "KJtZARuO3JY",
-  "title": "Visualizing transformers and attention | Talk for TNG Big Tech Day '24",
-  "channel": "Grant Sanderson",
-  "channel_url": "https://www.youtube.com/@GrantSanderson",
+  "id": "LPZh9BOjkQs",
+  "title": "Large Language Models explained briefly",
+  "channel": "3Blue1Brown",
+  "channel_url": "https://www.youtube.com/@3blue1brown",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-11-27T19:39:06Z",
@@ -30578,10 +31151,10 @@
   ]
  },
  {
-  "id": "LPZh9BOjkQs",
-  "title": "Large Language Models explained briefly",
-  "channel": "3Blue1Brown",
-  "channel_url": "https://www.youtube.com/@3blue1brown",
+  "id": "KJtZARuO3JY",
+  "title": "Visualizing transformers and attention | Talk for TNG Big Tech Day '24",
+  "channel": "Grant Sanderson",
+  "channel_url": "https://www.youtube.com/@GrantSanderson",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-11-27T19:39:06Z",
@@ -30626,10 +31199,10 @@
   ]
  },
  {
-  "id": "SGZ6BttHMPw",
-  "title": "Neural networks [1.1] : Feedforward neural network - artificial neuron",
-  "channel": "Hugo Larochelle",
-  "channel_url": "https://www.youtube.com/@hugolarochelle",
+  "id": "PlhFWT7vAEw",
+  "title": "Deep Learning Lecture 1: Introduction",
+  "channel": "Nando de Freitas",
+  "channel_url": "https://www.youtube.com/@ProfNandoDF",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-06-11T14:19:12Z",
@@ -30650,10 +31223,10 @@
   ]
  },
  {
-  "id": "PlhFWT7vAEw",
-  "title": "Deep Learning Lecture 1: Introduction",
-  "channel": "Nando de Freitas",
-  "channel_url": "https://www.youtube.com/@ProfNandoDF",
+  "id": "SGZ6BttHMPw",
+  "title": "Neural networks [1.1] : Feedforward neural network - artificial neuron",
+  "channel": "Hugo Larochelle",
+  "channel_url": "https://www.youtube.com/@hugolarochelle",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-06-11T14:19:12Z",
@@ -31920,10 +32493,34 @@
   ]
  },
  {
-  "id": "_NeJ3Kg6OUo",
-  "title": "Silicon Valley - sales and product",
-  "channel": "Tracy Kennedy",
-  "channel_url": "https://www.youtube.com/@TracyKennedy",
+  "id": "q3eJ6m5B94s",
+  "title": "AI Game Development: Retro Revolution or the next Video Game Crash?",
+  "channel": "ZeroPage Homebrew",
+  "channel_url": "https://www.youtube.com/@ZeroPageHomebrew",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-28T05:54:44Z",
+  "last_seen": "2026-11-28T05:54:44Z",
+  "keywords": [
+   "ai hacking"
+  ],
+  "hn": [
+   {
+    "id": "50675112",
+    "story_id": 50673688,
+    "story_title": "Atari Homebrew Awards Cancelled",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-28",
+    "text": "I say give the community time to adjust without accusing them of backwardness. A big part of it was about enjoying the process of hacking these games together. Having an award winner just say \"I asked Claude to do it\" would totally change, and arguably ruin, the atmosphere. The award host still stre"
+   }
+  ]
+ },
+ {
+  "id": "YZFTaEenaHM",
+  "title": "Silicon Valley - Pied Piper's product",
+  "channel": "Scott Olson",
+  "channel_url": "https://www.youtube.com/@azkar1",
   "mentions": 1,
   "points": 0,
   "first_seen": "2026-06-16T00:20:59Z",
@@ -31944,10 +32541,10 @@
   ]
  },
  {
-  "id": "YZFTaEenaHM",
-  "title": "Silicon Valley - Pied Piper's product",
-  "channel": "Scott Olson",
-  "channel_url": "https://www.youtube.com/@azkar1",
+  "id": "_NeJ3Kg6OUo",
+  "title": "Silicon Valley - sales and product",
+  "channel": "Tracy Kennedy",
+  "channel_url": "https://www.youtube.com/@TracyKennedy",
   "mentions": 1,
   "points": 0,
   "first_seen": "2026-06-16T00:20:59Z",
@@ -32089,8 +32686,8 @@
   ]
  },
  {
-  "id": "-HzgcbRXUK8",
-  "title": "Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games | Lex Fridman Podcast #475",
+  "id": "DTPSeeKokdo",
+  "title": "Ezra Klein and Derek Thompson: Politics, Trump, AOC, Elon & DOGE | Lex Fridman Podcast #462",
   "channel": "Lex Fridman",
   "channel_url": "https://www.youtube.com/@lexfridman",
   "mentions": 1,
@@ -32113,8 +32710,8 @@
   ]
  },
  {
-  "id": "DTPSeeKokdo",
-  "title": "Ezra Klein and Derek Thompson: Politics, Trump, AOC, Elon & DOGE | Lex Fridman Podcast #462",
+  "id": "-HzgcbRXUK8",
+  "title": "Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games | Lex Fridman Podcast #475",
   "channel": "Lex Fridman",
   "channel_url": "https://www.youtube.com/@lexfridman",
   "mentions": 1,
@@ -32941,10 +33538,10 @@
   ]
  },
  {
-  "id": "NVGuFdX5guE",
-  "title": "You Need a Theme, Not a Goal",
-  "channel": "CGP Grey",
-  "channel_url": "https://www.youtube.com/@CGPGrey",
+  "id": "nm1TxQj9IsQ",
+  "title": "Master Your Sleep & Be More Alert When Awake",
+  "channel": "Andrew Huberman",
+  "channel_url": "https://www.youtube.com/@hubermanlab",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-01-22T15:46:12Z",
@@ -32965,10 +33562,10 @@
   ]
  },
  {
-  "id": "nm1TxQj9IsQ",
-  "title": "Master Your Sleep & Be More Alert When Awake",
-  "channel": "Andrew Huberman",
-  "channel_url": "https://www.youtube.com/@hubermanlab",
+  "id": "NVGuFdX5guE",
+  "title": "You Need a Theme, Not a Goal",
+  "channel": "CGP Grey",
+  "channel_url": "https://www.youtube.com/@CGPGrey",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-01-22T15:46:12Z",
@@ -33086,30 +33683,6 @@
   ]
  },
  {
-  "id": "MMggqenxuZc",
-  "title": "Half-Life 2's Invisible Tutorial",
-  "channel": "Game Maker's Toolkit",
-  "channel_url": "https://www.youtube.com/@GMTK",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2024-09-12T07:57:10Z",
-  "last_seen": "2024-09-12T07:57:10Z",
-  "keywords": [
-   "ai control problem"
-  ],
-  "hn": [
-   {
-    "id": "41518540",
-    "story_id": 41502343,
-    "story_title": "The quest for a Wiki-less game",
-    "type": "comment",
-    "points": 0,
-    "date": "2024-09-12",
-    "text": "The problem is that two different systems collide (in the example of Terraria). Having an open world game and a learning curve for the things the user needs to understand to progress. Looking up informations in a wiki most often happens when the game gets boring or overly complex for the player to h"
-   }
-  ]
- },
- {
   "id": "-GV814cWiAw",
   "title": "Can we Improve Tutorials for Complex Games?",
   "channel": "Game Maker's Toolkit",
@@ -33134,10 +33707,34 @@
   ]
  },
  {
-  "id": "I7aGC6Sp8zQ",
-  "title": "P-47 Pacific Theater, The Brisbane Tank And Why It Matters",
-  "channel": "Greg's Airplanes and Automobiles",
-  "channel_url": "https://www.youtube.com/@GregsAirplanesandAutomobiles",
+  "id": "MMggqenxuZc",
+  "title": "Half-Life 2's Invisible Tutorial",
+  "channel": "Game Maker's Toolkit",
+  "channel_url": "https://www.youtube.com/@GMTK",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2024-09-12T07:57:10Z",
+  "last_seen": "2024-09-12T07:57:10Z",
+  "keywords": [
+   "ai control problem"
+  ],
+  "hn": [
+   {
+    "id": "41518540",
+    "story_id": 41502343,
+    "story_title": "The quest for a Wiki-less game",
+    "type": "comment",
+    "points": 0,
+    "date": "2024-09-12",
+    "text": "The problem is that two different systems collide (in the example of Terraria). Having an open world game and a learning curve for the things the user needs to understand to progress. Looking up informations in a wiki most often happens when the game gets boring or overly complex for the player to h"
+   }
+  ]
+ },
+ {
+  "id": "590h3XIUfHg",
+  "title": "AMD 2017 Financial Analyst Day Live Stream !!! Vega revealed!!!",
+  "channel": "Dee Batch",
+  "channel_url": "https://www.youtube.com/@DeeBatch",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-06-20T02:19:06Z",
@@ -33158,10 +33755,10 @@
   ]
  },
  {
-  "id": "590h3XIUfHg",
-  "title": "AMD 2017 Financial Analyst Day Live Stream !!! Vega revealed!!!",
-  "channel": "Dee Batch",
-  "channel_url": "https://www.youtube.com/@DeeBatch",
+  "id": "I7aGC6Sp8zQ",
+  "title": "P-47 Pacific Theater, The Brisbane Tank And Why It Matters",
+  "channel": "Greg's Airplanes and Automobiles",
+  "channel_url": "https://www.youtube.com/@GregsAirplanesandAutomobiles",
   "mentions": 1,
   "points": 0,
   "first_seen": "2024-06-20T02:19:06Z",
@@ -33531,40 +34128,6 @@
   ]
  },
  {
-  "id": "tAAiiKteM-U",
-  "title": "Superman's Dilemma | Robot Chicken Homage",
-  "channel": "ArtCraft Studios",
-  "channel_url": "https://www.youtube.com/@OfficialArtCraftStudios",
-  "mentions": 2,
-  "points": 0,
-  "first_seen": "2025-06-01T22:01:14Z",
-  "last_seen": "2026-01-08T14:52:36Z",
-  "keywords": [
-   "ai control problem",
-   "ai model weights"
-  ],
-  "hn": [
-   {
-    "id": "44154055",
-    "story_id": 44153795,
-    "story_title": "Making $1M from my personal projects",
-    "type": "comment",
-    "points": 0,
-    "date": "2025-06-01",
-    "text": "Yeah! It held at that revenue for over a year, but that was several years ago. Then the market filled out. I stopped working on it (and listening to customers) to pursue other things. I'm about to open source our desktop AI VFX compositing and animation tools:  https://www.youtube.com/watch?v=tAAiiK"
-   },
-   {
-    "id": "46541704",
-    "story_id": 46540660,
-    "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-01-08",
-    "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and the"
-   }
-  ]
- },
- {
   "id": "v_2We_QQfPg",
   "title": "\"To Catch a Predator\" but the predator is the Predator",
   "channel": "Cool Giant",
@@ -33601,6 +34164,40 @@
    "ai control problem"
   ],
   "hn": [
+   {
+    "id": "46541704",
+    "story_id": 46540660,
+    "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-01-08",
+    "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and the"
+   }
+  ]
+ },
+ {
+  "id": "tAAiiKteM-U",
+  "title": "Superman's Dilemma | Robot Chicken Homage",
+  "channel": "ArtCraft Studios",
+  "channel_url": "https://www.youtube.com/@OfficialArtCraftStudios",
+  "mentions": 2,
+  "points": 0,
+  "first_seen": "2025-06-01T22:01:14Z",
+  "last_seen": "2026-01-08T14:52:36Z",
+  "keywords": [
+   "ai control problem",
+   "ai model weights"
+  ],
+  "hn": [
+   {
+    "id": "44154055",
+    "story_id": 44153795,
+    "story_title": "Making $1M from my personal projects",
+    "type": "comment",
+    "points": 0,
+    "date": "2025-06-01",
+    "text": "Yeah! It held at that revenue for over a year, but that was several years ago. Then the market filled out. I stopped working on it (and listening to customers) to pursue other things. I'm about to open source our desktop AI VFX compositing and animation tools:  https://www.youtube.com/watch?v=tAAiiK"
+   },
    {
     "id": "46541704",
     "story_id": 46540660,
@@ -34264,8 +34861,8 @@
   ]
  },
  {
-  "id": "h9VjFpInLiU",
-  "title": "Call of Duty Zombies Is Officially in VR! - World at War VR Mod",
+  "id": "UQJZKjkRzyI",
+  "title": "Simpsons Hit & Run Is a FULL VR Game Now... On Quest 3!",
   "channel": "Beardo Benjo",
   "channel_url": "https://www.youtube.com/@BeardoBenjo",
   "mentions": 1,
@@ -34360,30 +34957,6 @@
   ]
  },
  {
-  "id": "F0Mpqk2X3ww",
-  "title": "You\u2019ve Never Played Zelda Like This...",
-  "channel": "Beardo Benjo",
-  "channel_url": "https://www.youtube.com/@BeardoBenjo",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2026-09-14T22:45:49Z",
-  "last_seen": "2026-09-14T22:45:49Z",
-  "keywords": [
-   "ai doom"
-  ],
-  "hn": [
-   {
-    "id": "49705287",
-    "story_id": 49700661,
-    "story_title": "Steam Frame starts at $1059",
-    "type": "comment",
-    "points": 0,
-    "date": "2026-09-14",
-    "text": "I've been astounded by how many older games are suddenly getting surprisingly good VR ports/mods (I suspect AI-assisted tooling is playing a role in some of this) There's a youtuber Beardo Benjo who has been documenting a bunch of them where some are tethered to a PC while others have been ported to"
-   }
-  ]
- },
- {
   "id": "wXho2LdD1qo",
   "title": "Cyberpunk 2077 Is Finally a Real VR Game!",
   "channel": "Beardo Benjo",
@@ -34408,8 +34981,8 @@
   ]
  },
  {
-  "id": "AkxVI2KEKrk",
-  "title": "DOOM Is the Best VR Mod of 2026... So Far",
+  "id": "h9VjFpInLiU",
+  "title": "Call of Duty Zombies Is Officially in VR! - World at War VR Mod",
   "channel": "Beardo Benjo",
   "channel_url": "https://www.youtube.com/@BeardoBenjo",
   "mentions": 1,
@@ -34504,8 +35077,32 @@
   ]
  },
  {
-  "id": "UQJZKjkRzyI",
-  "title": "Simpsons Hit & Run Is a FULL VR Game Now... On Quest 3!",
+  "id": "AkxVI2KEKrk",
+  "title": "DOOM Is the Best VR Mod of 2026... So Far",
+  "channel": "Beardo Benjo",
+  "channel_url": "https://www.youtube.com/@BeardoBenjo",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-09-14T22:45:49Z",
+  "last_seen": "2026-09-14T22:45:49Z",
+  "keywords": [
+   "ai doom"
+  ],
+  "hn": [
+   {
+    "id": "49705287",
+    "story_id": 49700661,
+    "story_title": "Steam Frame starts at $1059",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-09-14",
+    "text": "I've been astounded by how many older games are suddenly getting surprisingly good VR ports/mods (I suspect AI-assisted tooling is playing a role in some of this) There's a youtuber Beardo Benjo who has been documenting a bunch of them where some are tethered to a PC while others have been ported to"
+   }
+  ]
+ },
+ {
+  "id": "F0Mpqk2X3ww",
+  "title": "You\u2019ve Never Played Zelda Like This...",
   "channel": "Beardo Benjo",
   "channel_url": "https://www.youtube.com/@BeardoBenjo",
   "mentions": 1,
@@ -34793,10 +35390,10 @@
   ]
  },
  {
-  "id": "jbYgza4NNk8",
-  "title": "How can science and business team up for the long (health) haul?",
-  "channel": "TEDMED",
-  "channel_url": "https://www.youtube.com/@TEDMED",
+  "id": "V48M5j-6zdE",
+  "title": "Cynthia Kenyon: Experiments that hint of longer lives",
+  "channel": "TED",
+  "channel_url": "https://www.youtube.com/@TED",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-03-05T06:58:39Z",
@@ -34817,10 +35414,10 @@
   ]
  },
  {
-  "id": "V48M5j-6zdE",
-  "title": "Cynthia Kenyon: Experiments that hint of longer lives",
-  "channel": "TED",
-  "channel_url": "https://www.youtube.com/@TED",
+  "id": "jbYgza4NNk8",
+  "title": "How can science and business team up for the long (health) haul?",
+  "channel": "TEDMED",
+  "channel_url": "https://www.youtube.com/@TEDMED",
   "mentions": 1,
   "points": 0,
   "first_seen": "2015-03-05T06:58:39Z",
@@ -35084,8 +35681,8 @@
   ]
  },
  {
-  "id": "Z2XlNfCtxwI",
-  "title": "GTC 2019 Keynote with NVIDIA CEO Jensen Huang",
+  "id": "PWcNlRI00jo",
+  "title": "GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang",
   "channel": "NVIDIA",
   "channel_url": "https://www.youtube.com/@NVIDIA",
   "mentions": 1,
@@ -35132,8 +35729,8 @@
   ]
  },
  {
-  "id": "PWcNlRI00jo",
-  "title": "GTC Sept 2022 Keynote with NVIDIA CEO Jensen Huang",
+  "id": "Z2XlNfCtxwI",
+  "title": "GTC 2019 Keynote with NVIDIA CEO Jensen Huang",
   "channel": "NVIDIA",
   "channel_url": "https://www.youtube.com/@NVIDIA",
   "mentions": 1,
@@ -35358,6 +35955,30 @@
   ]
  },
  {
+  "id": "Y3zb4o47yqA",
+  "title": "Unitree Introducing: H2-X Kung Fu Legend Guardian",
+  "channel": "Unitree Robotics",
+  "channel_url": "https://www.youtube.com/@unitreerobotics",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-20T18:54:10Z",
+  "last_seen": "2026-11-20T18:54:10Z",
+  "keywords": [
+   "frontier ai"
+  ],
+  "hn": [
+   {
+    "id": "50579888",
+    "story_id": 50574968,
+    "story_title": "Levent Alp\u00f6ge claims proof of the Generalized Riemann Hypothesis [pdf]",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-20",
+    "text": "Have you seen the progress in robotics lately? They aren't yet at a level you described, but quite close - so I'd say it would be possible in 3 years even without intelligence explosion. (E.g. if all frontier AI research stops we'll still have improvements in robotics.) There are already Unitree rob"
+   }
+  ]
+ },
+ {
   "id": "vgYi3Wr7v_g",
   "title": "Say hello to GPT-4o",
   "channel": "OpenAI",
@@ -35498,6 +36119,54 @@
     "points": 0,
     "date": "2026-08-20",
     "text": "Hate to comment more on the drama, but it's only after watching Andrew Kelley's talk at Software Should Work [1] that I realized how philosophically different he is from Jarred and the broader SF AI/VC sphere. Here he is in a conference talking about agency, enshittification, and learning to deprogr"
+   }
+  ]
+ },
+ {
+  "id": "OdMpNiByntM",
+  "title": "Inkling 2 Mini Is INSANE \u2013 Is THIS the BEST Local AI Model?",
+  "channel": "Bijan Bowen",
+  "channel_url": "https://www.youtube.com/@Bijanbowen",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-21T20:10:51Z",
+  "last_seen": "2026-11-21T20:10:51Z",
+  "keywords": [
+   "frontier ai"
+  ],
+  "hn": [
+   {
+    "id": "50593156",
+    "story_id": 50591853,
+    "story_title": "Inkling-2-Mini in 5.4 GB Memory",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-21",
+    "text": "Yeah, this model is ~comparable to Opus 4.6. That was, not too long ago, a frontier model. I didn't find any non-sloppy factual report, but this channel has a good video on it:  https://www.youtube.com/watch?v=OdMpNiByntM"
+   }
+  ]
+ },
+ {
+  "id": "Ed9YfSJFuZc",
+  "title": "WASD Engine: the Ultimate Open-Source Harness for AI Game Dev",
+  "channel": "WASD Engine",
+  "channel_url": "https://www.youtube.com/@wasdengine",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-20T17:28:35Z",
+  "last_seen": "2026-11-20T17:28:35Z",
+  "keywords": [
+   "frontier ai"
+  ],
+  "hn": [
+   {
+    "id": "50578509",
+    "story_id": 50578508,
+    "story_title": "Open-source harness that makes Claude better for game dev",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-20",
+    "text": "WASD Engine is an open-source MCP server and desktop app that makes Claude or any agent much better at making games. Most AI slop games look blocky and sound robotic because Claude builds them entirely in code so I made a harness to fix that. It gives Claude a real studio setup, tuned specifically f"
    }
   ]
  },
@@ -35815,6 +36484,30 @@
   ]
  },
  {
+  "id": "lwfewYL7X0o",
+  "title": "Jacob Coxon vs. Robin Hanson: Should We Slow Down AI?",
+  "channel": "Y Combinator",
+  "channel_url": "https://www.youtube.com/@ycombinator",
+  "mentions": 1,
+  "points": 116,
+  "first_seen": "2026-11-19T18:47:16Z",
+  "last_seen": "2026-11-19T18:47:16Z",
+  "keywords": [
+   "frontier ai"
+  ],
+  "hn": [
+   {
+    "id": "50564366",
+    "story_id": 50564366,
+    "story_title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
+    "type": "story",
+    "points": 116,
+    "date": "2026-11-19",
+    "text": ""
+   }
+  ]
+ },
+ {
   "id": "aE3gPh2CC9I",
   "title": "Anthropic's Co-Founder and Top Economist on Doing Research at the AI Frontier | Odd Lots",
   "channel": "Bloomberg Podcasts",
@@ -35911,10 +36604,10 @@
   ]
  },
  {
-  "id": "_5yJZUyr_cM",
-  "title": "Talking Heads - Life During Wartime",
-  "channel": "ElvisGG",
-  "channel_url": "https://www.youtube.com/@ElvisGG",
+  "id": "BD2kWCfTcaU",
+  "title": "Big Audio Dynamite - Medicine Show (Official Video)",
+  "channel": "bigaudiodynamiteVEVO",
+  "channel_url": "https://www.youtube.com/@bigaudiodynamiteVEVO",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-11-18T07:58:03Z",
@@ -35935,10 +36628,10 @@
   ]
  },
  {
-  "id": "BD2kWCfTcaU",
-  "title": "Big Audio Dynamite - Medicine Show (Official Video)",
-  "channel": "bigaudiodynamiteVEVO",
-  "channel_url": "https://www.youtube.com/@bigaudiodynamiteVEVO",
+  "id": "_5yJZUyr_cM",
+  "title": "Talking Heads - Life During Wartime",
+  "channel": "ElvisGG",
+  "channel_url": "https://www.youtube.com/@ElvisGG",
   "mentions": 1,
   "points": 0,
   "first_seen": "2025-11-18T07:58:03Z",
@@ -36103,6 +36796,30 @@
   ]
  },
  {
+  "id": "M1WhY3qcJjE",
+  "title": "Transportation Secretary Sean Duffy is speaking on FAA ground stop",
+  "channel": "WBRC 6 News",
+  "channel_url": "https://www.youtube.com/@WBRC6NewsOnYourSide",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-14T03:15:32Z",
+  "last_seen": "2026-11-14T03:15:32Z",
+  "keywords": [
+   "ai cyber"
+  ],
+  "hn": [
+   {
+    "id": "50493408",
+    "story_id": 50489641,
+    "story_title": "FAA issues national ground stop",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-14",
+    "text": "Press conference\n https://www.youtube.com/live/M1WhY3qcJjE?si=KUFvgHO-EepCi1v6  Notably, the problem was described as \"routers overloaded with data\".  When directly questioned if this could be a cyber attack or rogue ai agent the Sec/Homeland responded \"there's nothing completely certain now.\""
+   }
+  ]
+ },
+ {
   "id": "17_HcR95YBc",
   "title": "Why I'm (sort of) not worried about AI",
   "channel": "JackConteExtras",
@@ -36199,10 +36916,34 @@
   ]
  },
  {
-  "id": "UqzVSvqXJYg",
-  "title": "Will Wright and Brian Eno - Generative Systems",
-  "channel": "FORA.tv",
-  "channel_url": "https://www.youtube.com/@foratv",
+  "id": "DLCb1UV5bzU",
+  "title": "Ed Fredkin Talks About John Cocke - 4 May 1990",
+  "channel": "Mary Van Deusen FanVids",
+  "channel_url": "https://www.youtube.com/@MaryVanDeusenFanVids",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2023-07-06T08:47:49Z",
+  "last_seen": "2023-07-06T08:47:49Z",
+  "keywords": [
+   "llm exploit"
+  ],
+  "hn": [
+   {
+    "id": "36613058",
+    "story_id": 36597460,
+    "story_title": "Demoscene accepted as UNESCO cultural heritage in The Netherlands",
+    "type": "comment",
+    "points": 0,
+    "date": "2023-07-06",
+    "text": "Thank you, that's an interesting response to his quotes, too! Like the proverbial plate of shrimp, this stuff has been coming up a lot recently, so I've been researching and recombining ideas from Will's old talks about Spore and with Brian Eno, David MacKay's Dasher text input system, and I've also"
+   }
+  ]
+ },
+ {
+  "id": "Dfc-DQorohc",
+  "title": "Playing with Time | Brian Eno and Will Wright",
+  "channel": "The Long Now Foundation",
+  "channel_url": "https://www.youtube.com/@longnow",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-07-06T08:47:49Z",
@@ -36247,34 +36988,10 @@
   ]
  },
  {
-  "id": "DLCb1UV5bzU",
-  "title": "Ed Fredkin Talks About John Cocke - 4 May 1990",
-  "channel": "Mary Van Deusen FanVids",
-  "channel_url": "https://www.youtube.com/@MaryVanDeusenFanVids",
-  "mentions": 1,
-  "points": 0,
-  "first_seen": "2023-07-06T08:47:49Z",
-  "last_seen": "2023-07-06T08:47:49Z",
-  "keywords": [
-   "llm exploit"
-  ],
-  "hn": [
-   {
-    "id": "36613058",
-    "story_id": 36597460,
-    "story_title": "Demoscene accepted as UNESCO cultural heritage in The Netherlands",
-    "type": "comment",
-    "points": 0,
-    "date": "2023-07-06",
-    "text": "Thank you, that's an interesting response to his quotes, too! Like the proverbial plate of shrimp, this stuff has been coming up a lot recently, so I've been researching and recombining ideas from Will's old talks about Spore and with Brian Eno, David MacKay's Dasher text input system, and I've also"
-   }
-  ]
- },
- {
-  "id": "Dfc-DQorohc",
-  "title": "Playing with Time | Brian Eno and Will Wright",
-  "channel": "The Long Now Foundation",
-  "channel_url": "https://www.youtube.com/@longnow",
+  "id": "UqzVSvqXJYg",
+  "title": "Will Wright and Brian Eno - Generative Systems",
+  "channel": "FORA.tv",
+  "channel_url": "https://www.youtube.com/@foratv",
   "mentions": 1,
   "points": 0,
   "first_seen": "2023-07-06T08:47:49Z",
@@ -36439,10 +37156,10 @@
   ]
  },
  {
-  "id": "1tSqSMOyNFE",
-  "title": "How We\u2019re Fooled By Statistics",
-  "channel": "Veritasium",
-  "channel_url": "https://www.youtube.com/@veritasium",
+  "id": "jpw2ebhTSKs",
+  "title": "Valve Song: COUNT TO THREE \u25a0 feat. Ellen McLain (official GLaDOS), The Stupendium & Gabe Newell",
+  "channel": "The Chalkeaters",
+  "channel_url": "https://www.youtube.com/@TheChalkeaters",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-05-12T07:47:50Z",
@@ -36463,10 +37180,10 @@
   ]
  },
  {
-  "id": "jpw2ebhTSKs",
-  "title": "Valve Song: COUNT TO THREE \u25a0 feat. Ellen McLain (official GLaDOS), The Stupendium & Gabe Newell",
-  "channel": "The Chalkeaters",
-  "channel_url": "https://www.youtube.com/@TheChalkeaters",
+  "id": "1tSqSMOyNFE",
+  "title": "How We\u2019re Fooled By Statistics",
+  "channel": "Veritasium",
+  "channel_url": "https://www.youtube.com/@veritasium",
   "mentions": 1,
   "points": 0,
   "first_seen": "2021-05-12T07:47:50Z",
@@ -36813,6 +37530,30 @@
     "points": 0,
     "date": "2026-10-30",
     "text": "AFAICT there are several things that affect the size of the model: 1. the number of transformer layers -- e.g. each layer adds the ability to provide more information to the residual stream [1], [2]; each layer is `tokens * features * active context` 2. the number of tokens -- the more tokens there "
+   }
+  ]
+ },
+ {
+  "id": "WJpeW9lCSUM",
+  "title": "NVIDIA's Nemotron Bolt 74B-A9B 2 Bit",
+  "channel": "Sam Witteveen",
+  "channel_url": "https://www.youtube.com/@samwitteveenai",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-11-18T17:52:30Z",
+  "last_seen": "2026-11-18T17:52:30Z",
+  "keywords": [
+   "ai model weights"
+  ],
+  "hn": [
+   {
+    "id": "50549595",
+    "story_id": 50548021,
+    "story_title": "Seven new models at scalable price-performance",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-11-18",
+    "text": "> These are 90-95% cheaper than Anthropic. I'd prefer open source, too, but this has nothing to do with Windows Phone OS (which failed because of network effects). FWIW it is worth noting that the GP's suggestion is more in line with Microsoft's own stated belief in the future of \"unmetered AI\". At "
    }
   ]
  },
@@ -37354,10 +38095,10 @@
   ]
  },
  {
-  "id": "SGJ5cZnoodY",
-  "title": "Shenzhen: The Silicon Valley of Hardware (Full Documentary) | Future Cities | WIRED",
-  "channel": "WIRED Investigations",
-  "channel_url": "https://www.youtube.com/@WIREDInvestigations",
+  "id": "WXuK6gekU1Y",
+  "title": "AlphaGo - The Movie | Full award-winning documentary",
+  "channel": "Google DeepMind",
+  "channel_url": "https://www.youtube.com/@googledeepmind",
   "mentions": 1,
   "points": 0,
   "first_seen": "2022-09-11T23:05:32Z",
@@ -37378,10 +38119,10 @@
   ]
  },
  {
-  "id": "WXuK6gekU1Y",
-  "title": "AlphaGo - The Movie | Full award-winning documentary",
-  "channel": "Google DeepMind",
-  "channel_url": "https://www.youtube.com/@googledeepmind",
+  "id": "SGJ5cZnoodY",
+  "title": "Shenzhen: The Silicon Valley of Hardware (Full Documentary) | Future Cities | WIRED",
+  "channel": "WIRED Investigations",
+  "channel_url": "https://www.youtube.com/@WIREDInvestigations",
   "mentions": 1,
   "points": 0,
   "first_seen": "2022-09-11T23:05:32Z",
@@ -37858,8 +38599,8 @@
   ]
  },
  {
-  "id": "TORqB4gTqUM",
-  "title": "I Built a Voice-Controlled JARVIS at 16 \u2014 Meet Miliana (My AI Partner)",
+  "id": "ROkvzCi-ueU",
+  "title": "My AI Assistant Miliana Built a Remote-Control Car with Voice \u2014 Full Project Build",
   "channel": "NAKST Studio",
   "channel_url": "https://www.youtube.com/@NAKSTStudio",
   "mentions": 1,
@@ -37882,8 +38623,8 @@
   ]
  },
  {
-  "id": "ROkvzCi-ueU",
-  "title": "My AI Assistant Miliana Built a Remote-Control Car with Voice \u2014 Full Project Build",
+  "id": "TORqB4gTqUM",
+  "title": "I Built a Voice-Controlled JARVIS at 16 \u2014 Meet Miliana (My AI Partner)",
   "channel": "NAKST Studio",
   "channel_url": "https://www.youtube.com/@NAKSTStudio",
   "mentions": 1,
@@ -38214,6 +38955,30 @@
     "points": 0,
     "date": "2026-02-11",
     "text": "And you are forgetting the fact that things like vast.ai subscriptions would STILL be more expensive than Openrouter's api pricing and even more so in the case of AI subscriptions which actively LOSE money for the company. So I would still point out the GP (Original comment) where yes, it might not "
+   }
+  ]
+ },
+ {
+  "id": "VkOWmU-9Irk",
+  "title": "Rep. Thomas Massie Dismisses NVIDIA Scandal, Says Chips Are Sold at Best Buy |TMZ DC",
+  "channel": "TMZ Clips",
+  "channel_url": "https://www.youtube.com/@TMZShortClips",
+  "mentions": 1,
+  "points": 0,
+  "first_seen": "2026-12-04T05:18:31Z",
+  "last_seen": "2026-12-04T05:18:31Z",
+  "keywords": [
+   "ai privacy"
+  ],
+  "hn": [
+   {
+    "id": "50756741",
+    "story_id": 50753804,
+    "story_title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
+    "type": "comment",
+    "points": 0,
+    "date": "2026-12-04",
+    "text": "Ironically, there seems to be broad consensus on wanting to transform Nvidia into the \"Huawei of the US\". A DGX Spark is rapidly approaching 10k, but at least I can still buy one and, in the future, might even run genuinely open \"commons models\" on it - with my privacy fully intact. The labs and the"
    }
   ]
  },

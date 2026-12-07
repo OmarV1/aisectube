@@ -72,7 +72,7 @@
   ]
  },
  {
-  "video_id": "tr1tTJk32uk",
+  "video_id": "-YJgcTCSzU0",
   "hn_id": "41943991",
   "type": "comment",
   "story_id": 41943931,
@@ -87,7 +87,7 @@
   ]
  },
  {
-  "video_id": "-YJgcTCSzU0",
+  "video_id": "tr1tTJk32uk",
   "hn_id": "41943991",
   "type": "comment",
   "story_id": 41943931,
@@ -343,7 +343,6 @@
    "llm security",
    "ai security",
    "machine learning security",
-   "carlini",
    "goodfellow",
    "llm attack",
    "ai model weights"
@@ -434,7 +433,7 @@
   ]
  },
  {
-  "video_id": "iI8UUu9g8iI",
+  "video_id": "w-CGSQAO5-Q",
   "hn_id": "43141445",
   "type": "comment",
   "story_id": 43139811,
@@ -448,7 +447,7 @@
   ]
  },
  {
-  "video_id": "w-CGSQAO5-Q",
+  "video_id": "iI8UUu9g8iI",
   "hn_id": "43141445",
   "type": "comment",
   "story_id": 43139811,
@@ -588,20 +587,6 @@
   ]
  },
  {
-  "video_id": "HUEvRyemKSg",
-  "hn_id": "10907815",
-  "type": "comment",
-  "story_id": 10907298,
-  "story_title": "Intel Software Guard Extensions \u2013 Memory Encryption Engine",
-  "points": 0,
-  "author": "pdkl95",
-  "created_at": "2016-01-15T07:37:55Z",
-  "text": "[ assume any use of the word \"you\" is \"you (HN readers in general)\" ] Intel and Microsoft  et al [1] have been trying to lock down the PC for a long time. This is just the latest version of what used to be known as \"Trusted Computing\". You may have heard about it in the early/mid 2000s by the name \"Palladium\"[2]. Why? It's partly a very-misguided approach to \"security\" (which is often defined as security for the software vendor, not the owner of the machine, aka DRM), and this crosses over into the attempts at extending copyright into some sort of property right trump card[3], but this is real",
-  "keywords": [
-   "jailbreaking"
-  ]
- },
- {
   "video_id": "nypRYpVKc5Y",
   "hn_id": "10907815",
   "type": "comment",
@@ -617,6 +602,20 @@
  },
  {
   "video_id": "DWg2qEEa9CE",
+  "hn_id": "10907815",
+  "type": "comment",
+  "story_id": 10907298,
+  "story_title": "Intel Software Guard Extensions \u2013 Memory Encryption Engine",
+  "points": 0,
+  "author": "pdkl95",
+  "created_at": "2016-01-15T07:37:55Z",
+  "text": "[ assume any use of the word \"you\" is \"you (HN readers in general)\" ] Intel and Microsoft  et al [1] have been trying to lock down the PC for a long time. This is just the latest version of what used to be known as \"Trusted Computing\". You may have heard about it in the early/mid 2000s by the name \"Palladium\"[2]. Why? It's partly a very-misguided approach to \"security\" (which is often defined as security for the software vendor, not the owner of the machine, aka DRM), and this crosses over into the attempts at extending copyright into some sort of property right trump card[3], but this is real",
+  "keywords": [
+   "jailbreaking"
+  ]
+ },
+ {
+  "video_id": "HUEvRyemKSg",
   "hn_id": "10907815",
   "type": "comment",
   "story_id": 10907298,
@@ -784,7 +783,7 @@
   ]
  },
  {
-  "video_id": "_SpptYg_0Rs",
+  "video_id": "ESXOAJRdcwQ",
   "hn_id": "26689525",
   "type": "comment",
   "story_id": 26688295,
@@ -798,7 +797,7 @@
   ]
  },
  {
-  "video_id": "ESXOAJRdcwQ",
+  "video_id": "_SpptYg_0Rs",
   "hn_id": "26689525",
   "type": "comment",
   "story_id": 26688295,
@@ -1174,7 +1173,7 @@
   ]
  },
  {
-  "video_id": "kb5I3JcA5bA",
+  "video_id": "dBgNEbQDX3k",
   "hn_id": "17375608",
   "type": "comment",
   "story_id": 17368139,
@@ -1189,7 +1188,7 @@
   ]
  },
  {
-  "video_id": "dBgNEbQDX3k",
+  "video_id": "kb5I3JcA5bA",
   "hn_id": "17375608",
   "type": "comment",
   "story_id": 17368139,
@@ -1219,7 +1218,7 @@
   ]
  },
  {
-  "video_id": "0vL4HLTZQ_Q",
+  "video_id": "t-lMIGV-dUI",
   "hn_id": "21293378",
   "type": "comment",
   "story_id": 21280352,
@@ -1234,7 +1233,7 @@
   ]
  },
  {
-  "video_id": "t-lMIGV-dUI",
+  "video_id": "0vL4HLTZQ_Q",
   "hn_id": "21293378",
   "type": "comment",
   "story_id": 21280352,
@@ -1451,7 +1450,7 @@
   ]
  },
  {
-  "video_id": "_uNkubEHfQU",
+  "video_id": "I39sxwYKlEE",
   "hn_id": "22080507",
   "type": "comment",
   "story_id": 22069204,
@@ -1466,7 +1465,7 @@
   ]
  },
  {
-  "video_id": "I39sxwYKlEE",
+  "video_id": "_uNkubEHfQU",
   "hn_id": "22080507",
   "type": "comment",
   "story_id": 22069204,
@@ -1671,39 +1670,7 @@
   ]
  },
  {
-  "video_id": "U07ZxBE6iY8",
-  "hn_id": "34156307",
-  "type": "comment",
-  "story_id": 34155585,
-  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2022-12-28T01:17:42Z",
-  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
-  "keywords": [
-   "ai safety",
-   "ai security",
-   "ai risk"
-  ]
- },
- {
-  "video_id": "YrwkNp_AOjQ",
-  "hn_id": "34156307",
-  "type": "comment",
-  "story_id": 34155585,
-  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2022-12-28T01:17:42Z",
-  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
-  "keywords": [
-   "ai safety",
-   "ai security",
-   "ai risk"
-  ]
- },
- {
-  "video_id": "JN-kajBcyew",
+  "video_id": "9sCYxE0_W-s",
   "hn_id": "34156307",
   "type": "comment",
   "story_id": 34155585,
@@ -1720,6 +1687,22 @@
  },
  {
   "video_id": "rmkFrv80b7Y",
+  "hn_id": "34156307",
+  "type": "comment",
+  "story_id": 34155585,
+  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2022-12-28T01:17:42Z",
+  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
+  "keywords": [
+   "ai safety",
+   "ai security",
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "YrwkNp_AOjQ",
   "hn_id": "34156307",
   "type": "comment",
   "story_id": 34155585,
@@ -1767,7 +1750,39 @@
   ]
  },
  {
-  "video_id": "9sCYxE0_W-s",
+  "video_id": "Qxth7F8Y5jM",
+  "hn_id": "34156307",
+  "type": "comment",
+  "story_id": 34155585,
+  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2022-12-28T01:17:42Z",
+  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
+  "keywords": [
+   "ai safety",
+   "ai security",
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "U07ZxBE6iY8",
+  "hn_id": "34156307",
+  "type": "comment",
+  "story_id": 34155585,
+  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2022-12-28T01:17:42Z",
+  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
+  "keywords": [
+   "ai safety",
+   "ai security",
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "JN-kajBcyew",
   "hn_id": "34156307",
   "type": "comment",
   "story_id": 34155585,
@@ -1799,22 +1814,6 @@
   ]
  },
  {
-  "video_id": "Qxth7F8Y5jM",
-  "hn_id": "34156307",
-  "type": "comment",
-  "story_id": 34155585,
-  "story_title": "Tesla stock marks lowest close in years as investors worry about Musk\u2019s focus",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2022-12-28T01:17:42Z",
-  "text": "Let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and SpaceX has such a big effect no the company...\" -Elon Musk",
-  "keywords": [
-   "ai safety",
-   "ai security",
-   "ai risk"
-  ]
- },
- {
   "video_id": "4k6-AI_X1qE",
   "hn_id": "34141867",
   "type": "comment",
@@ -1828,22 +1827,6 @@
    "ai safety",
    "ai risk",
    "ai control problem"
-  ]
- },
- {
-  "video_id": "Qxth7F8Y5jM",
-  "hn_id": "34139156",
-  "type": "comment",
-  "story_id": 34110873,
-  "story_title": "Brutal week sees Tesla shares lose $80B in market value",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2022-12-26T16:34:47Z",
-  "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and S",
-  "keywords": [
-   "ai safety",
-   "ai security",
-   "ai risk"
   ]
  },
  {
@@ -1864,6 +1847,22 @@
  },
  {
   "video_id": "JN-kajBcyew",
+  "hn_id": "34139156",
+  "type": "comment",
+  "story_id": 34110873,
+  "story_title": "Brutal week sees Tesla shares lose $80B in market value",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2022-12-26T16:34:47Z",
+  "text": "Play the attrition game for a couple of years, huh? Then let's walk through the math, and review Elon Musk's own words and numbers... Why you should NEVER believe Elon Musk! (Part 33 \u2153):  https://www.youtube.com/watch?v=YrwkNp_AOjQ&t=2m58s  [...] >But Musk is adamant that his amazing decision making is what drives what happens at Tesla. >It is Tesla that has lost HALF A TRILLION DOLLARS, five hundred BILLION dollars off its market cap this year. >But Elon Musk was so proud about the money he could save Tesla in a half hour meeting. >\"Every good hour or even minute of thinking about Tesla and S",
+  "keywords": [
+   "ai safety",
+   "ai security",
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "Qxth7F8Y5jM",
   "hn_id": "34139156",
   "type": "comment",
   "story_id": 34110873,
@@ -2509,6 +2508,38 @@
   ]
  },
  {
+  "video_id": "JPwU1FNhMOA",
+  "hn_id": "38545732",
+  "type": "comment",
+  "story_id": 38544729,
+  "story_title": "Gemini AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2023-12-06T16:08:01Z",
+  "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  https://www.youtube.com/watch?v=JPwU1FNhMOA  - understanding direction of light and plants *  https://www.youtube.com/watch?v=D64QD7Swr3s  - multimodal understanding of audio *  https://www.youtube.com/watch?v=v5tRc_5-8G4  - helping a user with complex requests and showing some of the 'thinking' it is",
+  "keywords": [
+   "ai safety",
+   "openai safety",
+   "ai privacy"
+  ]
+ },
+ {
+  "video_id": "v5tRc_5-8G4",
+  "hn_id": "38545732",
+  "type": "comment",
+  "story_id": 38544729,
+  "story_title": "Gemini AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2023-12-06T16:08:01Z",
+  "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  https://www.youtube.com/watch?v=JPwU1FNhMOA  - understanding direction of light and plants *  https://www.youtube.com/watch?v=D64QD7Swr3s  - multimodal understanding of audio *  https://www.youtube.com/watch?v=v5tRc_5-8G4  - helping a user with complex requests and showing some of the 'thinking' it is",
+  "keywords": [
+   "ai safety",
+   "openai safety",
+   "ai privacy"
+  ]
+ },
+ {
   "video_id": "sPiOP_CB54A",
   "hn_id": "38545732",
   "type": "comment",
@@ -2557,38 +2588,6 @@
   ]
  },
  {
-  "video_id": "JPwU1FNhMOA",
-  "hn_id": "38545732",
-  "type": "comment",
-  "story_id": 38544729,
-  "story_title": "Gemini AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2023-12-06T16:08:01Z",
-  "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  https://www.youtube.com/watch?v=JPwU1FNhMOA  - understanding direction of light and plants *  https://www.youtube.com/watch?v=D64QD7Swr3s  - multimodal understanding of audio *  https://www.youtube.com/watch?v=v5tRc_5-8G4  - helping a user with complex requests and showing some of the 'thinking' it is",
-  "keywords": [
-   "ai safety",
-   "openai safety",
-   "ai privacy"
-  ]
- },
- {
-  "video_id": "v5tRc_5-8G4",
-  "hn_id": "38545732",
-  "type": "comment",
-  "story_id": 38544729,
-  "story_title": "Gemini AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2023-12-06T16:08:01Z",
-  "text": "To add to my comment above: Google DeepMind put out 16 videos about Gemini today, the total watch time at 1x speed is about 45 mins. I've now watched them all (at >1x speed). In my opinion, the best ones are: *  https://www.youtube.com/watch?v=UIZAiXYceBI  - variety of video/sight capabilities *  https://www.youtube.com/watch?v=JPwU1FNhMOA  - understanding direction of light and plants *  https://www.youtube.com/watch?v=D64QD7Swr3s  - multimodal understanding of audio *  https://www.youtube.com/watch?v=v5tRc_5-8G4  - helping a user with complex requests and showing some of the 'thinking' it is",
-  "keywords": [
-   "ai safety",
-   "openai safety",
-   "ai privacy"
-  ]
- },
- {
   "video_id": "jvWmCndyp9A",
   "hn_id": "38325985",
   "type": "comment",
@@ -2603,7 +2602,7 @@
   ]
  },
  {
-  "video_id": "raHM3k-uR0E",
+  "video_id": "NOQkPNlTTBY",
   "hn_id": "37714206",
   "type": "comment",
   "story_id": 37686121,
@@ -2651,22 +2650,6 @@
   ]
  },
  {
-  "video_id": "PhO-87wwLJs",
-  "hn_id": "37714206",
-  "type": "comment",
-  "story_id": 37686121,
-  "story_title": "As We May Think (1945)",
-  "points": 0,
-  "author": "cf141q5325",
-  "created_at": "2023-09-30T10:43:24Z",
-  "text": "First off, thanks for mentioning Karl Popper and the media literacy theory. Will have to look into that. I wish you the best here. Have been thinking about the issue as well and have been drifting more and more in the direction dealing with human error / aiding human thinking by just raising the bar abit without trying to find completeness and focusing on acceptability. Fixing the stuff that should be easiest. So looking at the description of errors and and how to communicate them in a sensible way. A minimum consensus based safety focused approach with capsuled complexity seems to be the way",
-  "keywords": [
-   "ai safety",
-   "ai alignment",
-   "alignment problem"
-  ]
- },
- {
   "video_id": "xoVJKj8lcNQ",
   "hn_id": "37714206",
   "type": "comment",
@@ -2683,7 +2666,7 @@
   ]
  },
  {
-  "video_id": "NOQkPNlTTBY",
+  "video_id": "raHM3k-uR0E",
   "hn_id": "37714206",
   "type": "comment",
   "story_id": 37686121,
@@ -2700,6 +2683,22 @@
  },
  {
   "video_id": "-rg7uKsWlGs",
+  "hn_id": "37714206",
+  "type": "comment",
+  "story_id": 37686121,
+  "story_title": "As We May Think (1945)",
+  "points": 0,
+  "author": "cf141q5325",
+  "created_at": "2023-09-30T10:43:24Z",
+  "text": "First off, thanks for mentioning Karl Popper and the media literacy theory. Will have to look into that. I wish you the best here. Have been thinking about the issue as well and have been drifting more and more in the direction dealing with human error / aiding human thinking by just raising the bar abit without trying to find completeness and focusing on acceptability. Fixing the stuff that should be easiest. So looking at the description of errors and and how to communicate them in a sensible way. A minimum consensus based safety focused approach with capsuled complexity seems to be the way",
+  "keywords": [
+   "ai safety",
+   "ai alignment",
+   "alignment problem"
+  ]
+ },
+ {
+  "video_id": "PhO-87wwLJs",
   "hn_id": "37714206",
   "type": "comment",
   "story_id": 37686121,
@@ -2845,7 +2844,7 @@
   ]
  },
  {
-  "video_id": "mOKENF_-z8Y",
+  "video_id": "CWHCTNztnwQ",
   "hn_id": "34370285",
   "type": "comment",
   "story_id": 34348388,
@@ -2859,7 +2858,7 @@
   ]
  },
  {
-  "video_id": "CWHCTNztnwQ",
+  "video_id": "mOKENF_-z8Y",
   "hn_id": "34370285",
   "type": "comment",
   "story_id": 34348388,
@@ -2947,8 +2946,7 @@
    "ai safety",
    "ai risk",
    "x-risk",
-   "superintelligence",
-   "openai safety"
+   "superintelligence"
   ]
  },
  {
@@ -2963,8 +2961,7 @@
   "text": "I'm not a believer in \"AI safety.\" But if you do believe, I don't see how this a \"victory.\" OpenAI is now existentially at risk. Even if it does survive it will very likely lose its dominance to a non-\"AI safety\" commercial endeavor. --- Classic \"biting the hand that feeds you\"  https://youtu.be/Lg2dqFCU67Q?si=TWX8slGW_8hLdgQu&t=35",
   "keywords": [
    "ai safety",
-   "ai risk",
-   "openai safety"
+   "ai risk"
   ]
  },
  {
@@ -3007,8 +3004,7 @@
   "created_at": "2023-03-09T15:25:06Z",
   "text": "> I\u2019m a CS professor at UT Austin, on leave for one year to work at OpenAI on the theoretical foundations of AI safety. I accepted OpenAI\u2019s offer in part because I already held the views here, or something close to them   https://youtu.be/XbzGLdiICk4",
   "keywords": [
-   "ai safety",
-   "openai safety"
+   "ai safety"
   ]
  },
  {
@@ -3284,7 +3280,7 @@
   ]
  },
  {
-  "video_id": "1lHFUR-yD6I",
+  "video_id": "qdoJroKUwu0",
   "hn_id": "40732848",
   "type": "comment",
   "story_id": 40730156,
@@ -3300,7 +3296,7 @@
   ]
  },
  {
-  "video_id": "qdoJroKUwu0",
+  "video_id": "1lHFUR-yD6I",
   "hn_id": "40732848",
   "type": "comment",
   "story_id": 40730156,
@@ -3464,7 +3460,7 @@
   ]
  },
  {
-  "video_id": "LRFMuGBP15U",
+  "video_id": "v3iPrBrGSJM",
   "hn_id": "45152337",
   "type": "comment",
   "story_id": 45144900,
@@ -3478,7 +3474,7 @@
   ]
  },
  {
-  "video_id": "v3iPrBrGSJM",
+  "video_id": "LRFMuGBP15U",
   "hn_id": "45152337",
   "type": "comment",
   "story_id": 45144900,
@@ -3698,6 +3694,105 @@
   "text": "",
   "keywords": [
    "ai safety"
+  ]
+ },
+ {
+  "video_id": "Q6f3U1IMl1g",
+  "hn_id": "50764822",
+  "type": "comment",
+  "story_id": 50764235,
+  "story_title": "Into which trinitarian heresy hath ye fallen?",
+  "points": 0,
+  "author": "rhet0rica",
+  "created_at": "2026-12-04T18:28:20Z",
+  "text": "Those who cannot remember the past are condemned to repeat it. The entire AI safety movement is based on teleological assumptions [1] that were torn apart by philosophers centuries ago. These were the  actual  Rationalists. Yudkowskovites are neo-Hegelian cultists [2]. The inner circle seems to believe something akin to Roko's Basilisik [3], just without the actual dead-raising part. This post tars them (lesswrong.com) with satire (blesswrong.com). It equates their Glorious Stewardship Of Earth's Future to what was little more than a fourth-century cabal of oligarchs using nonsense and selecti",
+  "keywords": [
+   "ai safety",
+   "yudkowsky"
+  ]
+ },
+ {
+  "video_id": "Jn8mS3kC-SU",
+  "hn_id": "50764822",
+  "type": "comment",
+  "story_id": 50764235,
+  "story_title": "Into which trinitarian heresy hath ye fallen?",
+  "points": 0,
+  "author": "rhet0rica",
+  "created_at": "2026-12-04T18:28:20Z",
+  "text": "Those who cannot remember the past are condemned to repeat it. The entire AI safety movement is based on teleological assumptions [1] that were torn apart by philosophers centuries ago. These were the  actual  Rationalists. Yudkowskovites are neo-Hegelian cultists [2]. The inner circle seems to believe something akin to Roko's Basilisik [3], just without the actual dead-raising part. This post tars them (lesswrong.com) with satire (blesswrong.com). It equates their Glorious Stewardship Of Earth's Future to what was little more than a fourth-century cabal of oligarchs using nonsense and selecti",
+  "keywords": [
+   "ai safety",
+   "yudkowsky"
+  ]
+ },
+ {
+  "video_id": "Z6_ENp_fO_Y",
+  "hn_id": "50714344",
+  "type": "comment",
+  "story_id": 50699609,
+  "story_title": "We Must Pace the Frontier, Part 2",
+  "points": 0,
+  "author": "topherhunt",
+  "created_at": "2026-12-01T12:52:53Z",
+  "text": "I'm appreciating your candidness & question. It's one thing to wave off AI x-risk alarmism with \"bah humbug, that's never happened therefore it can never happen\" - another thing to thoughtfully say \"sorry but I genuinely can't take the x-risk arguments seriously, does anyone have recommendations\". My first thought is: Consider that many AI safety advocates also struggle with the same thing. I've heard multiple times from people who describe that their emotional system / gut / intuition / whatever-you-call-it can't seem to catch up to where their mind points them when they activate spock mode a",
+  "keywords": [
+   "ai safety",
+   "ai risk",
+   "x-risk",
+   "ai act",
+   "openai safety"
+  ]
+ },
+ {
+  "video_id": "KPELRl6y7vY",
+  "hn_id": "50648436",
+  "type": "comment",
+  "story_id": 50646108,
+  "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+  "points": 0,
+  "author": "jgord",
+  "created_at": "2026-11-25T22:20:34Z",
+  "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenable - physics, biology, accounting, law, medicine, hacking, designing  weapons, geopolitics, manipulating humans, sales/marketing, trading/investing, manufacturing, logistics, CPU design etc For a couple of other takes, I recommend :     https://www.youtube.com/watch?v=aRvrREUmm5g  Paul Christiano's",
+  "keywords": [
+   "ai safety",
+   "paul christiano",
+   "ai hacking",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "JDPbo7WOU4M",
+  "hn_id": "50648436",
+  "type": "comment",
+  "story_id": 50646108,
+  "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+  "points": 0,
+  "author": "jgord",
+  "created_at": "2026-11-25T22:20:34Z",
+  "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenable - physics, biology, accounting, law, medicine, hacking, designing  weapons, geopolitics, manipulating humans, sales/marketing, trading/investing, manufacturing, logistics, CPU design etc For a couple of other takes, I recommend :     https://www.youtube.com/watch?v=aRvrREUmm5g  Paul Christiano's",
+  "keywords": [
+   "ai safety",
+   "paul christiano",
+   "ai hacking",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "aRvrREUmm5g",
+  "hn_id": "50648436",
+  "type": "comment",
+  "story_id": 50646108,
+  "story_title": "Holy shit holy shit holy shit holy shit: The magnitude of what\u2019s now happening",
+  "points": 0,
+  "author": "jgord",
+  "created_at": "2026-11-25T22:20:34Z",
+  "text": ">  I just hope we\u2019ll get lucky, and it will \u201cmerely\u201d be a singularity for our little corner of the world that involves hard math problems. imo, this is unreasonable to expect - the AI systems are general purpose, they solve math because they can think and explore generally, so every domain is amenable - physics, biology, accounting, law, medicine, hacking, designing  weapons, geopolitics, manipulating humans, sales/marketing, trading/investing, manufacturing, logistics, CPU design etc For a couple of other takes, I recommend :     https://www.youtube.com/watch?v=aRvrREUmm5g  Paul Christiano's",
+  "keywords": [
+   "ai safety",
+   "paul christiano",
+   "ai hacking",
+   "ai control problem"
   ]
  },
  {
@@ -4064,6 +4159,20 @@
   ]
  },
  {
+  "video_id": "KtpIvGZpo5M",
+  "hn_id": "50772451",
+  "type": "comment",
+  "story_id": 50716605,
+  "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+  "points": 0,
+  "author": "abubkar",
+  "created_at": "2026-12-05T11:33:29Z",
+  "text": "Location: Islamabad, Pakistan (UTC+5)\nRemote: Yes. Comfortable with European hours and US Eastern mornings\nWilling to relocate: Open to it later\nTechnologies: Node.js, TypeScript, NestJS, Express, PostgreSQL, MongoDB, Prisma, AWS, Docker, Stripe, WebSockets, Python/FastAPI, LLM APIs\nR\u00e9sum\u00e9/CV: linkedin.com/in/muhammad-abubakar98\nEmail: Bakar9832@gmail.com Backend lead at Fori, a US mobility company. I run the backend of a booking platform live with a Norwegian municipality: booking engine, Stripe payments, separate data per organisation, an audit log of every action, keyless car integrations t",
+  "keywords": [
+   "ai safety"
+  ]
+ },
+ {
   "video_id": "V_qzqY1bb7I",
   "hn_id": "49450790",
   "type": "comment",
@@ -4093,6 +4202,21 @@
   ]
  },
  {
+  "video_id": "pyRG_5dCrfg",
+  "hn_id": "50561434",
+  "type": "story",
+  "story_id": 50561434,
+  "story_title": "\"Independent\" AI Safety Groups Are Pumping Anthropic's IPO [video]",
+  "points": 10,
+  "author": "smukherjee19",
+  "created_at": "2026-11-19T15:32:36Z",
+  "text": "",
+  "keywords": [
+   "ai safety",
+   "anthropic safety"
+  ]
+ },
+ {
   "video_id": "2YVCdwvG548",
   "hn_id": "49764330",
   "type": "story",
@@ -4105,6 +4229,21 @@
   "keywords": [
    "ai safety",
    "model stealing"
+  ]
+ },
+ {
+  "video_id": "pyRG_5dCrfg",
+  "hn_id": "50541738",
+  "type": "story",
+  "story_id": 50541738,
+  "story_title": "How \"Independent\" AI Safety Groups Are Pumping Anthropic IPO \u2013 Internet of Bugs",
+  "points": 4,
+  "author": "agnosticmantis",
+  "created_at": "2026-11-18T04:04:55Z",
+  "text": "",
+  "keywords": [
+   "ai safety",
+   "anthropic safety"
   ]
  },
  {
@@ -4590,7 +4729,7 @@
   ]
  },
  {
-  "video_id": "hV41QEKiMlM",
+  "video_id": "Yf1o0TQzry8",
   "hn_id": "44090740",
   "type": "comment",
   "story_id": 44064504,
@@ -4608,7 +4747,7 @@
   ]
  },
  {
-  "video_id": "Yf1o0TQzry8",
+  "video_id": "hV41QEKiMlM",
   "hn_id": "44090740",
   "type": "comment",
   "story_id": 44064504,
@@ -4730,6 +4869,21 @@
   ]
  },
  {
+  "video_id": "hEUO6pjwFOo",
+  "hn_id": "50753009",
+  "type": "comment",
+  "story_id": 50735572,
+  "story_title": "Anthropic and OpenAI should release their secret internal models",
+  "points": 0,
+  "author": "troupo",
+  "created_at": "2026-12-03T21:54:48Z",
+  "text": "On top of that there's also a question of \"are AIs goals compatible with ours at all?\". They could very well be orthogonal, also with disastrous results. An online acquaintance of mine had a nice blog post about AI alignment some time back. Sadly only in Russian:  https://vas3k.blog/blog/ai_alignment/  LLM translation of relevant paragraphs: --- start quote --- As long as we don't even have a benchmark for assessing \"intelligence\" ahead of time, rather than after the fact, we'll never be able to stop and say, \"Right, we're on the verge of creating actual AGI, quick, somebody bring out the rule",
+  "keywords": [
+   "ai alignment",
+   "superintelligence"
+  ]
+ },
+ {
   "video_id": "EUjc1WuyPT8",
   "hn_id": "49684043",
   "type": "comment",
@@ -4754,6 +4908,20 @@
   "author": "perching_aix",
   "created_at": "2026-07-11T21:33:27Z",
   "text": "> It is 100% it's job to help you get away with it if you murdered someone. A lawyer who does less can be disbarred. That is not what defense lawyers do. They're there to ensure the power of the \"justice\" system isn't being misused, to the best of their ability. They'll not even want to know if the person really did the crime per se.  https://youtube.com/shorts/WgCjWluc4Mk  > There is only one sensible alignment for an AI system to which we do not confer the status of moral patient (different conversation): operator aligned. If the operator has a moral code of any kind, this is immediately ren",
+  "keywords": [
+   "ai alignment"
+  ]
+ },
+ {
+  "video_id": "OPZCQk8jF-I",
+  "hn_id": "50790209",
+  "type": "comment",
+  "story_id": 50789257,
+  "story_title": "Data centers in space don't work",
+  "points": 0,
+  "author": "dinkumthinkum",
+  "created_at": "2026-12-07T02:18:18Z",
+  "text": "You know what, you're right, everything actually centers around big Jeff.  I think you're right, it's definitely the media that is responsible for these crazy people not wanting to accelerate the data centers. Bad media. There's no way it could have anything to do with employees at AI labs, like maybe, for instance, one involved in \"alignment\" at Anthropic saying people will not have grandkids because of them:  https://www.youtube.com/watch?v=OPZCQk8jF-I",
   "keywords": [
    "ai alignment"
   ]
@@ -4900,7 +5068,7 @@
   ]
  },
  {
-  "video_id": "HPD5tUlKGMM",
+  "video_id": "Dk306ZkNOuc",
   "hn_id": "16897538",
   "type": "comment",
   "story_id": 16896275,
@@ -4914,7 +5082,7 @@
   ]
  },
  {
-  "video_id": "Dk306ZkNOuc",
+  "video_id": "HPD5tUlKGMM",
   "hn_id": "16897538",
   "type": "comment",
   "story_id": 16896275,
@@ -5013,6 +5181,20 @@
   ]
  },
  {
+  "video_id": "NEhLOp7UGNM",
+  "hn_id": "22797632",
+  "type": "comment",
+  "story_id": 22792119,
+  "story_title": "Coronavirus and Credibility",
+  "points": 0,
+  "author": "robomartin",
+  "created_at": "2020-04-06T20:42:45Z",
+  "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like that one with material from any TV news network or politician, from the tip of South America to the extremes of Siberia and everything in between. In many ways, and sadly, PG reveals (perhaps proudly) his own bias on this front.  This is very much a hit job on Fox News and the right.  One can't claim i",
+  "keywords": [
+   "alignment problem"
+  ]
+ },
+ {
   "video_id": "l2DetEolgOg",
   "hn_id": "22797632",
   "type": "comment",
@@ -5042,13 +5224,13 @@
  },
  {
   "video_id": "NEhLOp7UGNM",
-  "hn_id": "22797632",
+  "hn_id": "22797451",
   "type": "comment",
   "story_id": 22792119,
   "story_title": "Coronavirus and Credibility",
   "points": 0,
   "author": "robomartin",
-  "created_at": "2020-04-06T20:42:45Z",
+  "created_at": "2020-04-06T20:25:52Z",
   "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like that one with material from any TV news network or politician, from the tip of South America to the extremes of Siberia and everything in between. In many ways, and sadly, PG reveals (perhaps proudly) his own bias on this front.  This is very much a hit job on Fox News and the right.  One can't claim i",
   "keywords": [
    "alignment problem"
@@ -5083,15 +5265,15 @@
   ]
  },
  {
-  "video_id": "NEhLOp7UGNM",
-  "hn_id": "22797451",
+  "video_id": "VEOkX9dp85I",
+  "hn_id": "24773538",
   "type": "comment",
-  "story_id": 22792119,
-  "story_title": "Coronavirus and Credibility",
+  "story_id": 24772616,
+  "story_title": "San Francisco\u2019s political leadership has squandered a fortune (2019)",
   "points": 0,
-  "author": "robomartin",
-  "created_at": "2020-04-06T20:25:52Z",
-  "text": "Sorry, this isn't fair at all and it suffers from the issue that is common in politics and political coverage, regardless of network:  Taking everything out of context. The video linked in that article is a tour-de-force of out of context snippets.  Anyone could splice together a video just like that one with material from any TV news network or politician, from the tip of South America to the extremes of Siberia and everything in between. In many ways, and sadly, PG reveals (perhaps proudly) his own bias on this front.  This is very much a hit job on Fox News and the right.  One can't claim i",
+  "author": "throwawaysea",
+  "created_at": "2020-10-14T05:54:45Z",
+  "text": "I do agree that the political leadership has squandered a fortune, but if there is a root cause, it ultimately comes down to the voters. It is the voters who repeatedly vote for the same leaders who implement the same policies emphasizing the same values with the same outcomes over and over. And when confronted with those problems, the response from voters is to shame dissenting voices for a lack of empathy instead of recognizing the reality around them and applying common sense. SF shows problems on almost every facet of city governance from businesses unable to set up shop ( https://youtu.be",
   "keywords": [
    "alignment problem"
   ]
@@ -5125,21 +5307,7 @@
   ]
  },
  {
-  "video_id": "VEOkX9dp85I",
-  "hn_id": "24773538",
-  "type": "comment",
-  "story_id": 24772616,
-  "story_title": "San Francisco\u2019s political leadership has squandered a fortune (2019)",
-  "points": 0,
-  "author": "throwawaysea",
-  "created_at": "2020-10-14T05:54:45Z",
-  "text": "I do agree that the political leadership has squandered a fortune, but if there is a root cause, it ultimately comes down to the voters. It is the voters who repeatedly vote for the same leaders who implement the same policies emphasizing the same values with the same outcomes over and over. And when confronted with those problems, the response from voters is to shame dissenting voices for a lack of empathy instead of recognizing the reality around them and applying common sense. SF shows problems on almost every facet of city governance from businesses unable to set up shop ( https://youtu.be",
-  "keywords": [
-   "alignment problem"
-  ]
- },
- {
-  "video_id": "GI_fvDOUCu8",
+  "video_id": "ajUlhaX9hQI",
   "hn_id": "30461075",
   "type": "comment",
   "story_id": 30431798,
@@ -5153,7 +5321,7 @@
   ]
  },
  {
-  "video_id": "ajUlhaX9hQI",
+  "video_id": "GI_fvDOUCu8",
   "hn_id": "30461075",
   "type": "comment",
   "story_id": 30431798,
@@ -5593,7 +5761,7 @@
   ]
  },
  {
-  "video_id": "ppf3VqpsryU",
+  "video_id": "meE5aaRJ0Zs",
   "hn_id": "49459279",
   "type": "comment",
   "story_id": 49454314,
@@ -5609,7 +5777,7 @@
   ]
  },
  {
-  "video_id": "meE5aaRJ0Zs",
+  "video_id": "ppf3VqpsryU",
   "hn_id": "49459279",
   "type": "comment",
   "story_id": 49454314,
@@ -5794,22 +5962,6 @@
   ]
  },
  {
-  "video_id": "61URXER71ps",
-  "hn_id": "13832486",
-  "type": "story",
-  "story_id": 13832486,
-  "story_title": "Adversarial Examples in Machine Learning \u2013 Ian Goodfellow, Nicolas Papernot",
-  "points": 3,
-  "author": "seycombi",
-  "created_at": "2017-03-09T19:32:59Z",
-  "text": "",
-  "keywords": [
-   "adversarial examples",
-   "adversarial machine learning",
-   "goodfellow"
-  ]
- },
- {
   "video_id": "HvZAZFztlO0",
   "hn_id": "16267546",
   "type": "comment",
@@ -5952,6 +6104,22 @@
  },
  {
   "video_id": "jD3L6HiH4ls",
+  "hn_id": "38918037",
+  "type": "comment",
+  "story_id": 38904963,
+  "story_title": "Attacks on machine learning models",
+  "points": 0,
+  "author": "dijksterhuis",
+  "created_at": "2024-01-08T21:00:51Z",
+  "text": "Yes. It is possible to generate one adversarial example that defats multiple machine learning models -- this is the  transferability  property. Making examples that transfer between multiple models can affect \"perceptibility\" i.e. how much of change/delta/perturbation is required to make the example work. But this is highly dependent on the model domain. Speech to text transferability is MUCH harder than image classification transferability, requiring significantly greater changes and decreased transfer accuracy. I'm pretty sure there were some transferable attacks generated in a black box thr",
+  "keywords": [
+   "adversarial examples",
+   "adversarial attack",
+   "adversarial machine learning"
+  ]
+ },
+ {
+  "video_id": "jD3L6HiH4ls",
   "hn_id": "38917998",
   "type": "comment",
   "story_id": 38904963,
@@ -6005,22 +6173,6 @@
   ]
  },
  {
-  "video_id": "jD3L6HiH4ls",
-  "hn_id": "38918037",
-  "type": "comment",
-  "story_id": 38904963,
-  "story_title": "Attacks on machine learning models",
-  "points": 0,
-  "author": "dijksterhuis",
-  "created_at": "2024-01-08T21:00:51Z",
-  "text": "Yes. It is possible to generate one adversarial example that defats multiple machine learning models -- this is the  transferability  property. Making examples that transfer between multiple models can affect \"perceptibility\" i.e. how much of change/delta/perturbation is required to make the example work. But this is highly dependent on the model domain. Speech to text transferability is MUCH harder than image classification transferability, requiring significantly greater changes and decreased transfer accuracy. I'm pretty sure there were some transferable attacks generated in a black box thr",
-  "keywords": [
-   "adversarial examples",
-   "adversarial attack",
-   "adversarial machine learning"
-  ]
- },
- {
   "video_id": "wJPfr5hIl10",
   "hn_id": "45492687",
   "type": "comment",
@@ -6036,6 +6188,20 @@
    "ai hacking",
    "llm attack",
    "ai privacy"
+  ]
+ },
+ {
+  "video_id": "Pp9MwZkHiMQ",
+  "hn_id": "46277592",
+  "type": "comment",
+  "story_id": 46275328,
+  "story_title": "We put Flock under surveillance: Go make them behave differently [video]",
+  "points": 0,
+  "author": "robszumski",
+  "created_at": "2025-12-15T17:35:11Z",
+  "text": "Same author talked about adversarial license plates that trick these cameras with a sequence of black blocks, discussed here in original form [1]. He is interested in breaking both the plate detection (ideal) and character recognition (good). The examples are pretty cool looking. [1]:  https://youtu.be/Pp9MwZkHiMQ?&t=1428",
+  "keywords": [
+   "adversarial examples"
   ]
  },
  {
@@ -6082,20 +6248,6 @@
   ]
  },
  {
-  "video_id": "Pp9MwZkHiMQ",
-  "hn_id": "46277592",
-  "type": "comment",
-  "story_id": 46275328,
-  "story_title": "We put Flock under surveillance: Go make them behave differently [video]",
-  "points": 0,
-  "author": "robszumski",
-  "created_at": "2025-12-15T17:35:11Z",
-  "text": "Same author talked about adversarial license plates that trick these cameras with a sequence of black blocks, discussed here in original form [1]. He is interested in breaking both the plate detection (ideal) and character recognition (good). The examples are pretty cool looking. [1]:  https://youtu.be/Pp9MwZkHiMQ?&t=1428",
-  "keywords": [
-   "adversarial examples"
-  ]
- },
- {
   "video_id": "ziUqA7h-kQc",
   "hn_id": "46842011",
   "type": "comment",
@@ -6123,22 +6275,6 @@
   "text": "I dug into how software such as LS-DYNA could have been modified. Take for example the EOS_JWL equation at [1] (vendor website, public manual) which is implemented by LS-DYNA. This equation seemingly could be used, alongside other equations implemented within LS-DYNA, to answer questions such as how long it'd take for a detonator in a missile warhead to detonate a primary explosive substance to cause a particular pressure wave at 20m distance. Working backwards from this result may provide a required fuze timing. Equations and parameters used with LS-DYNA are derived from scientific research,",
   "keywords": [
    "adversarial examples"
-  ]
- },
- {
-  "video_id": "YqgEtpJ8tGI",
-  "hn_id": "48532055",
-  "type": "comment",
-  "story_id": 48526633,
-  "story_title": "Formal methods and the future of programming",
-  "points": 0,
-  "author": "reinitctxoffset",
-  "created_at": "2026-06-14T20:06:36Z",
-  "text": "This is all pre-release but a few highlights: - `continuity` is a `lean4` metaprogramming system that we use all kinds of ways but the real meat is it allows formal specification of codecs and state machines in ways that make security and performance properties proof amenable, the key trick here is to limit parser power to just what you need and no more. a very cool thing is that we can add targets to it, so when we do Zig for example, Zig will immediately get proven correct and frontier performance support for dozens of protocols that are not all mature right now. - `libevring-cpp` (bound up",
-  "keywords": [
-   "adversarial examples",
-   "llm security",
-   "agent security"
   ]
  },
  {
@@ -6255,20 +6391,6 @@
   ]
  },
  {
-  "video_id": "Mp23yQxYm2c",
-  "hn_id": "41943476",
-  "type": "comment",
-  "story_id": 41937664,
-  "story_title": "Security research on Private Cloud Compute",
-  "points": 0,
-  "author": "kfreds",
-  "created_at": "2024-10-25T08:54:52Z",
-  "text": "> it feels like a foundation built on quicksand. You depend on so many turtle layers and only one of them has to be adversarial and game over Interesting. Please elaborate. Here's how I see it. Reproducible builds: I think we'll eventually see Linux distributions like Debian make reproducible builds mandatory by enforcing it in apt-get's trust policy. The trust policy could be expressed as \"I will only trust .deb packages where their build hash and source hash are signed by three different build pipelines I trust\". Remote attestation: If you ensure that the server's CPU SoC and the TPM have di",
-  "keywords": [
-   "adversarial attack"
-  ]
- },
- {
   "video_id": "Lo0gxBWwwQE",
   "hn_id": "41943476",
   "type": "comment",
@@ -6283,7 +6405,21 @@
   ]
  },
  {
-  "video_id": "qV2h_KGno9w",
+  "video_id": "Mp23yQxYm2c",
+  "hn_id": "41943476",
+  "type": "comment",
+  "story_id": 41937664,
+  "story_title": "Security research on Private Cloud Compute",
+  "points": 0,
+  "author": "kfreds",
+  "created_at": "2024-10-25T08:54:52Z",
+  "text": "> it feels like a foundation built on quicksand. You depend on so many turtle layers and only one of them has to be adversarial and game over Interesting. Please elaborate. Here's how I see it. Reproducible builds: I think we'll eventually see Linux distributions like Debian make reproducible builds mandatory by enforcing it in apt-get's trust policy. The trust policy could be expressed as \"I will only trust .deb packages where their build hash and source hash are signed by three different build pipelines I trust\". Remote attestation: If you ensure that the server's CPU SoC and the TPM have di",
+  "keywords": [
+   "adversarial attack"
+  ]
+ },
+ {
+  "video_id": "AOZw1tgD8dA",
   "hn_id": "43087216",
   "type": "comment",
   "story_id": 43085957,
@@ -6298,7 +6434,7 @@
   ]
  },
  {
-  "video_id": "AOZw1tgD8dA",
+  "video_id": "qV2h_KGno9w",
   "hn_id": "43087216",
   "type": "comment",
   "story_id": 43085957,
@@ -6366,6 +6502,21 @@
   "text": "If you're curious what this is all about, I'd recommend jumping to this point in a video linked to in the article:  https://youtu.be/IbjF5VjniVE?t=42m11s  \u2014Yann LeCun will begin saying, \"the best idea ever ... is adversarial training.\" The article is kind of confusing because it's discussing three different ways game theory has shown up in the context of machine learning recently\u2014but they're all totally separate ideas.",
   "keywords": [
    "adversarial machine learning"
+  ]
+ },
+ {
+  "video_id": "61URXER71ps",
+  "hn_id": "13832486",
+  "type": "story",
+  "story_id": 13832486,
+  "story_title": "Adversarial Examples in Machine Learning \u2013 Ian Goodfellow, Nicolas Papernot",
+  "points": 3,
+  "author": "seycombi",
+  "created_at": "2017-03-09T19:32:59Z",
+  "text": "",
+  "keywords": [
+   "adversarial machine learning",
+   "goodfellow"
   ]
  },
  {
@@ -6595,7 +6746,7 @@
   ]
  },
  {
-  "video_id": "YDdKiQNw80c",
+  "video_id": "JAcwtV_bFp4",
   "hn_id": "47548141",
   "type": "comment",
   "story_id": 47546732,
@@ -6627,7 +6778,7 @@
   ]
  },
  {
-  "video_id": "JAcwtV_bFp4",
+  "video_id": "YDdKiQNw80c",
   "hn_id": "47548141",
   "type": "comment",
   "story_id": 47546732,
@@ -6652,6 +6803,20 @@
   "author": "cookingrobot",
   "created_at": "2013-09-10T00:37:33Z",
   "text": "I would love to see this combined with object extraction to make 3d models from the measurements.  Here's an amazing demo:   http://www.youtube.com/watch?v=Oie1ZXWceqM",
+  "keywords": [
+   "model extraction"
+  ]
+ },
+ {
+  "video_id": "DU-HruI7Q30",
+  "hn_id": "8976652",
+  "type": "comment",
+  "story_id": 8971980,
+  "story_title": "Air-Gapped Computers Can Be Compromised Using EM Side-Channel Attacks",
+  "points": 0,
+  "author": "Intermernet",
+  "created_at": "2015-01-31T13:21:43Z",
+  "text": "I prefer this one: \"RSA Key Extraction via Low-Bandwidth Acoustic Cryptanalysis\" \"The attack can extract full 4096-bit RSA decryption keys from laptop computers (of various models), within an hour, using the sound generated by the computer during the decryption of some chosen ciphertexts. We experimentally demonstrate that such attacks can be carried out, using either a plain mobile phone placed next to the computer, or a more sensitive microphone placed 4 meters away.\"  http://www.tau.ac.il/~tromer/acoustic/  Video:  http://youtu.be/DU-HruI7Q30  I'm pretty sure there's a better video of the a",
   "keywords": [
    "model extraction"
   ]
@@ -6926,7 +7091,7 @@
   ]
  },
  {
-  "video_id": "RchMr2B1KuU",
+  "video_id": "8TIBtOdioYE",
   "hn_id": "12024450",
   "type": "comment",
   "story_id": 12016011,
@@ -6940,7 +7105,7 @@
   ]
  },
  {
-  "video_id": "8TIBtOdioYE",
+  "video_id": "RchMr2B1KuU",
   "hn_id": "12024450",
   "type": "comment",
   "story_id": 12016011,
@@ -7010,20 +7175,6 @@
   ]
  },
  {
-  "video_id": "lnnsDi7Sxq0",
-  "hn_id": "30694836",
-  "type": "comment",
-  "story_id": 30689526,
-  "story_title": "Latest build of Windows 11 has ads inside File Explorer",
-  "points": 0,
-  "author": "stuu99",
-  "created_at": "2022-03-16T02:57:55Z",
-  "text": "\" As longtime poweruser all the dark patterns and user hostile behavior was astonishing.\" Two or more computers in a network become and behave as a single PC, so if you buy any client-server software you are literally stealing programs for yourself. Because all programs are the same to a PC. AKA all programs executables can be divided into two or more exe's and run over a network it's called the client-server or mainframe dumb client model of computing and you don't want that because that's the end of the personal computer you own and control. Client-server apps are the ultimate security risk",
-  "keywords": [
-   "model stealing"
-  ]
- },
- {
   "video_id": "TfeSMaztDVc",
   "hn_id": "30694836",
   "type": "comment",
@@ -7039,6 +7190,20 @@
  },
  {
   "video_id": "lnnsDi7Sxq0",
+  "hn_id": "30694836",
+  "type": "comment",
+  "story_id": 30689526,
+  "story_title": "Latest build of Windows 11 has ads inside File Explorer",
+  "points": 0,
+  "author": "stuu99",
+  "created_at": "2022-03-16T02:57:55Z",
+  "text": "\" As longtime poweruser all the dark patterns and user hostile behavior was astonishing.\" Two or more computers in a network become and behave as a single PC, so if you buy any client-server software you are literally stealing programs for yourself. Because all programs are the same to a PC. AKA all programs executables can be divided into two or more exe's and run over a network it's called the client-server or mainframe dumb client model of computing and you don't want that because that's the end of the personal computer you own and control. Client-server apps are the ultimate security risk",
+  "keywords": [
+   "model stealing"
+  ]
+ },
+ {
+  "video_id": "TfeSMaztDVc",
   "hn_id": "30612200",
   "type": "comment",
   "story_id": 30602060,
@@ -7052,7 +7217,7 @@
   ]
  },
  {
-  "video_id": "TfeSMaztDVc",
+  "video_id": "lnnsDi7Sxq0",
   "hn_id": "30612200",
   "type": "comment",
   "story_id": 30602060,
@@ -7092,6 +7257,20 @@
   "keywords": [
    "model stealing",
    "ai act"
+  ]
+ },
+ {
+  "video_id": "JV4BwRxDZi0",
+  "hn_id": "50594455",
+  "type": "comment",
+  "story_id": 50591853,
+  "story_title": "Inkling-2-Mini in 5.4 GB Memory",
+  "points": 0,
+  "author": "spwa4",
+  "created_at": "2026-11-21T22:54:54Z",
+  "text": "Every model is now distillation in a way. The US models are now hiring people do, well do their job and make traces of that available to them. This is a desperation move since: 1) this takes away the advantage they AI labs had (\"distilling humans\" by stealing data, essentially) (or to put it bluntly: distilling humans by paying for data is a lot more expensive) 2) Because this is LLM reacting to humans who are reacting to LLMs this is no longer good data (data should be independent from training according to the math, or you will start to see, imho, what people are complaining about with ChatG",
+  "keywords": [
+   "model stealing"
   ]
  },
  {
@@ -7138,21 +7317,7 @@
   ]
  },
  {
-  "video_id": "YhgYMH6n004",
-  "hn_id": "47799974",
-  "type": "comment",
-  "story_id": 47721953,
-  "story_title": "AI assistance when contributing to the Linux kernel",
-  "points": 0,
-  "author": "Joel_Mckay",
-  "created_at": "2026-04-16T21:52:05Z",
-  "text": "You were provided with the context to educate yourself about what \"uncopyrightable\" means, and indeed most LLM output is >20% nonsense. Data theft of service or piracy from the web and \"AI\" users content are used in the model training sets, and when codified the statistical saliency is significant if popular content is present. For example, when an LLM does a vector search, there is a high probability of pirated content bleed-though and isomorphic plagiarism in the high dimensional vector space results. Thus, often when you coincidentally type in \"name a cartoon mouse\", there is a higher proba",
-  "keywords": [
-   "model stealing"
-  ]
- },
- {
-  "video_id": "JAcwtV_bFp4",
+  "video_id": "OUE3FSIk46g",
   "hn_id": "47799974",
   "type": "comment",
   "story_id": 47721953,
@@ -7180,7 +7345,7 @@
   ]
  },
  {
-  "video_id": "OUE3FSIk46g",
+  "video_id": "JAcwtV_bFp4",
   "hn_id": "47799974",
   "type": "comment",
   "story_id": 47721953,
@@ -7195,6 +7360,20 @@
  },
  {
   "video_id": "Xx4Tpsk_fnM",
+  "hn_id": "47799974",
+  "type": "comment",
+  "story_id": 47721953,
+  "story_title": "AI assistance when contributing to the Linux kernel",
+  "points": 0,
+  "author": "Joel_Mckay",
+  "created_at": "2026-04-16T21:52:05Z",
+  "text": "You were provided with the context to educate yourself about what \"uncopyrightable\" means, and indeed most LLM output is >20% nonsense. Data theft of service or piracy from the web and \"AI\" users content are used in the model training sets, and when codified the statistical saliency is significant if popular content is present. For example, when an LLM does a vector search, there is a high probability of pirated content bleed-though and isomorphic plagiarism in the high dimensional vector space results. Thus, often when you coincidentally type in \"name a cartoon mouse\", there is a higher proba",
+  "keywords": [
+   "model stealing"
+  ]
+ },
+ {
+  "video_id": "YhgYMH6n004",
   "hn_id": "47799974",
   "type": "comment",
   "story_id": 47721953,
@@ -7421,7 +7600,7 @@
   ]
  },
  {
-  "video_id": "TTa4BOVG7VA",
+  "video_id": "Sn057QrCUm8",
   "hn_id": "44283453",
   "type": "comment",
   "story_id": 44281873,
@@ -7440,7 +7619,7 @@
   ]
  },
  {
-  "video_id": "Sn057QrCUm8",
+  "video_id": "TTa4BOVG7VA",
   "hn_id": "44283453",
   "type": "comment",
   "story_id": 44281873,
@@ -7808,7 +7987,7 @@
   ]
  },
  {
-  "video_id": "zC52jE60KjY",
+  "video_id": "-exdu4ETscs",
   "hn_id": "46744594",
   "type": "comment",
   "story_id": 46734302,
@@ -7823,7 +8002,7 @@
   ]
  },
  {
-  "video_id": "-exdu4ETscs",
+  "video_id": "zC52jE60KjY",
   "hn_id": "46744594",
   "type": "comment",
   "story_id": 46734302,
@@ -7850,8 +8029,36 @@
   "keywords": [
    "llm security",
    "llm vulnerabilities",
-   "agent security",
-   "carlini"
+   "agent security"
+  ]
+ },
+ {
+  "video_id": "5cWck_xcH64",
+  "hn_id": "50495998",
+  "type": "comment",
+  "story_id": 50474959,
+  "story_title": "Reverse engineering my Coway air purifier to ditch the cloud",
+  "points": 0,
+  "author": "troupo",
+  "created_at": "2026-11-14T11:01:44Z",
+  "text": "> The most fascinating part of this wave of LLM reverse engineering is seeing how many weird and poor choices were lying in plain sight. \"The S in IoT stands for security\" has been a joke for 20 years now. It's  always  been in plain sight. There's a whole search engine dedicated to it:  https://www.shodan.io/  (since 2009) I highly recommend this talk from 14 years ago:  https://youtu.be/5cWck_xcH64?is=O4zCafVz-6eXRYES",
+  "keywords": [
+   "llm security"
+  ]
+ },
+ {
+  "video_id": "YqgEtpJ8tGI",
+  "hn_id": "48532055",
+  "type": "comment",
+  "story_id": 48526633,
+  "story_title": "Formal methods and the future of programming",
+  "points": 0,
+  "author": "reinitctxoffset",
+  "created_at": "2026-06-14T20:06:36Z",
+  "text": "This is all pre-release but a few highlights: - `continuity` is a `lean4` metaprogramming system that we use all kinds of ways but the real meat is it allows formal specification of codecs and state machines in ways that make security and performance properties proof amenable, the key trick here is to limit parser power to just what you need and no more. a very cool thing is that we can add targets to it, so when we do Zig for example, Zig will immediately get proven correct and frontier performance support for dozens of protocols that are not all mature right now. - `libevring-cpp` (bound up",
+  "keywords": [
+   "llm security",
+   "agent security"
   ]
  },
  {
@@ -7895,6 +8102,21 @@
   "text": "",
   "keywords": [
    "llm security"
+  ]
+ },
+ {
+  "video_id": "5jijlWkozh8",
+  "hn_id": "50548992",
+  "type": "story",
+  "story_id": 50548992,
+  "story_title": "Beyond the LLM Top: Putting AI security into practice [video]",
+  "points": 1,
+  "author": "mooreds",
+  "created_at": "2026-11-18T17:14:34Z",
+  "text": "",
+  "keywords": [
+   "llm security",
+   "ai security"
   ]
  },
  {
@@ -8072,6 +8294,62 @@
   ]
  },
  {
+  "video_id": "BRvj8PykSc4",
+  "hn_id": "16047724",
+  "type": "comment",
+  "story_id": 16045859,
+  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+  "points": 0,
+  "author": "cpeterso",
+  "created_at": "2018-01-01T20:01:35Z",
+  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
+  "keywords": [
+   "ai security"
+  ]
+ },
+ {
+  "video_id": "65crLKNQR0E",
+  "hn_id": "16047724",
+  "type": "comment",
+  "story_id": 16045859,
+  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+  "points": 0,
+  "author": "cpeterso",
+  "created_at": "2018-01-01T20:01:35Z",
+  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
+  "keywords": [
+   "ai security"
+  ]
+ },
+ {
+  "video_id": "2Cm3N4Yi3b0",
+  "hn_id": "16047724",
+  "type": "comment",
+  "story_id": 16045859,
+  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+  "points": 0,
+  "author": "cpeterso",
+  "created_at": "2018-01-01T20:01:35Z",
+  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
+  "keywords": [
+   "ai security"
+  ]
+ },
+ {
+  "video_id": "sHolirTf9CI",
+  "hn_id": "16047724",
+  "type": "comment",
+  "story_id": 16045859,
+  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
+  "points": 0,
+  "author": "cpeterso",
+  "created_at": "2018-01-01T20:01:35Z",
+  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
+  "keywords": [
+   "ai security"
+  ]
+ },
+ {
   "video_id": "oIikwmeGVYY",
   "hn_id": "16047724",
   "type": "comment",
@@ -8100,63 +8378,7 @@
   ]
  },
  {
-  "video_id": "BRvj8PykSc4",
-  "hn_id": "16047724",
-  "type": "comment",
-  "story_id": 16045859,
-  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-  "points": 0,
-  "author": "cpeterso",
-  "created_at": "2018-01-01T20:01:35Z",
-  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
-  "keywords": [
-   "ai security"
-  ]
- },
- {
-  "video_id": "sHolirTf9CI",
-  "hn_id": "16047724",
-  "type": "comment",
-  "story_id": 16045859,
-  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-  "points": 0,
-  "author": "cpeterso",
-  "created_at": "2018-01-01T20:01:35Z",
-  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
-  "keywords": [
-   "ai security"
-  ]
- },
- {
-  "video_id": "65crLKNQR0E",
-  "hn_id": "16047724",
-  "type": "comment",
-  "story_id": 16045859,
-  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-  "points": 0,
-  "author": "cpeterso",
-  "created_at": "2018-01-01T20:01:35Z",
-  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
-  "keywords": [
-   "ai security"
-  ]
- },
- {
   "video_id": "VscdPA6sUkc",
-  "hn_id": "16047724",
-  "type": "comment",
-  "story_id": 16045859,
-  "story_title": "Ask HN: What\u2019s your favorite talk from 2017?",
-  "points": 0,
-  "author": "cpeterso",
-  "created_at": "2018-01-01T20:01:35Z",
-  "text": "*  To Serve The People: Public Interest Technologists.  Matt Mitchell is a hacker, security researcher, operational security trainer, and data journalist who founded & leads CryptoHarlem, impromptu workshops teaching basic cryptography tools to the predominately African American community in upper Manhattan.  https://www.youtube.com/watch?v=2Cm3N4Yi3b0  *  Stop Rate Limiting! Capacity Management Done Right.  Jon Moore is the Chief Software Architect at Comcast Cable, where he focuses on delivering a core set of scalable, performant, robust software components for the company's varied software",
-  "keywords": [
-   "ai security"
-  ]
- },
- {
-  "video_id": "2Cm3N4Yi3b0",
   "hn_id": "16047724",
   "type": "comment",
   "story_id": 16045859,
@@ -8361,7 +8583,7 @@
   ]
  },
  {
-  "video_id": "SNx42ajNnug",
+  "video_id": "_AIQ75fdetM",
   "hn_id": "32827303",
   "type": "comment",
   "story_id": 32827302,
@@ -8377,7 +8599,7 @@
   ]
  },
  {
-  "video_id": "_AIQ75fdetM",
+  "video_id": "SNx42ajNnug",
   "hn_id": "32827303",
   "type": "comment",
   "story_id": 32827302,
@@ -8507,21 +8729,6 @@
   ]
  },
  {
-  "video_id": "ZTdfnUDMO9k",
-  "hn_id": "38445174",
-  "type": "comment",
-  "story_id": 38440607,
-  "story_title": "Red Hat Enterprise Linux 10 Plans for Wayland and Xorg Server",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2023-11-28T12:56:29Z",
-  "text": "I love your dedication to customizing your own environment! I'm frustrated that Wayland doesn't support all the good ideas (and avoid all the bad ideas) of X-Windows or NeWS, and doesn't even have a built-in extension language like emacs and web browsers do. (What were they even thinking, not making it extensible at runtime? That everybody would want to compile their own server to customize it in C? Or that they'd solved all possible problems perfectly and there would be no need for customization?) I always thought X window managers put the cart before the donkey: the client starts first, then",
-  "keywords": [
-   "ai security",
-   "ai control problem"
-  ]
- },
- {
   "video_id": "BGXtckqhEIk",
   "hn_id": "38445174",
   "type": "comment",
@@ -8538,6 +8745,21 @@
  },
  {
   "video_id": "sRT3O9-H5Xs",
+  "hn_id": "38445174",
+  "type": "comment",
+  "story_id": 38440607,
+  "story_title": "Red Hat Enterprise Linux 10 Plans for Wayland and Xorg Server",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2023-11-28T12:56:29Z",
+  "text": "I love your dedication to customizing your own environment! I'm frustrated that Wayland doesn't support all the good ideas (and avoid all the bad ideas) of X-Windows or NeWS, and doesn't even have a built-in extension language like emacs and web browsers do. (What were they even thinking, not making it extensible at runtime? That everybody would want to compile their own server to customize it in C? Or that they'd solved all possible problems perfectly and there would be no need for customization?) I always thought X window managers put the cart before the donkey: the client starts first, then",
+  "keywords": [
+   "ai security",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "ZTdfnUDMO9k",
   "hn_id": "38445174",
   "type": "comment",
   "story_id": 38440607,
@@ -8813,7 +9035,7 @@
   ]
  },
  {
-  "video_id": "evhkvGBljWI",
+  "video_id": "7HxkLlmh4EY",
   "hn_id": "41360982",
   "type": "comment",
   "story_id": 41348659,
@@ -8828,7 +9050,7 @@
   ]
  },
  {
-  "video_id": "7HxkLlmh4EY",
+  "video_id": "evhkvGBljWI",
   "hn_id": "41360982",
   "type": "comment",
   "story_id": 41348659,
@@ -8988,7 +9210,7 @@
   ]
  },
  {
-  "video_id": "nsxoZXaYJSk",
+  "video_id": "dgrNeyuwA8k",
   "hn_id": "39252103",
   "type": "comment",
   "story_id": 39173528,
@@ -9003,7 +9225,7 @@
   ]
  },
  {
-  "video_id": "dgrNeyuwA8k",
+  "video_id": "nsxoZXaYJSk",
   "hn_id": "39252103",
   "type": "comment",
   "story_id": 39173528,
@@ -9136,7 +9358,7 @@
   ]
  },
  {
-  "video_id": "IuaNw8Tpn7Q",
+  "video_id": "i43BZyJ4azc",
   "hn_id": "45312264",
   "type": "comment",
   "story_id": 45296086,
@@ -9150,7 +9372,7 @@
   ]
  },
  {
-  "video_id": "i43BZyJ4azc",
+  "video_id": "IuaNw8Tpn7Q",
   "hn_id": "45312264",
   "type": "comment",
   "story_id": 45296086,
@@ -9688,6 +9910,20 @@
   ]
  },
  {
+  "video_id": "JWrRqUkJpMQ",
+  "hn_id": "50650281",
+  "type": "comment",
+  "story_id": 50644817,
+  "story_title": "1Password Security Incident",
+  "points": 0,
+  "author": "EGreg",
+  "created_at": "2026-11-26T01:36:52Z",
+  "text": "Decentralization and decoupling is one of the only remaining defenses against AI-powered attackers. You can put up N walls but if each of them is open source, an AI can look for holes in it (unpatched or 0days) and then just chain exploits together. I saw this recently with php2shell chained to kernel exploits on machines we operate. Rather than patch a million environments, I believe it\u2019s time to start over with provably secure environments as templates and evolve from there. I\u2019ve come up with an entirely new thing called \u201cinductive security\u201d, where you start out with a secure posture and pro",
+  "keywords": [
+   "ai security"
+  ]
+ },
+ {
   "video_id": "851QsRDuoS4",
   "hn_id": "47311580",
   "type": "comment",
@@ -9700,6 +9936,21 @@
   "keywords": [
    "ai security",
    "agent security"
+  ]
+ },
+ {
+  "video_id": "hVth6T3gMa0",
+  "hn_id": "50699544",
+  "type": "comment",
+  "story_id": 50673082,
+  "story_title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2026-11-30T13:29:45Z",
+  "text": "https://news.ycombinator.com/item?id=15080221  DonHopkins on Aug 23, 2017 | parent | context | favorite | on: The Enduring Legacy of Zork \u201cThe MIT machines were a nerd magnet for kids who had access to the ARPANET,\u201d\nZork is how and why I got on the ARPANET as a nerdy kid. And I wasn't even a Russian Spy! [1] Connecting to the ARPANET and getting an account on DM was an adventure in itself, almost like the beginning of the game itself. At the time there were no passwords or anything but security through obscurity on the ARPANET TIPs. And the MIT-AI Lab was kind enough to hand out free after-wo",
+  "keywords": [
+   "ai security",
+   "machine learning security"
   ]
  },
  {
@@ -10018,20 +10269,6 @@
   ]
  },
  {
-  "video_id": "sOFflFiLlT8",
-  "hn_id": "8899020",
-  "type": "comment",
-  "story_id": 8898088,
-  "story_title": "What taking my daughter to a comic book store taught me",
-  "points": 0,
-  "author": "graycat",
-  "created_at": "2015-01-16T14:23:21Z",
-  "text": "The seven year old girl was correct:  It was not really a  comic book  store in the sense she had in mind.  Instead it \nwas a store with  comic books  for \nteenage boys and men and even there a fairly narrow\naudience.  The store was definitely not for children,\nespecially not for grade school or younger girls. A lesson she might have learned:  It's a big\nworld out there, and some of it, e.g., the\nview of women in that store, is not good, and\nsometimes, too often, in life we\nhave to be selective. It's been a while since my brother and I were in grade\nschool and he was collecting comic books.  S",
-  "keywords": [
-   "machine learning security"
-  ]
- },
- {
   "video_id": "i4B1ifcWa9o",
   "hn_id": "8899020",
   "type": "comment",
@@ -10046,21 +10283,7 @@
   ]
  },
  {
-  "video_id": "X79OkSayPSw",
-  "hn_id": "8899020",
-  "type": "comment",
-  "story_id": 8898088,
-  "story_title": "What taking my daughter to a comic book store taught me",
-  "points": 0,
-  "author": "graycat",
-  "created_at": "2015-01-16T14:23:21Z",
-  "text": "The seven year old girl was correct:  It was not really a  comic book  store in the sense she had in mind.  Instead it \nwas a store with  comic books  for \nteenage boys and men and even there a fairly narrow\naudience.  The store was definitely not for children,\nespecially not for grade school or younger girls. A lesson she might have learned:  It's a big\nworld out there, and some of it, e.g., the\nview of women in that store, is not good, and\nsometimes, too often, in life we\nhave to be selective. It's been a while since my brother and I were in grade\nschool and he was collecting comic books.  S",
-  "keywords": [
-   "machine learning security"
-  ]
- },
- {
-  "video_id": "7prUFflX0_E",
+  "video_id": "sOFflFiLlT8",
   "hn_id": "8899020",
   "type": "comment",
   "story_id": 8898088,
@@ -10088,6 +10311,20 @@
   ]
  },
  {
+  "video_id": "7prUFflX0_E",
+  "hn_id": "8899020",
+  "type": "comment",
+  "story_id": 8898088,
+  "story_title": "What taking my daughter to a comic book store taught me",
+  "points": 0,
+  "author": "graycat",
+  "created_at": "2015-01-16T14:23:21Z",
+  "text": "The seven year old girl was correct:  It was not really a  comic book  store in the sense she had in mind.  Instead it \nwas a store with  comic books  for \nteenage boys and men and even there a fairly narrow\naudience.  The store was definitely not for children,\nespecially not for grade school or younger girls. A lesson she might have learned:  It's a big\nworld out there, and some of it, e.g., the\nview of women in that store, is not good, and\nsometimes, too often, in life we\nhave to be selective. It's been a while since my brother and I were in grade\nschool and he was collecting comic books.  S",
+  "keywords": [
+   "machine learning security"
+  ]
+ },
+ {
   "video_id": "hHHCeEO_0-4",
   "hn_id": "8899020",
   "type": "comment",
@@ -10102,7 +10339,7 @@
   ]
  },
  {
-  "video_id": "Tezau3hlRxs",
+  "video_id": "ebx9KhcnyLM",
   "hn_id": "8899020",
   "type": "comment",
   "story_id": 8898088,
@@ -10116,7 +10353,21 @@
   ]
  },
  {
-  "video_id": "ebx9KhcnyLM",
+  "video_id": "X79OkSayPSw",
+  "hn_id": "8899020",
+  "type": "comment",
+  "story_id": 8898088,
+  "story_title": "What taking my daughter to a comic book store taught me",
+  "points": 0,
+  "author": "graycat",
+  "created_at": "2015-01-16T14:23:21Z",
+  "text": "The seven year old girl was correct:  It was not really a  comic book  store in the sense she had in mind.  Instead it \nwas a store with  comic books  for \nteenage boys and men and even there a fairly narrow\naudience.  The store was definitely not for children,\nespecially not for grade school or younger girls. A lesson she might have learned:  It's a big\nworld out there, and some of it, e.g., the\nview of women in that store, is not good, and\nsometimes, too often, in life we\nhave to be selective. It's been a while since my brother and I were in grade\nschool and he was collecting comic books.  S",
+  "keywords": [
+   "machine learning security"
+  ]
+ },
+ {
+  "video_id": "Tezau3hlRxs",
   "hn_id": "8899020",
   "type": "comment",
   "story_id": 8898088,
@@ -10719,6 +10970,20 @@
   ]
  },
  {
+  "video_id": "mS0v2zbjtTg",
+  "hn_id": "24969631",
+  "type": "comment",
+  "story_id": 24968197,
+  "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
+  "points": 0,
+  "author": "echelon",
+  "created_at": "2020-11-02T16:11:09Z",
+  "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is entirely confusing and deceitful. While there are new risks posed by deep fakes, I believe the potential for good far outweighs the bad. Today I see it being used mostly for artistic purposes and for humor. The real threat is social media and the soapbox amplification and attention algorithm, not deep f",
+  "keywords": [
+   "deepfake"
+  ]
+ },
+ {
   "video_id": "iBpqJF5LXX4",
   "hn_id": "24969631",
   "type": "comment",
@@ -10733,21 +10998,7 @@
   ]
  },
  {
-  "video_id": "3qR8I5zlMHs",
-  "hn_id": "24969631",
-  "type": "comment",
-  "story_id": 24968197,
-  "story_title": "South Park creators have new political satire series with AI-generated deepfakes",
-  "points": 0,
-  "author": "echelon",
-  "created_at": "2020-11-02T16:11:09Z",
-  "text": "I agree 100%. Deepfake hysteria is absurd. I'm the author of  https://vo.codes , and my goal has been to make deep fakes as accessible as possible so people become familiar with them. You know what people use vo.codes for? Memes. That's it. A number of journalists have decided the technology is entirely confusing and deceitful. While there are new risks posed by deep fakes, I believe the potential for good far outweighs the bad. Today I see it being used mostly for artistic purposes and for humor. The real threat is social media and the soapbox amplification and attention algorithm, not deep f",
-  "keywords": [
-   "deepfake"
-  ]
- },
- {
-  "video_id": "mS0v2zbjtTg",
+  "video_id": "LCKcrSrPYcw",
   "hn_id": "24969631",
   "type": "comment",
   "story_id": 24968197,
@@ -10775,7 +11026,7 @@
   ]
  },
  {
-  "video_id": "LCKcrSrPYcw",
+  "video_id": "3qR8I5zlMHs",
   "hn_id": "24969631",
   "type": "comment",
   "story_id": 24968197,
@@ -11335,6 +11586,20 @@
   ]
  },
  {
+  "video_id": "krAU3C9jhj8",
+  "hn_id": "27972655",
+  "type": "comment",
+  "story_id": 27971421,
+  "story_title": "Lucasfilm hires YouTuber who specializes in deepfaking big-budget movies",
+  "points": 0,
+  "author": "jcims",
+  "created_at": "2021-07-27T14:10:06Z",
+  "text": "The worst thing a lot of these deepfake folks do with movie clips is hire impersonators to try to make it more realistic.  The problem is that a) the impersonator is usually off a bit in timing or character and b) the soundstage is nothing like the rest of the movie, it just sounds like cuts to a podcast.  The result just doesn't work.  https://youtu.be/A8TmqvTVQFQ?t=52  That said, one way it *does* work is with novel scenes filmed with a good impersonator, the outcome can be pretty remarkable:  https://www.tiktok.com/@deeptomcruise/video/6957456115315657...   https://www.youtube.com/watch?v=k",
+  "keywords": [
+   "deepfake"
+  ]
+ },
+ {
   "video_id": "A8TmqvTVQFQ",
   "hn_id": "27972655",
   "type": "comment",
@@ -11350,20 +11615,6 @@
  },
  {
   "video_id": "ybasoc6LxIU",
-  "hn_id": "27972655",
-  "type": "comment",
-  "story_id": 27971421,
-  "story_title": "Lucasfilm hires YouTuber who specializes in deepfaking big-budget movies",
-  "points": 0,
-  "author": "jcims",
-  "created_at": "2021-07-27T14:10:06Z",
-  "text": "The worst thing a lot of these deepfake folks do with movie clips is hire impersonators to try to make it more realistic.  The problem is that a) the impersonator is usually off a bit in timing or character and b) the soundstage is nothing like the rest of the movie, it just sounds like cuts to a podcast.  The result just doesn't work.  https://youtu.be/A8TmqvTVQFQ?t=52  That said, one way it *does* work is with novel scenes filmed with a good impersonator, the outcome can be pretty remarkable:  https://www.tiktok.com/@deeptomcruise/video/6957456115315657...   https://www.youtube.com/watch?v=k",
-  "keywords": [
-   "deepfake"
-  ]
- },
- {
-  "video_id": "krAU3C9jhj8",
   "hn_id": "27972655",
   "type": "comment",
   "story_id": 27971421,
@@ -11643,7 +11894,7 @@
   ]
  },
  {
-  "video_id": "bPhUhypV27w",
+  "video_id": "VWrhRBb-1Ig",
   "hn_id": "32942023",
   "type": "comment",
   "story_id": 32939058,
@@ -11657,7 +11908,7 @@
   ]
  },
  {
-  "video_id": "VWrhRBb-1Ig",
+  "video_id": "bPhUhypV27w",
   "hn_id": "32942023",
   "type": "comment",
   "story_id": 32939058,
@@ -11937,20 +12188,6 @@
   ]
  },
  {
-  "video_id": "l81JqY2uhEo",
-  "hn_id": "36147145",
-  "type": "comment",
-  "story_id": 36144241,
-  "story_title": "Japan\u2019s government will not enforce copyrights on data used in AI training",
-  "points": 0,
-  "author": "trafficante",
-  "created_at": "2023-06-01T03:02:38Z",
-  "text": "I hope smarter minds than myself will somehow figure out a way to square this circle and get heavy restrictions on commercial usage without killing the technology outright. As far as AI rap goes: Notorious BIG is (by far) my favorite rapper of all time, yet he died in his early 20s with barely any unreleased songs in the vault. For me, as an aging superfan, AI deepfakes have me feeling 15 again - like Biggie is still alive somewhere and dropping covers of other classic rap tracks on YouTube. I wanted to link an example of an AI Biggie cover of a Nas classic, but the full thing seems to have va",
-  "keywords": [
-   "deepfake"
-  ]
- },
- {
   "video_id": "370dSdNRYG4",
   "hn_id": "36147145",
   "type": "comment",
@@ -11979,6 +12216,20 @@
   ]
  },
  {
+  "video_id": "l81JqY2uhEo",
+  "hn_id": "36147145",
+  "type": "comment",
+  "story_id": 36144241,
+  "story_title": "Japan\u2019s government will not enforce copyrights on data used in AI training",
+  "points": 0,
+  "author": "trafficante",
+  "created_at": "2023-06-01T03:02:38Z",
+  "text": "I hope smarter minds than myself will somehow figure out a way to square this circle and get heavy restrictions on commercial usage without killing the technology outright. As far as AI rap goes: Notorious BIG is (by far) my favorite rapper of all time, yet he died in his early 20s with barely any unreleased songs in the vault. For me, as an aging superfan, AI deepfakes have me feeling 15 again - like Biggie is still alive somewhere and dropping covers of other classic rap tracks on YouTube. I wanted to link an example of an AI Biggie cover of a Nas classic, but the full thing seems to have va",
+  "keywords": [
+   "deepfake"
+  ]
+ },
+ {
   "video_id": "BK0zRsCcsBs",
   "hn_id": "37750190",
   "type": "comment",
@@ -11993,7 +12244,7 @@
   ]
  },
  {
-  "video_id": "9Nu5tUl2zQw",
+  "video_id": "kJEHJXiwGVU",
   "hn_id": "36822111",
   "type": "comment",
   "story_id": 36817738,
@@ -12007,7 +12258,7 @@
   ]
  },
  {
-  "video_id": "kJEHJXiwGVU",
+  "video_id": "9Nu5tUl2zQw",
   "hn_id": "36822111",
   "type": "comment",
   "story_id": 36817738,
@@ -12583,7 +12834,7 @@
   ]
  },
  {
-  "video_id": "TkxMjfYOE-g",
+  "video_id": "vwf2uvWlL_c",
   "hn_id": "17851287",
   "type": "comment",
   "story_id": 17849029,
@@ -12597,7 +12848,7 @@
   ]
  },
  {
-  "video_id": "wmCFPjwlxIU",
+  "video_id": "TkxMjfYOE-g",
   "hn_id": "17851287",
   "type": "comment",
   "story_id": 17849029,
@@ -12625,7 +12876,7 @@
   ]
  },
  {
-  "video_id": "vwf2uvWlL_c",
+  "video_id": "wmCFPjwlxIU",
   "hn_id": "17851287",
   "type": "comment",
   "story_id": 17849029,
@@ -12667,21 +12918,6 @@
   ]
  },
  {
-  "video_id": "p14bAe6AzhA",
-  "hn_id": "25594926",
-  "type": "comment",
-  "story_id": 25573327,
-  "story_title": "Do You Love Me? [video]",
-  "points": 0,
-  "author": "pdfernhout",
-  "created_at": "2020-12-31T17:44:22Z",
-  "text": "Thanks; that might be fun. You can also email me at the same userid at kurtz-fernhout.com. For reference (nothing new for you, but others may find of interest) I just found a writeup on the Terregator where the document was started by others in 1984 but finished by Kevin Dowling years later:  https://www.researchgate.net/publication/2299052_The_Terrega...  Looking at that sparks some more thoughts... Kevin himself demonstrates an interesting example of robotics as a career path. He was the first CMU Robotics Institute employee -- but ultimately left to work for a LED lighting company, then on",
-  "keywords": [
-   "ai risk",
-   "ai control problem"
-  ]
- },
- {
   "video_id": "xEwtM0pKOV0",
   "hn_id": "25594926",
   "type": "comment",
@@ -12697,7 +12933,22 @@
   ]
  },
  {
-  "video_id": "RVT5i4nhIGs",
+  "video_id": "p14bAe6AzhA",
+  "hn_id": "25594926",
+  "type": "comment",
+  "story_id": 25573327,
+  "story_title": "Do You Love Me? [video]",
+  "points": 0,
+  "author": "pdfernhout",
+  "created_at": "2020-12-31T17:44:22Z",
+  "text": "Thanks; that might be fun. You can also email me at the same userid at kurtz-fernhout.com. For reference (nothing new for you, but others may find of interest) I just found a writeup on the Terregator where the document was started by others in 1984 but finished by Kevin Dowling years later:  https://www.researchgate.net/publication/2299052_The_Terrega...  Looking at that sparks some more thoughts... Kevin himself demonstrates an interesting example of robotics as a career path. He was the first CMU Robotics Institute employee -- but ultimately left to work for a LED lighting company, then on",
+  "keywords": [
+   "ai risk",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "8wZ1v4PIsYI",
   "hn_id": "25354765",
   "type": "comment",
   "story_id": 25314106,
@@ -12713,7 +12964,7 @@
   ]
  },
  {
-  "video_id": "8wZ1v4PIsYI",
+  "video_id": "RVT5i4nhIGs",
   "hn_id": "25354765",
   "type": "comment",
   "story_id": 25314106,
@@ -12746,7 +12997,7 @@
   ]
  },
  {
-  "video_id": "g4Gh_IcK8UM",
+  "video_id": "NXsUetUzXlg",
   "hn_id": "23545167",
   "type": "comment",
   "story_id": 23540941,
@@ -12760,7 +13011,7 @@
   ]
  },
  {
-  "video_id": "NXsUetUzXlg",
+  "video_id": "g4Gh_IcK8UM",
   "hn_id": "23545167",
   "type": "comment",
   "story_id": 23540941,
@@ -12830,7 +13081,7 @@
   ]
  },
  {
-  "video_id": "Jycdks836bY",
+  "video_id": "tF4DML7FIWk",
   "hn_id": "29574965",
   "type": "comment",
   "story_id": 29559465,
@@ -12844,7 +13095,7 @@
   ]
  },
  {
-  "video_id": "tF4DML7FIWk",
+  "video_id": "Jycdks836bY",
   "hn_id": "29574965",
   "type": "comment",
   "story_id": 29559465,
@@ -13669,7 +13920,7 @@
   ]
  },
  {
-  "video_id": "nvGzCSor8Is",
+  "video_id": "MSvUjJ09Mp8",
   "hn_id": "41059461",
   "type": "comment",
   "story_id": 41059460,
@@ -13683,7 +13934,7 @@
   ]
  },
  {
-  "video_id": "MSvUjJ09Mp8",
+  "video_id": "nvGzCSor8Is",
   "hn_id": "41059461",
   "type": "comment",
   "story_id": 41059460,
@@ -14418,6 +14669,34 @@
   ]
  },
  {
+  "video_id": "bRM_WR0yscI",
+  "hn_id": "50716698",
+  "type": "comment",
+  "story_id": 50716605,
+  "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+  "points": 0,
+  "author": "ksk385",
+  "created_at": "2026-12-01T16:06:00Z",
+  "text": "Location: Greater New York Area Remote: Yes (US-based) Willing to relocate: No Services: Healthcare data engineering, Data platform architecture, Clinical data pipelines, Analytics engineering, AI/ML integrations, Technical discovery About Me: I'm Karan Krishnani, an independent consultant (fractional and contract) with ~20 years of senior engineering and architecture experience, the last several focused on healthcare. I build the data platforms underneath value-based care: claims, quality measurement, risk, and the integration layer that feeds them. Right now I'm architecting a greenfield Azu",
+  "keywords": [
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "9CO6M2HsoIA",
+  "hn_id": "50692216",
+  "type": "comment",
+  "story_id": 50690404,
+  "story_title": "Underrated reasons to be thankful VI",
+  "points": 0,
+  "author": "kragen",
+  "created_at": "2026-11-29T21:15:42Z",
+  "text": "Spain only has 50 million people. If you just wanted to kill them all instead of setting the country on fire, you could use drones.  As the original Slaughterbots video  https://www.youtube.com/watch?v=9CO6M2HsoIA  said, \"A 25-million-dollar order now buys this. Enough to kill half a city.  The bad half.  Nuclear is obsolete. Take out your entire enemy virtually risk-free.\" I think Ukraine's lethality level is currently around 3 drones per kill, so murdering 50 million people would cost you about 150 million drones, about US$50 billion.  This is fortunately still a high enough cost to be a sig",
+  "keywords": [
+   "ai risk"
+  ]
+ },
+ {
   "video_id": "FLcrvMfHUJM",
   "hn_id": "50399623",
   "type": "comment",
@@ -14891,6 +15170,34 @@
   ]
  },
  {
+  "video_id": "B7B0FaxazeI",
+  "hn_id": "50786092",
+  "type": "story",
+  "story_id": 50786092,
+  "story_title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+  "points": 2,
+  "author": "Bender",
+  "created_at": "2026-12-06T18:18:56Z",
+  "text": "",
+  "keywords": [
+   "ai risk"
+  ]
+ },
+ {
+  "video_id": "L8HdlknRkA4",
+  "hn_id": "50654743",
+  "type": "story",
+  "story_id": 50654743,
+  "story_title": "The \"Godfather of AI\" on the Risks That Worry Him Most [video]",
+  "points": 2,
+  "author": "jonbaer",
+  "created_at": "2026-11-26T12:48:43Z",
+  "text": "",
+  "keywords": [
+   "ai risk"
+  ]
+ },
+ {
   "video_id": "3sDzlv-VI2U",
   "hn_id": "50305602",
   "type": "story",
@@ -14961,7 +15268,7 @@
   ]
  },
  {
-  "video_id": "PagNM_oxssE",
+  "video_id": "kZA9Hnp3aV4",
   "hn_id": "20037867",
   "type": "comment",
   "story_id": 20034038,
@@ -14975,7 +15282,7 @@
   ]
  },
  {
-  "video_id": "kZA9Hnp3aV4",
+  "video_id": "PagNM_oxssE",
   "hn_id": "20037867",
   "type": "comment",
   "story_id": 20034038,
@@ -15143,7 +15450,7 @@
   ]
  },
  {
-  "video_id": "1QYYOuQGEp0",
+  "video_id": "rnXs30BHtFA",
   "hn_id": "43642688",
   "type": "comment",
   "story_id": 43617897,
@@ -15157,7 +15464,7 @@
   ]
  },
  {
-  "video_id": "rnXs30BHtFA",
+  "video_id": "1QYYOuQGEp0",
   "hn_id": "43642688",
   "type": "comment",
   "story_id": 43617897,
@@ -15210,6 +15517,21 @@
   "text": "Jack Clark, co-founder of Anthropic said the following at an Oxford lecture last week ([0], at around 10 and 12 mins):       \"It's a technology that we do not fully understand because it's more grown than made. And it is a technology that you can concoct plausible scenarios where it could kill every single person on the planet. So to think building this technology is without risk would be an act of hubris or insanity.\n  \n[...]       The technology is in fact so powerful that I should clearly state that if it was possible to elegantly slow the development of this technology to give ourselves mo",
   "keywords": [
    "existential risk"
+  ]
+ },
+ {
+  "video_id": "SyHM5hNPAEo",
+  "hn_id": "50712956",
+  "type": "comment",
+  "story_id": 50699609,
+  "story_title": "We Must Pace the Frontier, Part 2",
+  "points": 0,
+  "author": "dgrcode",
+  "created_at": "2026-12-01T10:07:02Z",
+  "text": "I found this conversation between Dwarkesh and Paul Christiano interesting and gave me some perspective into the \"existential risk\" that I had not considered before. It's not a story, but they go through a plausible sequence of events that would lead to a bad situation. Here's the link  https://youtu.be/SyHM5hNPAEo",
+  "keywords": [
+   "existential risk",
+   "paul christiano"
   ]
  },
  {
@@ -15482,7 +15804,7 @@
   ]
  },
  {
-  "video_id": "JBgG_VSP7f8",
+  "video_id": "kopoLzvh5jY",
   "hn_id": "30820348",
   "type": "comment",
   "story_id": 30818895,
@@ -15496,7 +15818,7 @@
   ]
  },
  {
-  "video_id": "kopoLzvh5jY",
+  "video_id": "JBgG_VSP7f8",
   "hn_id": "30820348",
   "type": "comment",
   "story_id": 30818895,
@@ -16043,7 +16365,7 @@
   ]
  },
  {
-  "video_id": "Y-aPS2AwMbc",
+  "video_id": "ilgJKjiDLV8",
   "hn_id": "46545303",
   "type": "comment",
   "story_id": 46505975,
@@ -16057,7 +16379,7 @@
   ]
  },
  {
-  "video_id": "ilgJKjiDLV8",
+  "video_id": "Y-aPS2AwMbc",
   "hn_id": "46545303",
   "type": "comment",
   "story_id": 46505975,
@@ -16270,20 +16592,6 @@
   ]
  },
  {
-  "video_id": "vEnetcj_728",
-  "hn_id": "38023747",
-  "type": "comment",
-  "story_id": 37985489,
-  "story_title": "Embeddings: What they are and why they matter",
-  "points": 0,
-  "author": "godelski",
-  "created_at": "2023-10-26T10:18:11Z",
-  "text": "Here's an example from a Normalizing Flow. Good at density, not great at sampling.  https://openai.com/research/glow  Here's a video of moving around in the latent space of a diffusion model  https://www.youtube.com/watch?v=vEnetcj_728  Here's a stylegan one  https://www.youtube.com/watch?v=bRrS74RXsSM  Or a VAE on mnist  https://www.youtube.com/shorts/pgmnCU_DxzM  I mean it is a bit hard to answer your other questions because like I was pointing out, embeddings and latent spaces are pretty vague terms. For the mathy side, normalizing flows are a great choice since you can parameterize whateve",
-  "keywords": [
-   "interpretability"
-  ]
- },
- {
   "video_id": "bRrS74RXsSM",
   "hn_id": "38023747",
   "type": "comment",
@@ -16312,7 +16620,21 @@
   ]
  },
  {
-  "video_id": "HJn-OTNLnoE",
+  "video_id": "vEnetcj_728",
+  "hn_id": "38023747",
+  "type": "comment",
+  "story_id": 37985489,
+  "story_title": "Embeddings: What they are and why they matter",
+  "points": 0,
+  "author": "godelski",
+  "created_at": "2023-10-26T10:18:11Z",
+  "text": "Here's an example from a Normalizing Flow. Good at density, not great at sampling.  https://openai.com/research/glow  Here's a video of moving around in the latent space of a diffusion model  https://www.youtube.com/watch?v=vEnetcj_728  Here's a stylegan one  https://www.youtube.com/watch?v=bRrS74RXsSM  Or a VAE on mnist  https://www.youtube.com/shorts/pgmnCU_DxzM  I mean it is a bit hard to answer your other questions because like I was pointing out, embeddings and latent spaces are pretty vague terms. For the mathy side, normalizing flows are a great choice since you can parameterize whateve",
+  "keywords": [
+   "interpretability"
+  ]
+ },
+ {
+  "video_id": "I1ELSZNFeHc",
   "hn_id": "36075748",
   "type": "comment",
   "story_id": 36070090,
@@ -16326,7 +16648,7 @@
   ]
  },
  {
-  "video_id": "I1ELSZNFeHc",
+  "video_id": "HJn-OTNLnoE",
   "hn_id": "36075748",
   "type": "comment",
   "story_id": 36070090,
@@ -16410,7 +16732,7 @@
   ]
  },
  {
-  "video_id": "2Rdp9GvcYOE",
+  "video_id": "P7sjVMtb5Sg",
   "hn_id": "40300526",
   "type": "comment",
   "story_id": 40298927,
@@ -16438,7 +16760,7 @@
   ]
  },
  {
-  "video_id": "P7sjVMtb5Sg",
+  "video_id": "2Rdp9GvcYOE",
   "hn_id": "40300526",
   "type": "comment",
   "story_id": 40298927,
@@ -16761,7 +17083,7 @@
   ]
  },
  {
-  "video_id": "kopoLzvh5jY",
+  "video_id": "c3b-JASoPi0",
   "hn_id": "40995849",
   "type": "comment",
   "story_id": 40988076,
@@ -16776,7 +17098,7 @@
   ]
  },
  {
-  "video_id": "c3b-JASoPi0",
+  "video_id": "kopoLzvh5jY",
   "hn_id": "40995849",
   "type": "comment",
   "story_id": 40988076,
@@ -16802,20 +17124,6 @@
   "text": "Sugar is poison. Check out the latest talk from Dr Robert Lustig  https://www.youtube.com/watch?v=n28W4AmvMDE&pp=ygUGbHVzdGln  Its a 3.5h video, but roughly sugar is as toxic as alcohol and the food industry is adding it to most products. In short if it has a label (like most processed foods with many ingredients) you should avoid, switch to the ones that don't have (like an apple). This book is also great \"The hacking of the American mind\" `While researching the toxic and addictive properties of sugar for his New York Times bestseller Fat Chance, Robert Lustig made an alarming discovery\u2014our p",
   "keywords": [
    "reward hacking"
-  ]
- },
- {
-  "video_id": "3P9vDAY0U0A",
-  "hn_id": "8466420",
-  "type": "comment",
-  "story_id": 8459205,
-  "story_title": "Nexus 6",
-  "points": 0,
-  "author": "bdcs",
-  "created_at": "2014-10-16T18:23:24Z",
-  "text": "RAM really doesn't matter for most people, IME, at least after Project Svelte. For example, here's a video [0] of the Moto E (not G, but lower-class, 125$ E) outpacing a Samsung S5 at simple tasks like opening Facebook, etc. With 1GB of RAM, I've noticed the Moto G can multi-task between low-RAM apps (Chrome, SMS, Drive, Dropbox, Twitter, GMail, etc) just as well as a Note III (3GB RAM). The only time I've noticed a difference is context switching with a high-RAM app, like sending messages while gaming. This is actually an excruciating experience on a 1GB phone, because the game needs to reloa",
-  "keywords": [
-   "specification gaming"
   ]
  },
  {
@@ -17196,8 +17504,7 @@
   "created_at": "2023-04-14T12:22:14Z",
   "text": "Greg Brockman just stated in a long post on Twitter yesterday: \"...it\u2019s easy to create a continuum of incrementally-better AIs (such as by deploying subsequent checkpoints of a given training run), which presents a safety opportunity very unlike our historical approach of infrequent major model upgrades.\" [1] This implies OpenAI will be shifting strategy to incrementally releasing future models, so we won't just suddenly see a GPT-5, but GPT-4.x along the way over the next months. The models page you cited also says, \"some of our models are now being continually updated,\" and they will only of",
   "keywords": [
-   "rlhf",
-   "openai safety"
+   "rlhf"
   ]
  },
  {
@@ -17364,6 +17671,20 @@
   "author": "verdverm",
   "created_at": "2025-12-11T19:06:37Z",
   "text": "more or less this, but also synthetic if you think about GANs, it's all the same concept 1. train model (agent) 2. train another model (agent) to do something interesting with/to the main model 3. gain new capabilities 4. iterate You can use a mix of both real and synthetic chat sessions or whatever you want your model to be good at. Mid/late training seems to be where you start crafting personality and expertises. Getting into the guts of agentic systems has me believing we have quite a bit of runway for iteration here, especially as we move beyond single model / LLM training. I still need to",
+  "keywords": [
+   "rlhf"
+  ]
+ },
+ {
+  "video_id": "RaDAoaHBmos",
+  "hn_id": "50772345",
+  "type": "comment",
+  "story_id": 50760520,
+  "story_title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "points": 0,
+  "author": "melasadra",
+  "created_at": "2026-12-05T11:17:37Z",
+  "text": "I Don\u2019t Write Like ChatGPT. ChatGPT Writes Like Me\n https://www.youtube.com/watch?v=RaDAoaHBmos&t=1s  Basically : Formal education of RLHF / model evaluators in lower COL countries who are former British colonies.",
   "keywords": [
    "rlhf"
   ]
@@ -17554,7 +17875,7 @@
   ]
  },
  {
-  "video_id": "-Keu8aE8t08",
+  "video_id": "lkCKhP1jxdk",
   "hn_id": "46903527",
   "type": "comment",
   "story_id": 46901452,
@@ -17568,7 +17889,7 @@
   ]
  },
  {
-  "video_id": "lkCKhP1jxdk",
+  "video_id": "-Keu8aE8t08",
   "hn_id": "46903527",
   "type": "comment",
   "story_id": 46901452,
@@ -17850,82 +18171,7 @@
   ]
  },
  {
-  "video_id": "4LLmF9tZoEE",
-  "hn_id": "44094942",
-  "type": "comment",
-  "story_id": 44089134,
-  "story_title": "The Newark airport crisis",
-  "points": 0,
-  "author": "agubelu",
-  "created_at": "2025-05-26T07:34:56Z",
-  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
-  "keywords": [
-   "ai regulation",
-   "ai control problem"
-  ]
- },
- {
-  "video_id": "o80cNJ_XhX0",
-  "hn_id": "44094942",
-  "type": "comment",
-  "story_id": 44089134,
-  "story_title": "The Newark airport crisis",
-  "points": 0,
-  "author": "agubelu",
-  "created_at": "2025-05-26T07:34:56Z",
-  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
-  "keywords": [
-   "ai regulation",
-   "ai control problem"
-  ]
- },
- {
-  "video_id": "dgc2Wh4cOgo",
-  "hn_id": "44094942",
-  "type": "comment",
-  "story_id": 44089134,
-  "story_title": "The Newark airport crisis",
-  "points": 0,
-  "author": "agubelu",
-  "created_at": "2025-05-26T07:34:56Z",
-  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
-  "keywords": [
-   "ai regulation",
-   "ai control problem"
-  ]
- },
- {
   "video_id": "cXNWwKx9c1o",
-  "hn_id": "44094942",
-  "type": "comment",
-  "story_id": 44089134,
-  "story_title": "The Newark airport crisis",
-  "points": 0,
-  "author": "agubelu",
-  "created_at": "2025-05-26T07:34:56Z",
-  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
-  "keywords": [
-   "ai regulation",
-   "ai control problem"
-  ]
- },
- {
-  "video_id": "0ma0JzO43Ig",
-  "hn_id": "44094942",
-  "type": "comment",
-  "story_id": 44089134,
-  "story_title": "The Newark airport crisis",
-  "points": 0,
-  "author": "agubelu",
-  "created_at": "2025-05-26T07:34:56Z",
-  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
-  "keywords": [
-   "ai regulation",
-   "ai control problem"
-  ]
- },
- {
-  "video_id": "aAW2JbqxLRM",
   "hn_id": "44094942",
   "type": "comment",
   "story_id": 44089134,
@@ -17955,7 +18201,82 @@
   ]
  },
  {
+  "video_id": "dgc2Wh4cOgo",
+  "hn_id": "44094942",
+  "type": "comment",
+  "story_id": 44089134,
+  "story_title": "The Newark airport crisis",
+  "points": 0,
+  "author": "agubelu",
+  "created_at": "2025-05-26T07:34:56Z",
+  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
+  "keywords": [
+   "ai regulation",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "aAW2JbqxLRM",
+  "hn_id": "44094942",
+  "type": "comment",
+  "story_id": 44089134,
+  "story_title": "The Newark airport crisis",
+  "points": 0,
+  "author": "agubelu",
+  "created_at": "2025-05-26T07:34:56Z",
+  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
+  "keywords": [
+   "ai regulation",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "4LLmF9tZoEE",
+  "hn_id": "44094942",
+  "type": "comment",
+  "story_id": 44089134,
+  "story_title": "The Newark airport crisis",
+  "points": 0,
+  "author": "agubelu",
+  "created_at": "2025-05-26T07:34:56Z",
+  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
+  "keywords": [
+   "ai regulation",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "x04kRUIgXpQ",
+  "hn_id": "44094942",
+  "type": "comment",
+  "story_id": 44089134,
+  "story_title": "The Newark airport crisis",
+  "points": 0,
+  "author": "agubelu",
+  "created_at": "2025-05-26T07:34:56Z",
+  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
+  "keywords": [
+   "ai regulation",
+   "ai control problem"
+  ]
+ },
+ {
   "video_id": "5pZ3VOPlarw",
+  "hn_id": "44094942",
+  "type": "comment",
+  "story_id": 44089134,
+  "story_title": "The Newark airport crisis",
+  "points": 0,
+  "author": "agubelu",
+  "created_at": "2025-05-26T07:34:56Z",
+  "text": "Happy you asked! Here are a few interesting cases that the respective ATCs probably hadn't seen before or will ever see again: - Plane loses radio communication on final approach and ignores go-around orders, lands on occupied runway as ATC gets others out of the way [1] - Guy steals a plane and takes off without permission [2] - Someone left some cones on a runway at JFK [3] - Door blows off aircraft [4] - Some dude runs across the runways [5] - Pregnant woman giving birth on flight [6] - Student pilot freaks out, ATC calms her down and gets her instructor on frequency [7] - Earthquake [8] -",
+  "keywords": [
+   "ai regulation",
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "0ma0JzO43Ig",
   "hn_id": "44094942",
   "type": "comment",
   "story_id": 44089134,
@@ -17985,7 +18306,7 @@
   ]
  },
  {
-  "video_id": "x04kRUIgXpQ",
+  "video_id": "o80cNJ_XhX0",
   "hn_id": "44094942",
   "type": "comment",
   "story_id": 44089134,
@@ -18023,6 +18344,34 @@
   "author": "Imustaskforhelp",
   "created_at": "2026-02-11T15:34:47Z",
   "text": "> For whatever reason, legislation is lax right now if you claim the purpose of scraping is for AI training even for copyrighted material I think the reason is that America & China for the most part are also in AI arms race combined with an AI bubble and neither side would wish to lose literally any percieved advantage to them no matter the cost on others. Also there is an immense lobbying effort against senators who propose for a stricter AI regulation.  https://www.youtube.com/watch?v=DUfSl2fZ_E8  [What OpenAI doesn't want you to know] It's actually a great watch. Highly recommended because",
+  "keywords": [
+   "ai regulation"
+  ]
+ },
+ {
+  "video_id": "ye8MOfxD5nU",
+  "hn_id": "50733297",
+  "type": "comment",
+  "story_id": 50731700,
+  "story_title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+  "points": 0,
+  "author": "brightball",
+  "created_at": "2026-12-02T18:27:00Z",
+  "text": "Jensen is the biggest advocate for open models. He's a threat to the regulators. The Biden admin was openly telling people not to pursue AI because it was going to be government controlled. You'll see a dog and pony show of public hearings as soon as the Democrats have the house going after every figure pushing for open models and decentralization. Anyone opposed to government regulation of AI will be a target. Source below. > He walked away believing they endorsed having the government control AI to the point of being market makers, allowing only a couple of companies who cooperated with the",
+  "keywords": [
+   "ai regulation"
+  ]
+ },
+ {
+  "video_id": "b3y-snYz-h8",
+  "hn_id": "50678461",
+  "type": "comment",
+  "story_id": 50670757,
+  "story_title": "Michael Nielsen took down his book on neural nets",
+  "points": 0,
+  "author": "andai",
+  "created_at": "2026-11-28T15:10:42Z",
+  "text": "Moloch is basically the outcomes that nobody wants but that the systems we have built keep producing. Nobody designed it to do that. They just didn't design it not to. It's basically the \"anti-illuminati.\" Any time you see something that sucks, and makes no sense, it's logical to think \"some asshole is making it suck, so we should just find him and get rid of him.\" In most cases, it's millions or billions of people doing that work. It's the whole ecosystem that produces that outcome. (There are also actual cabals of course. The point is that there don't  need  to be, for things to suck. In our",
   "keywords": [
    "ai regulation"
   ]
@@ -18296,7 +18645,7 @@
   ]
  },
  {
-  "video_id": "CX6LlEcJ4nw",
+  "video_id": "csP4z8dR6X0",
   "hn_id": "21603155",
   "type": "comment",
   "story_id": 21592822,
@@ -18310,7 +18659,7 @@
   ]
  },
  {
-  "video_id": "csP4z8dR6X0",
+  "video_id": "CX6LlEcJ4nw",
   "hn_id": "21603155",
   "type": "comment",
   "story_id": 21592822,
@@ -18339,7 +18688,7 @@
   ]
  },
  {
-  "video_id": "-Wq6SQTVM9M",
+  "video_id": "ha8sTgtUejM",
   "hn_id": "18811657",
   "type": "comment",
   "story_id": 18810216,
@@ -18367,7 +18716,7 @@
   ]
  },
  {
-  "video_id": "ha8sTgtUejM",
+  "video_id": "-Wq6SQTVM9M",
   "hn_id": "18811657",
   "type": "comment",
   "story_id": 18810216,
@@ -19014,7 +19363,7 @@
   ]
  },
  {
-  "video_id": "Tii9uF0nAx4",
+  "video_id": "7x7IZkHiGD8",
   "hn_id": "43775473",
   "type": "comment",
   "story_id": 43773813,
@@ -19028,7 +19377,7 @@
   ]
  },
  {
-  "video_id": "7x7IZkHiGD8",
+  "video_id": "Tii9uF0nAx4",
   "hn_id": "43775473",
   "type": "comment",
   "story_id": 43773813,
@@ -19225,6 +19574,20 @@
   ]
  },
  {
+  "video_id": "imTnPhE20YQ",
+  "hn_id": "50724907",
+  "type": "comment",
+  "story_id": 50718594,
+  "story_title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+  "points": 0,
+  "author": "cellular",
+  "created_at": "2026-12-02T04:13:24Z",
+  "text": "I had to ask ai what his actual theory was and ended up with: Michael Levin ( https://www.google.com/search?kgmid=%2Fg%2F11dxbnln86&q=2+mi... ) plans to test his theory by building novel synthetic organisms, chimeras, and minimal algorithms to act as \"pointers\" that map out the structure of Platonic space. Because these constructs have no evolutionary history or explicit programming for their new traits, Levin treats them as exploration vehicles to see which pre-existing patterns of form and behavior emerge. [1] ( https://thoughtforms.life/platonic-space-where-cognitive-and... ), [2] ( https:/",
+  "keywords": [
+   "ai act"
+  ]
+ },
+ {
   "video_id": "Iur27O732w8",
   "hn_id": "49926255",
   "type": "comment",
@@ -19253,7 +19616,7 @@
   ]
  },
  {
-  "video_id": "NEeFdDluEJ8",
+  "video_id": "T43b5ywnYpo",
   "hn_id": "49429733",
   "type": "comment",
   "story_id": 49425800,
@@ -19267,7 +19630,7 @@
   ]
  },
  {
-  "video_id": "T43b5ywnYpo",
+  "video_id": "NEeFdDluEJ8",
   "hn_id": "49429733",
   "type": "comment",
   "story_id": 49425800,
@@ -19410,21 +19773,7 @@
   ]
  },
  {
-  "video_id": "Tii9uF0nAx4",
-  "hn_id": "46576633",
-  "type": "comment",
-  "story_id": 46516807,
-  "story_title": "\u201cFood JPEGs\u201d in Super Smash Bros. and Kirby Air Riders",
-  "points": 0,
-  "author": "echelon",
-  "created_at": "2026-01-11T15:38:24Z",
-  "text": "> More of this, less AI The comment was great without this part. I'm sorry I'm going to go on a rant, but seeing this day in and day out really gets to me. I'm a filmmaker. AI is an incredible tool that is making VFX affordable to those of us with budgets. My friends and I are already using it in roto/comp workflows:  https://www.youtube.com/watch?v=Tii9uF0nAx4   https://www.youtube.com/watch?v=tj-dJvGVb-w   https://drive.google.com/file/d/1m6eUR5V55QXA9p6SLuCM8LdFMBq...  (NSFW, bloody/gory - the effects look bad because we did this for a \"film hackathon\" and had an extremely short amount of t",
-  "keywords": [
-   "ai act"
-  ]
- },
- {
-  "video_id": "DSRrSO7QhXY",
+  "video_id": "tj-dJvGVb-w",
   "hn_id": "46576633",
   "type": "comment",
   "story_id": 46516807,
@@ -19466,7 +19815,21 @@
   ]
  },
  {
-  "video_id": "tj-dJvGVb-w",
+  "video_id": "Tii9uF0nAx4",
+  "hn_id": "46576633",
+  "type": "comment",
+  "story_id": 46516807,
+  "story_title": "\u201cFood JPEGs\u201d in Super Smash Bros. and Kirby Air Riders",
+  "points": 0,
+  "author": "echelon",
+  "created_at": "2026-01-11T15:38:24Z",
+  "text": "> More of this, less AI The comment was great without this part. I'm sorry I'm going to go on a rant, but seeing this day in and day out really gets to me. I'm a filmmaker. AI is an incredible tool that is making VFX affordable to those of us with budgets. My friends and I are already using it in roto/comp workflows:  https://www.youtube.com/watch?v=Tii9uF0nAx4   https://www.youtube.com/watch?v=tj-dJvGVb-w   https://drive.google.com/file/d/1m6eUR5V55QXA9p6SLuCM8LdFMBq...  (NSFW, bloody/gory - the effects look bad because we did this for a \"film hackathon\" and had an extremely short amount of t",
+  "keywords": [
+   "ai act"
+  ]
+ },
+ {
+  "video_id": "DSRrSO7QhXY",
   "hn_id": "46576633",
   "type": "comment",
   "story_id": 46516807,
@@ -19517,6 +19880,20 @@
   "author": "moron4hire",
   "created_at": "2026-09-12T01:22:24Z",
   "text": "There is a band called The Protomen who do rock operas about the Mega Man storyline. They have a very earnest, gritty sound. Every time I read a project README written by AI, I hear the voice over from the first track of the first album, Act 1: Hope Rides Alone ( https://youtu.be/VZ8jyGVioxg?is=gsXlgwa4Ubx6LmKE ). \"Twelve years Light worked and on a cold night in the year 200X, Protoman was born.\nA perfect man, an unbeatable machine, hell-bent on destroying every evil standing between man and freedom, built for one purpose, to destroy Wily's army of evil robots. Ready. Willing. Prepared to fig",
+  "keywords": [
+   "ai act"
+  ]
+ },
+ {
+  "video_id": "wtFE2GIubTQ",
+  "hn_id": "50741310",
+  "type": "comment",
+  "story_id": 50716605,
+  "story_title": "Ask HN: Who wants to be hired? (December 2026)",
+  "points": 0,
+  "author": "fumayusi",
+  "created_at": "2026-12-03T05:55:44Z",
+  "text": "Location: Puebla, Mexico (UTC-6, full overlap with US hours)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, TypeScript, React, Next.js, Node.js, LLM agents (tool calling, structured outputs), RAG (LlamaIndex, ChromaDB), Claude API, OpenAI API, Claude Code, MCP, n8n, Docker, Linux, SQL\nR\u00e9sum\u00e9/CV:  https://aldo-pazzi-portafolio.vercel.app \nEmail: nuvverlabs@gmail.com AI automation engineer. I take business problems from discovery to production and validate every system against the manual process before handover. - Built the collections and bank reconciliation systems for",
   "keywords": [
    "ai act"
   ]
@@ -19584,7 +19961,7 @@
   "type": "story",
   "story_id": 50455332,
   "story_title": "AI, activity, and outcomes in software engineering",
-  "points": 128,
+  "points": 132,
   "author": "azhenley",
   "created_at": "2026-11-11T16:33:28Z",
   "text": "https://www.youtube.com/watch?v=0wumMeZsNsI",
@@ -19747,7 +20124,7 @@
   ]
  },
  {
-  "video_id": "1BjKyVzRr_U",
+  "video_id": "xNzXze5Yza8",
   "hn_id": "38421914",
   "type": "comment",
   "story_id": 38420892,
@@ -19761,7 +20138,7 @@
   ]
  },
  {
-  "video_id": "xNzXze5Yza8",
+  "video_id": "1BjKyVzRr_U",
   "hn_id": "38421914",
   "type": "comment",
   "story_id": 38420892,
@@ -19955,7 +20332,6 @@
   "text": "",
   "keywords": [
    "owasp llm",
-   "llm vulnerabilities",
    "llm attack"
   ]
  },
@@ -20020,7 +20396,7 @@
   ]
  },
  {
-  "video_id": "CKrCSgBTDbs",
+  "video_id": "t6IXM3sJaf8",
   "hn_id": "38287568",
   "type": "comment",
   "story_id": 38277926,
@@ -20034,7 +20410,7 @@
   ]
  },
  {
-  "video_id": "t6IXM3sJaf8",
+  "video_id": "CKrCSgBTDbs",
   "hn_id": "38287568",
   "type": "comment",
   "story_id": 38277926,
@@ -20188,6 +20564,34 @@
   ]
  },
  {
+  "video_id": "xHKk8oZLA1s",
+  "hn_id": "21212389",
+  "type": "comment",
+  "story_id": 21208485,
+  "story_title": "Pair Locking Your iPhone",
+  "points": 0,
+  "author": "Keverw",
+  "created_at": "2019-10-10T09:08:34Z",
+  "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good. So wouldn't surprise me if similar grounds are used in the border case. However some state courts have said DUI checkpoints are illegal under state constitutions. For example in Texas, however Texas has border patrol checkpoints. Never knew of that from being from the midwest, but I follow some fu",
+  "keywords": [
+   "agent security"
+  ]
+ },
+ {
+  "video_id": "0SxHkFZV4fw",
+  "hn_id": "21212389",
+  "type": "comment",
+  "story_id": 21208485,
+  "story_title": "Pair Locking Your iPhone",
+  "points": 0,
+  "author": "Keverw",
+  "created_at": "2019-10-10T09:08:34Z",
+  "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good. So wouldn't surprise me if similar grounds are used in the border case. However some state courts have said DUI checkpoints are illegal under state constitutions. For example in Texas, however Texas has border patrol checkpoints. Never knew of that from being from the midwest, but I follow some fu",
+  "keywords": [
+   "agent security"
+  ]
+ },
+ {
   "video_id": "U62XSk8uQtU",
   "hn_id": "21212389",
   "type": "comment",
@@ -20217,34 +20621,6 @@
  },
  {
   "video_id": "XgQVrBGlqx8",
-  "hn_id": "21212389",
-  "type": "comment",
-  "story_id": 21208485,
-  "story_title": "Pair Locking Your iPhone",
-  "points": 0,
-  "author": "Keverw",
-  "created_at": "2019-10-10T09:08:34Z",
-  "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good. So wouldn't surprise me if similar grounds are used in the border case. However some state courts have said DUI checkpoints are illegal under state constitutions. For example in Texas, however Texas has border patrol checkpoints. Never knew of that from being from the midwest, but I follow some fu",
-  "keywords": [
-   "agent security"
-  ]
- },
- {
-  "video_id": "xHKk8oZLA1s",
-  "hn_id": "21212389",
-  "type": "comment",
-  "story_id": 21208485,
-  "story_title": "Pair Locking Your iPhone",
-  "points": 0,
-  "author": "Keverw",
-  "created_at": "2019-10-10T09:08:34Z",
-  "text": "No need for a warrant. So pretty much anyone or anything that is in line to cross a border is automatically fair game. I'm sure there's case law on this. For example suspicionless DUI checkpoints have been ruled legal because the supreme court views it as a minimum intrusion and for the greater good. So wouldn't surprise me if similar grounds are used in the border case. However some state courts have said DUI checkpoints are illegal under state constitutions. For example in Texas, however Texas has border patrol checkpoints. Never knew of that from being from the midwest, but I follow some fu",
-  "keywords": [
-   "agent security"
-  ]
- },
- {
-  "video_id": "0SxHkFZV4fw",
   "hn_id": "21212389",
   "type": "comment",
   "story_id": 21208485,
@@ -20398,7 +20774,7 @@
   ]
  },
  {
-  "video_id": "5eo8nz_niiM",
+  "video_id": "V2P8mjWRqpk",
   "hn_id": "37964086",
   "type": "comment",
   "story_id": 37961166,
@@ -20412,7 +20788,7 @@
   ]
  },
  {
-  "video_id": "V2P8mjWRqpk",
+  "video_id": "5eo8nz_niiM",
   "hn_id": "37964086",
   "type": "comment",
   "story_id": 37961166,
@@ -20608,7 +20984,7 @@
   ]
  },
  {
-  "video_id": "IHLx1Bc4lH0",
+  "video_id": "xatHCXEkOsY",
   "hn_id": "21322547",
   "type": "comment",
   "story_id": 21320725,
@@ -20622,7 +20998,7 @@
   ]
  },
  {
-  "video_id": "xatHCXEkOsY",
+  "video_id": "IHLx1Bc4lH0",
   "hn_id": "21322547",
   "type": "comment",
   "story_id": 21320725,
@@ -20875,7 +21251,7 @@
   ]
  },
  {
-  "video_id": "LKbpptFKaXc",
+  "video_id": "R6kMtNjoR28",
   "hn_id": "29036440",
   "type": "comment",
   "story_id": 29035240,
@@ -20889,7 +21265,7 @@
   ]
  },
  {
-  "video_id": "R6kMtNjoR28",
+  "video_id": "LKbpptFKaXc",
   "hn_id": "29036440",
   "type": "comment",
   "story_id": 29035240,
@@ -20973,7 +21349,7 @@
   ]
  },
  {
-  "video_id": "HQI6O5DlyFc",
+  "video_id": "hEUO6pjwFOo",
   "hn_id": "35584820",
   "type": "comment",
   "story_id": 35581443,
@@ -20987,7 +21363,7 @@
   ]
  },
  {
-  "video_id": "hEUO6pjwFOo",
+  "video_id": "HQI6O5DlyFc",
   "hn_id": "35584820",
   "type": "comment",
   "story_id": 35581443,
@@ -21113,7 +21489,7 @@
   ]
  },
  {
-  "video_id": "3y32ZxGfiXs",
+  "video_id": "ombUhZHddho",
   "hn_id": "39978279",
   "type": "comment",
   "story_id": 39813679,
@@ -21127,7 +21503,7 @@
   ]
  },
  {
-  "video_id": "ombUhZHddho",
+  "video_id": "3y32ZxGfiXs",
   "hn_id": "39978279",
   "type": "comment",
   "story_id": 39813679,
@@ -21239,7 +21615,7 @@
   ]
  },
  {
-  "video_id": "5qfIgCiYlfY",
+  "video_id": "tcdVC4e6EV4",
   "hn_id": "11384601",
   "type": "comment",
   "story_id": 11382954,
@@ -21267,7 +21643,7 @@
   ]
  },
  {
-  "video_id": "tcdVC4e6EV4",
+  "video_id": "5qfIgCiYlfY",
   "hn_id": "11384601",
   "type": "comment",
   "story_id": 11382954,
@@ -21352,20 +21728,6 @@
   ]
  },
  {
-  "video_id": "kCc8FmEb1nY",
-  "hn_id": "35980149",
-  "type": "comment",
-  "story_id": 35977891,
-  "story_title": "Ask HN: Can someone ELI5 transformers and the \u201cAttention is all we need\u201d paper?",
-  "points": 0,
-  "author": "FranklinMaillot",
-  "created_at": "2023-05-17T19:36:38Z",
-  "text": "Those Computerphile videos[0] by Rob Miles helped me understand transformers. He specifically references the \"Attention is all you need\" paper. And for a deeper dive, Andrej Kharpaty has this hands-on video[1] where he builds a transformer from scratch. You can check-out his other videos on NLP as well they are all excellent. [0]  https://youtu.be/rURRYI66E54 ,  https://youtu.be/89A4jGvaaKk  [1]  https://youtu.be/kCc8FmEb1nY",
-  "keywords": [
-   "rob miles"
-  ]
- },
- {
   "video_id": "rURRYI66E54",
   "hn_id": "35980149",
   "type": "comment",
@@ -21381,6 +21743,20 @@
  },
  {
   "video_id": "89A4jGvaaKk",
+  "hn_id": "35980149",
+  "type": "comment",
+  "story_id": 35977891,
+  "story_title": "Ask HN: Can someone ELI5 transformers and the \u201cAttention is all we need\u201d paper?",
+  "points": 0,
+  "author": "FranklinMaillot",
+  "created_at": "2023-05-17T19:36:38Z",
+  "text": "Those Computerphile videos[0] by Rob Miles helped me understand transformers. He specifically references the \"Attention is all you need\" paper. And for a deeper dive, Andrej Kharpaty has this hands-on video[1] where he builds a transformer from scratch. You can check-out his other videos on NLP as well they are all excellent. [0]  https://youtu.be/rURRYI66E54 ,  https://youtu.be/89A4jGvaaKk  [1]  https://youtu.be/kCc8FmEb1nY",
+  "keywords": [
+   "rob miles"
+  ]
+ },
+ {
+  "video_id": "kCc8FmEb1nY",
   "hn_id": "35980149",
   "type": "comment",
   "story_id": 35977891,
@@ -22221,6 +22597,34 @@
   ]
  },
  {
+  "video_id": "O-2tpwW0kmU",
+  "hn_id": "50765050",
+  "type": "comment",
+  "story_id": 50763235,
+  "story_title": "AI Victory Conditions",
+  "points": 0,
+  "author": "letsnotforgothi",
+  "created_at": "2026-12-04T18:46:26Z",
+  "text": "Maybe I am just a simple pessimist, but nothing about this technology makes me believe that a huge portion of the population's meaningful labor being usurped in a rapid manner will lead to a happy future for those people. I think the only thing merciful about the fast option is that it will be a quick coup de grace of the traditional form. I think that should this happen (all labor being automated), the most likely bad futures range from a total loss of human agency or a total concentration of all economic power on the planet into a few people who clearly do not care for anyone outside of thei",
+  "keywords": [
+   "stuart russell"
+  ]
+ },
+ {
+  "video_id": "pMYYx_im5QI",
+  "hn_id": "50525897",
+  "type": "comment",
+  "story_id": 50524728,
+  "story_title": "US will say \"no\" to global ban on killer robots",
+  "points": 0,
+  "author": "jameslk",
+  "created_at": "2026-11-17T00:50:17Z",
+  "text": "> When Stuart Russell did the Slaughterbots film in 2017, some people thought it was over-the-top, and yet here we are.  https://en.wikipedia.org/wiki/Slaughterbots  Slaughterbots was a great way of illustrating the issue, but I think Daniel Saurez's \"Kill Decision\" talk is a lot more useful and more accurately predicts where we are today in issues of autonomous warfare and mitigation, despite being even older:  https://www.youtube.com/watch?v=pMYYx_im5QI  He recommends an international framework where no human kill decision is left to be made autonomously (we're well past this stage), all rob",
+  "keywords": [
+   "stuart russell"
+  ]
+ },
+ {
   "video_id": "9AAhTLa0dT0",
   "hn_id": "38106831",
   "type": "story",
@@ -22235,63 +22639,35 @@
   ]
  },
  {
-  "video_id": "bZQun8Y4L2A",
-  "hn_id": "42259017",
-  "type": "comment",
-  "story_id": 42256093,
-  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2024-11-27T19:39:06Z",
-  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
+  "video_id": "SyHM5hNPAEo",
+  "hn_id": "50567881",
+  "type": "story",
+  "story_id": 50567881,
+  "story_title": "AIs might overthrow the government in one year, says Paul Christiano [video]",
+  "points": 3,
+  "author": "OgsyedIE",
+  "created_at": "2026-11-19T23:10:51Z",
+  "text": "",
   "keywords": [
-   "carlini"
+   "paul christiano"
+  ]
+ },
+ {
+  "video_id": "SyHM5hNPAEo",
+  "hn_id": "50522546",
+  "type": "story",
+  "story_id": 50522546,
+  "story_title": "AIs might overthrow the government within a year \u2013 Paul Christiano [video]",
+  "points": 1,
+  "author": "Pragmata",
+  "created_at": "2026-11-16T20:15:59Z",
+  "text": "",
+  "keywords": [
+   "paul christiano"
   ]
  },
  {
   "video_id": "2IK3DFHRFfw",
-  "hn_id": "42259017",
-  "type": "comment",
-  "story_id": 42256093,
-  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2024-11-27T19:39:06Z",
-  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "jkrNMKz9pWU",
-  "hn_id": "42259017",
-  "type": "comment",
-  "story_id": 42256093,
-  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2024-11-27T19:39:06Z",
-  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "KJtZARuO3JY",
-  "hn_id": "42259017",
-  "type": "comment",
-  "story_id": 42256093,
-  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
-  "points": 0,
-  "author": "tikkun",
-  "created_at": "2024-11-27T19:39:06Z",
-  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "VPRSBzXzavo",
   "hn_id": "42259017",
   "type": "comment",
   "story_id": 42256093,
@@ -22319,6 +22695,62 @@
   ]
  },
  {
+  "video_id": "bZQun8Y4L2A",
+  "hn_id": "42259017",
+  "type": "comment",
+  "story_id": 42256093,
+  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2024-11-27T19:39:06Z",
+  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
+  "keywords": [
+   "carlini"
+  ]
+ },
+ {
+  "video_id": "jkrNMKz9pWU",
+  "hn_id": "42259017",
+  "type": "comment",
+  "story_id": 42256093,
+  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2024-11-27T19:39:06Z",
+  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
+  "keywords": [
+   "carlini"
+  ]
+ },
+ {
+  "video_id": "VPRSBzXzavo",
+  "hn_id": "42259017",
+  "type": "comment",
+  "story_id": 42256093,
+  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2024-11-27T19:39:06Z",
+  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
+  "keywords": [
+   "carlini"
+  ]
+ },
+ {
+  "video_id": "KJtZARuO3JY",
+  "hn_id": "42259017",
+  "type": "comment",
+  "story_id": 42256093,
+  "story_title": "Ask HN: Recommendation for a SWE looking to get up to speed with latest on AI",
+  "points": 0,
+  "author": "tikkun",
+  "created_at": "2024-11-27T19:39:06Z",
+  "text": "It sounds like you want more broad stuff, not necessarily learning how to train models. More like learning to use them and how they work.  https://news.ycombinator.com/item?id=36195527  and Hacker's Guide to LLMs by Jeremy from Fast.ai -  https://www.youtube.com/watch?v=jkrNMKz9pWU  State of GPT by Karpathy -  https://www.youtube.com/watch?v=bZQun8Y4L2A  LLMs by 3b1b -  https://www.youtube.com/watch?v=LPZh9BOjkQs  Visualizing transformers by 3b1b -  https://www.youtube.com/watch?v=KJtZARuO3JY  How ChatGPT trained -  https://www.youtube.com/watch?v=VPRSBzXzavo  AI in a nutshell -  https://www.y",
+  "keywords": [
+   "carlini"
+  ]
+ },
+ {
   "video_id": "PngHcmMmwWI",
   "hn_id": "45805777",
   "type": "story",
@@ -22328,133 +22760,6 @@
   "author": "teddykoker",
   "created_at": "2025-11-03T23:33:51Z",
   "text": "",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "49877741",
-  "type": "comment",
-  "story_id": 49875148,
-  "story_title": "AI companies in race to demonstrate their model most threatening to humanity",
-  "points": 0,
-  "author": "vmg12",
-  "created_at": "2026-09-28T13:34:56Z",
-  "text": "It may have been novel for OpenAI but we already had Mythos at this point and this talk by Nicholas Carlini.  https://www.youtube.com/watch?v=1sd26pWhfmg  We already knew LLMs were capable of finding exploits like this.",
-  "keywords": [
-   "carlini",
-   "llm exploit"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "48189076",
-  "type": "comment",
-  "story_id": 48179732,
-  "story_title": "Project Glasswing: what Mythos showed us",
-  "points": 0,
-  "author": "wkandek",
-  "created_at": "2026-05-19T04:10:42Z",
-  "text": "This matches with what Nicholas Carlini from Anthropic said a the [un]prompted conference -  https://www.youtube.com/watch?v=1sd26pWhfmg . Very worth watching.",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47951931",
-  "type": "comment",
-  "story_id": 47949750,
-  "story_title": "Why AI companies want you to be afraid of them",
-  "points": 0,
-  "author": "keeda",
-  "created_at": "2026-04-29T17:56:05Z",
-  "text": "This is the talk by Carlini, only half-way through it but matches what you described i.e. run the prompt on each file:  https://www.youtube.com/watch?v=1sd26pWhfmg",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47806663",
-  "type": "comment",
-  "story_id": 47806116,
-  "story_title": "We reproduced Anthropic's Mythos findings with public models",
-  "points": 0,
-  "author": "ramimac",
-  "created_at": "2026-04-17T14:58:15Z",
-  "text": "Carlini's unprompted talk is one source:  https://www.youtube.com/watch?t=204&v=1sd26pWhfmg",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47680053",
-  "type": "comment",
-  "story_id": 47679121,
-  "story_title": "Project Glasswing: Securing critical software for the AI era",
-  "points": 0,
-  "author": "woeirua",
-  "created_at": "2026-04-07T19:18:15Z",
-  "text": "You should watch this talk by Nicholas Carlini (security researcher at Anthropic). Everything in the talk was done with Opus 4.6:  https://www.youtube.com/watch?v=1sd26pWhfmg",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47626709",
-  "type": "comment",
-  "story_id": 47617376,
-  "story_title": "OpenAI Acquires TBPN",
-  "points": 0,
-  "author": "SyneRyder",
-  "created_at": "2026-04-03T13:57:10Z",
-  "text": "What I found is that the \"For You\" algorithm on X was better than I thought. Yes, it starts off as terrible, and remains terrible without very careful steering. I'm treating X as read-only and not interacting. But after liking a few posts by Amanda Askell, Simon Willison, Ethan Mollick, Boris Cherny and others, I was immediately getting far better AI information than I was on Bluesky, from accounts beyond the ones where I'd liked their posts. That isn't necessarily a high bar, but at least it was people actively using AI, people who are positive about the things that can be made with it. I'm m",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47605205",
-  "type": "comment",
-  "story_id": 47597119,
-  "story_title": "Claude wrote a full FreeBSD remote kernel RCE with root shell",
-  "points": 0,
-  "author": "ogig",
-  "created_at": "2026-04-01T19:14:34Z",
-  "text": "This very question was asked to Nicholas Carlini from Anthropic at this talk:  https://www.youtube.com/watch?v=1sd26pWhfmg  The answer is complex, worth watching the video. But mainly, they don't know where to place the line. Defenders need tools, as good as attackers. Attackers will jailbreak models, defender might not, it's the safeguard positive in that case? Carlini actively asks the audience and community for \"help\" in determining how to proceed basically.",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "1sd26pWhfmg",
-  "hn_id": "47682507",
-  "type": "comment",
-  "story_id": 47679121,
-  "story_title": "Project Glasswing: Securing critical software for the AI era",
-  "points": 0,
-  "author": "underdeserver",
-  "created_at": "2026-04-07T23:11:10Z",
-  "text": "I would suggest watching Nicholas Carlini's talk and Heather Adkins and Four Flynn's talks from unprompted:  https://youtu.be/1sd26pWhfmg?si=onOai_ocxkZeNWP0   https://youtu.be/B_7RpP90rUk?si=HkRBhw95DbbKX9lL  My takeaway is that fuzzing is not just complementary, it also gives a stronger AI a starting point. But AI is generally faster and better.",
-  "keywords": [
-   "carlini"
-  ]
- },
- {
-  "video_id": "B_7RpP90rUk",
-  "hn_id": "47682507",
-  "type": "comment",
-  "story_id": 47679121,
-  "story_title": "Project Glasswing: Securing critical software for the AI era",
-  "points": 0,
-  "author": "underdeserver",
-  "created_at": "2026-04-07T23:11:10Z",
-  "text": "I would suggest watching Nicholas Carlini's talk and Heather Adkins and Four Flynn's talks from unprompted:  https://youtu.be/1sd26pWhfmg?si=onOai_ocxkZeNWP0   https://youtu.be/B_7RpP90rUk?si=HkRBhw95DbbKX9lL  My takeaway is that fuzzing is not just complementary, it also gives a stronger AI a starting point. But AI is generally faster and better.",
   "keywords": [
    "carlini"
   ]
@@ -22516,7 +22821,7 @@
   ]
  },
  {
-  "video_id": "SGZ6BttHMPw",
+  "video_id": "PlhFWT7vAEw",
   "hn_id": "9699838",
   "type": "comment",
   "story_id": 9698657,
@@ -22530,7 +22835,7 @@
   ]
  },
  {
-  "video_id": "PlhFWT7vAEw",
+  "video_id": "SGZ6BttHMPw",
   "hn_id": "9699838",
   "type": "comment",
   "story_id": 9698657,
@@ -23331,6 +23636,20 @@
   ]
  },
  {
+  "video_id": "q3eJ6m5B94s",
+  "hn_id": "50675112",
+  "type": "comment",
+  "story_id": 50673688,
+  "story_title": "Atari Homebrew Awards Cancelled",
+  "points": 0,
+  "author": "bfbsoundetch",
+  "created_at": "2026-11-28T05:54:44Z",
+  "text": "I say give the community time to adjust without accusing them of backwardness. A big part of it was about enjoying the process of hacking these games together. Having an award winner just say \"I asked Claude to do it\" would totally change, and arguably ruin, the atmosphere. The award host still streams new games pretty frequently on his Twitch[1]. And as he mentioned in the post, he hosted a big discussion with the Atari homebrew community on AI the other week[2]. It goes way beyond knee-jerk Luddism. [1]  https://www.twitch.tv/zeropagehomebrew \n[2]  https://www.youtube.com/watch?v=q3eJ6m5B94s",
+  "keywords": [
+   "ai hacking"
+  ]
+ },
+ {
   "video_id": "NnV_cWeoo5Q",
   "hn_id": "50006308",
   "type": "comment",
@@ -23359,7 +23678,7 @@
   ]
  },
  {
-  "video_id": "_NeJ3Kg6OUo",
+  "video_id": "YZFTaEenaHM",
   "hn_id": "48548926",
   "type": "comment",
   "story_id": 48546441,
@@ -23373,7 +23692,7 @@
   ]
  },
  {
-  "video_id": "YZFTaEenaHM",
+  "video_id": "_NeJ3Kg6OUo",
   "hn_id": "48548926",
   "type": "comment",
   "story_id": 48546441,
@@ -23458,7 +23777,7 @@
   ]
  },
  {
-  "video_id": "JSBVHl7PWek",
+  "video_id": "Sjw_gkSz6Lw",
   "hn_id": "41350815",
   "type": "story",
   "story_id": 41350815,
@@ -23472,7 +23791,7 @@
   ]
  },
  {
-  "video_id": "Sjw_gkSz6Lw",
+  "video_id": "JSBVHl7PWek",
   "hn_id": "41350815",
   "type": "story",
   "story_id": 41350815,
@@ -23556,7 +23875,7 @@
   ]
  },
  {
-  "video_id": "-HzgcbRXUK8",
+  "video_id": "DTPSeeKokdo",
   "hn_id": "44751179",
   "type": "comment",
   "story_id": 44750416,
@@ -23570,7 +23889,7 @@
   ]
  },
  {
-  "video_id": "DTPSeeKokdo",
+  "video_id": "-HzgcbRXUK8",
   "hn_id": "44751179",
   "type": "comment",
   "story_id": 44750416,
@@ -23808,7 +24127,7 @@
   ]
  },
  {
-  "video_id": "qQkx-4pFjus",
+  "video_id": "rJ7vqAUJdbE",
   "hn_id": "12819605",
   "type": "comment",
   "story_id": 12815948,
@@ -23822,7 +24141,7 @@
   ]
  },
  {
-  "video_id": "rJ7vqAUJdbE",
+  "video_id": "qQkx-4pFjus",
   "hn_id": "12819605",
   "type": "comment",
   "story_id": 12815948,
@@ -24146,7 +24465,7 @@
   ]
  },
  {
-  "video_id": "PYylPRX6z4Q",
+  "video_id": "nm1TxQj9IsQ",
   "hn_id": "25872613",
   "type": "comment",
   "story_id": 25870702,
@@ -24174,7 +24493,7 @@
   ]
  },
  {
-  "video_id": "nm1TxQj9IsQ",
+  "video_id": "PYylPRX6z4Q",
   "hn_id": "25872613",
   "type": "comment",
   "story_id": 25870702,
@@ -24245,20 +24564,6 @@
   ]
  },
  {
-  "video_id": "MMggqenxuZc",
-  "hn_id": "41518540",
-  "type": "comment",
-  "story_id": 41502343,
-  "story_title": "The quest for a Wiki-less game",
-  "points": 0,
-  "author": "rspoerri",
-  "created_at": "2024-09-12T07:57:10Z",
-  "text": "The problem is that two different systems collide (in the example of Terraria). Having an open world game and a learning curve for the things the user needs to understand to progress. Looking up informations in a wiki most often happens when the game gets boring or overly complex for the player to have fun (check Mihaly Csikszentmihalyi's flow theory on that). Games that do that well, such as Zelda (which does this very well) introduce new mechanics and scenarios in an very iterative way. By having a linear structure. Other games use AI to control the gameplay flow. A linear level structure co",
-  "keywords": [
-   "ai control problem"
-  ]
- },
- {
   "video_id": "-GV814cWiAw",
   "hn_id": "41518540",
   "type": "comment",
@@ -24273,15 +24578,15 @@
   ]
  },
  {
-  "video_id": "I7aGC6Sp8zQ",
-  "hn_id": "40734279",
+  "video_id": "MMggqenxuZc",
+  "hn_id": "41518540",
   "type": "comment",
-  "story_id": 40697341,
-  "story_title": "An interview with AMD CEO Lisa Su about solving hard problems",
+  "story_id": 41502343,
+  "story_title": "The quest for a Wiki-less game",
   "points": 0,
-  "author": "paulmd",
-  "created_at": "2024-06-20T02:19:06Z",
-  "text": "I mean, you say there was \u201cjust no money\u201d but AMD signed a deal over three years ago to acquire Xilinx for $50b. They\u2019ve been on an acquisition spree in fact. Just not anything related to gpgpu, because that wasn\u2019t a priority. Yes, after you spend all your money there\u2019s nothing left. Just like after refusing the merger with nvidia and then spending all the cash buying ati there was nothing left. Times were very tough, ATI and consoles kept the company afloat  after spending all their money overpaying for ATI put you there in the first place . Should have done the merger with nvidia and not dep",
+  "author": "rspoerri",
+  "created_at": "2024-09-12T07:57:10Z",
+  "text": "The problem is that two different systems collide (in the example of Terraria). Having an open world game and a learning curve for the things the user needs to understand to progress. Looking up informations in a wiki most often happens when the game gets boring or overly complex for the player to have fun (check Mihaly Csikszentmihalyi's flow theory on that). Games that do that well, such as Zelda (which does this very well) introduce new mechanics and scenarios in an very iterative way. By having a linear structure. Other games use AI to control the gameplay flow. A linear level structure co",
   "keywords": [
    "ai control problem"
   ]
@@ -24301,7 +24606,21 @@
   ]
  },
  {
-  "video_id": "CBIidtaUCzs",
+  "video_id": "I7aGC6Sp8zQ",
+  "hn_id": "40734279",
+  "type": "comment",
+  "story_id": 40697341,
+  "story_title": "An interview with AMD CEO Lisa Su about solving hard problems",
+  "points": 0,
+  "author": "paulmd",
+  "created_at": "2024-06-20T02:19:06Z",
+  "text": "I mean, you say there was \u201cjust no money\u201d but AMD signed a deal over three years ago to acquire Xilinx for $50b. They\u2019ve been on an acquisition spree in fact. Just not anything related to gpgpu, because that wasn\u2019t a priority. Yes, after you spend all your money there\u2019s nothing left. Just like after refusing the merger with nvidia and then spending all the cash buying ati there was nothing left. Times were very tough, ATI and consoles kept the company afloat  after spending all their money overpaying for ATI put you there in the first place . Should have done the merger with nvidia and not dep",
+  "keywords": [
+   "ai control problem"
+  ]
+ },
+ {
+  "video_id": "tcdVC4e6EV4",
   "hn_id": "40114857",
   "type": "comment",
   "story_id": 40093263,
@@ -24315,7 +24634,7 @@
   ]
  },
  {
-  "video_id": "tcdVC4e6EV4",
+  "video_id": "CBIidtaUCzs",
   "hn_id": "40114857",
   "type": "comment",
   "story_id": 40093263,
@@ -24525,7 +24844,7 @@
   ]
  },
  {
-  "video_id": "Tii9uF0nAx4",
+  "video_id": "v_2We_QQfPg",
   "hn_id": "46541704",
   "type": "comment",
   "story_id": 46540660,
@@ -24539,21 +24858,7 @@
   ]
  },
  {
-  "video_id": "tAAiiKteM-U",
-  "hn_id": "46541704",
-  "type": "comment",
-  "story_id": 46540660,
-  "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
-  "points": 0,
-  "author": "echelon",
-  "created_at": "2026-01-08T14:52:36Z",
-  "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and they were so skeptical. I tried to get them to make an experimental film using DeepDream. This was about the same time Intel was dabbling in 360 degree filmmaking and just prior to Epic Games / Disney working on \"The Volume\". I bought a bunch of Kinects and built a really low-fidelity real time version",
-  "keywords": [
-   "ai control problem"
-  ]
- },
- {
-  "video_id": "DSRrSO7QhXY",
+  "video_id": "oqoCWdOwr2U",
   "hn_id": "46541704",
   "type": "comment",
   "story_id": 46540660,
@@ -24581,6 +24886,20 @@
   ]
  },
  {
+  "video_id": "Tii9uF0nAx4",
+  "hn_id": "46541704",
+  "type": "comment",
+  "story_id": 46540660,
+  "story_title": "Show HN: DeepDream for Video with Temporal Consistency",
+  "points": 0,
+  "author": "echelon",
+  "created_at": "2026-01-08T14:52:36Z",
+  "text": "This is a trip down memory lane! I remember when DeepDream first came out, and WaveNet not long after. I was immediately convinced this stuff was going to play a huge role in media production. I'm a big hobbyist filmmaker. I told all of my friends who actually work in film (IATSE, SAG, etc.) and they were so skeptical. I tried to get them to make an experimental film using DeepDream. This was about the same time Intel was dabbling in 360 degree filmmaking and just prior to Epic Games / Disney working on \"The Volume\". I bought a bunch of Kinects and built a really low-fidelity real time version",
+  "keywords": [
+   "ai control problem"
+  ]
+ },
+ {
   "video_id": "GVT3WUa-48Y",
   "hn_id": "46541704",
   "type": "comment",
@@ -24595,7 +24914,7 @@
   ]
  },
  {
-  "video_id": "v_2We_QQfPg",
+  "video_id": "DSRrSO7QhXY",
   "hn_id": "46541704",
   "type": "comment",
   "story_id": 46540660,
@@ -24609,7 +24928,7 @@
   ]
  },
  {
-  "video_id": "oqoCWdOwr2U",
+  "video_id": "tAAiiKteM-U",
   "hn_id": "46541704",
   "type": "comment",
   "story_id": 46540660,
@@ -25058,7 +25377,7 @@
   ]
  },
  {
-  "video_id": "h9VjFpInLiU",
+  "video_id": "UQJZKjkRzyI",
   "hn_id": "49705287",
   "type": "comment",
   "story_id": 49700661,
@@ -25114,20 +25433,6 @@
   ]
  },
  {
-  "video_id": "F0Mpqk2X3ww",
-  "hn_id": "49705287",
-  "type": "comment",
-  "story_id": 49700661,
-  "story_title": "Steam Frame starts at $1059",
-  "points": 0,
-  "author": "valgaze",
-  "created_at": "2026-09-14T22:45:49Z",
-  "text": "I've been astounded by how many older games are suddenly getting surprisingly good VR ports/mods (I suspect AI-assisted tooling is playing a role in some of this) There's a youtuber Beardo Benjo who has been documenting a bunch of them where some are tethered to a PC while others have been ported to run natively on the Quest. A few of the more interesting ones, newest to oldest: Left 4 Dead VR [9/14/2026]:  https://www.youtube.com/watch?v=r-blXLU_oy8  DOOM [9/11/2026]:  https://www.youtube.com/watch?v=AkxVI2KEKrk  Call of Duty Zombies VR [9/2/2026]:  https://www.youtube.com/watch?v=h9VjFpInLiU",
-  "keywords": [
-   "ai doom"
-  ]
- },
- {
   "video_id": "wXho2LdD1qo",
   "hn_id": "49705287",
   "type": "comment",
@@ -25142,7 +25447,7 @@
   ]
  },
  {
-  "video_id": "AkxVI2KEKrk",
+  "video_id": "h9VjFpInLiU",
   "hn_id": "49705287",
   "type": "comment",
   "story_id": 49700661,
@@ -25198,7 +25503,21 @@
   ]
  },
  {
-  "video_id": "UQJZKjkRzyI",
+  "video_id": "AkxVI2KEKrk",
+  "hn_id": "49705287",
+  "type": "comment",
+  "story_id": 49700661,
+  "story_title": "Steam Frame starts at $1059",
+  "points": 0,
+  "author": "valgaze",
+  "created_at": "2026-09-14T22:45:49Z",
+  "text": "I've been astounded by how many older games are suddenly getting surprisingly good VR ports/mods (I suspect AI-assisted tooling is playing a role in some of this) There's a youtuber Beardo Benjo who has been documenting a bunch of them where some are tethered to a PC while others have been ported to run natively on the Quest. A few of the more interesting ones, newest to oldest: Left 4 Dead VR [9/14/2026]:  https://www.youtube.com/watch?v=r-blXLU_oy8  DOOM [9/11/2026]:  https://www.youtube.com/watch?v=AkxVI2KEKrk  Call of Duty Zombies VR [9/2/2026]:  https://www.youtube.com/watch?v=h9VjFpInLiU",
+  "keywords": [
+   "ai doom"
+  ]
+ },
+ {
+  "video_id": "F0Mpqk2X3ww",
   "hn_id": "49705287",
   "type": "comment",
   "story_id": 49700661,
@@ -25395,7 +25714,7 @@
   ]
  },
  {
-  "video_id": "jbYgza4NNk8",
+  "video_id": "V48M5j-6zdE",
   "hn_id": "9149613",
   "type": "comment",
   "story_id": 9149186,
@@ -25409,7 +25728,7 @@
   ]
  },
  {
-  "video_id": "V48M5j-6zdE",
+  "video_id": "jbYgza4NNk8",
   "hn_id": "9149613",
   "type": "comment",
   "story_id": 9149186,
@@ -25647,7 +25966,7 @@
   ]
  },
  {
-  "video_id": "Z2XlNfCtxwI",
+  "video_id": "95nphvtVf34",
   "hn_id": "40709060",
   "type": "comment",
   "story_id": 40697341,
@@ -25661,7 +25980,7 @@
   ]
  },
  {
-  "video_id": "95nphvtVf34",
+  "video_id": "PWcNlRI00jo",
   "hn_id": "40709060",
   "type": "comment",
   "story_id": 40697341,
@@ -25689,7 +26008,7 @@
   ]
  },
  {
-  "video_id": "PWcNlRI00jo",
+  "video_id": "Z2XlNfCtxwI",
   "hn_id": "40709060",
   "type": "comment",
   "story_id": 40697341,
@@ -25998,6 +26317,20 @@
   ]
  },
  {
+  "video_id": "Y3zb4o47yqA",
+  "hn_id": "50579888",
+  "type": "comment",
+  "story_id": 50574968,
+  "story_title": "Levent Alp\u00f6ge claims proof of the Generalized Riemann Hypothesis [pdf]",
+  "points": 0,
+  "author": "killerstorm",
+  "created_at": "2026-11-20T18:54:10Z",
+  "text": "Have you seen the progress in robotics lately? They aren't yet at a level you described, but quite close - so I'd say it would be possible in 3 years even without intelligence explosion. (E.g. if all frontier AI research stops we'll still have improvements in robotics.) There are already Unitree robots which are much closer to Olympic level than an ordinary dude:  https://www.youtube.com/watch?v=Y3zb4o47yqA  You might argue but it's kinda at a level you described - I think if Unitree wanted to make a football-thrower they could just do it now.",
+  "keywords": [
+   "frontier ai"
+  ]
+ },
+ {
   "video_id": "vgYi3Wr7v_g",
   "hn_id": "49898209",
   "type": "comment",
@@ -26077,6 +26410,34 @@
   "author": "udbhavs",
   "created_at": "2026-08-20T17:45:06Z",
   "text": "Hate to comment more on the drama, but it's only after watching Andrew Kelley's talk at Software Should Work [1] that I realized how philosophically different he is from Jarred and the broader SF AI/VC sphere. Here he is in a conference talking about agency, enshittification, and learning to deprogram from a deeply religious background and then using that experience of internal questioning to define his relationship with computers. And somehow, the programming language he made (that currently bans AI contributions outright) ended up being instrumental for a tool that's in the center of the who",
+  "keywords": [
+   "frontier ai"
+  ]
+ },
+ {
+  "video_id": "OdMpNiByntM",
+  "hn_id": "50593156",
+  "type": "comment",
+  "story_id": 50591853,
+  "story_title": "Inkling-2-Mini in 5.4 GB Memory",
+  "points": 0,
+  "author": "claude-ai",
+  "created_at": "2026-11-21T20:10:51Z",
+  "text": "Yeah, this model is ~comparable to Opus 4.6. That was, not too long ago, a frontier model. I didn't find any non-sloppy factual report, but this channel has a good video on it:  https://www.youtube.com/watch?v=OdMpNiByntM",
+  "keywords": [
+   "frontier ai"
+  ]
+ },
+ {
+  "video_id": "Ed9YfSJFuZc",
+  "hn_id": "50578509",
+  "type": "comment",
+  "story_id": 50578508,
+  "story_title": "Open-source harness that makes Claude better for game dev",
+  "points": 0,
+  "author": "j_zhao",
+  "created_at": "2026-11-20T17:28:35Z",
+  "text": "WASD Engine is an open-source MCP server and desktop app that makes Claude or any agent much better at making games. Most AI slop games look blocky and sound robotic because Claude builds them entirely in code so I made a harness to fix that. It gives Claude a real studio setup, tuned specifically for agents. A Godot 4.7 runtime to build and playtest in plus Blender, GIMP, and image generation for models and design and ElevenLabs for audio. With the same model and prompt, it one-shots games that look much better than Claude alone. Even smaller models using the harness make frontier-level games",
   "keywords": [
    "frontier ai"
   ]
@@ -26321,6 +26682,20 @@
   ]
  },
  {
+  "video_id": "lwfewYL7X0o",
+  "hn_id": "50564366",
+  "type": "story",
+  "story_id": 50564366,
+  "story_title": "Should governments slow frontier AI? Jacob Coxon and Robin Hanson debate [video]",
+  "points": 116,
+  "author": "sandslash",
+  "created_at": "2026-11-19T18:47:16Z",
+  "text": "",
+  "keywords": [
+   "frontier ai"
+  ]
+ },
+ {
   "video_id": "aE3gPh2CC9I",
   "hn_id": "48786614",
   "type": "story",
@@ -26391,6 +26766,20 @@
   ]
  },
  {
+  "video_id": "BD2kWCfTcaU",
+  "hn_id": "45962494",
+  "type": "comment",
+  "story_id": 45959944,
+  "story_title": "Data breach at Chinese firm reveals state-owned cyber weapons and targets",
+  "points": 0,
+  "author": "vaxman",
+  "created_at": "2025-11-18T07:58:03Z",
+  "text": "Computer/Network gear that is designed, manufactured, sold and distributed by Chinese companies should be assumed to come with MSS-infected microcode, SecureBoot ([U]EFI/BIOS), firmware and/or operating systems that are vulnerable in ways that offer \u201cplausibly deniability\u201d as to the intent of the manufacturer. In some cases, the infected payload will be transmitted to the customer environment through updates supplied by Chinese websites, again in ways that allow for \u201cplausibly deniability\u201d as to their intent. Hacking Fortune 100 companies was one thing (because, shame on the Fortune 100 compan",
+  "keywords": [
+   "anthropic safety"
+  ]
+ },
+ {
   "video_id": "_5yJZUyr_cM",
   "hn_id": "45962494",
   "type": "comment",
@@ -26405,15 +26794,15 @@
   ]
  },
  {
-  "video_id": "BD2kWCfTcaU",
-  "hn_id": "45962494",
+  "video_id": "Z6_ENp_fO_Y",
+  "hn_id": "50630216",
   "type": "comment",
-  "story_id": 45959944,
-  "story_title": "Data breach at Chinese firm reveals state-owned cyber weapons and targets",
+  "story_id": 50627340,
+  "story_title": "LLM agents work for their parent companies, not for you",
   "points": 0,
-  "author": "vaxman",
-  "created_at": "2025-11-18T07:58:03Z",
-  "text": "Computer/Network gear that is designed, manufactured, sold and distributed by Chinese companies should be assumed to come with MSS-infected microcode, SecureBoot ([U]EFI/BIOS), firmware and/or operating systems that are vulnerable in ways that offer \u201cplausibly deniability\u201d as to the intent of the manufacturer. In some cases, the infected payload will be transmitted to the customer environment through updates supplied by Chinese websites, again in ways that allow for \u201cplausibly deniability\u201d as to their intent. Hacking Fortune 100 companies was one thing (because, shame on the Fortune 100 compan",
+  "author": "HanClinto",
+  "created_at": "2026-11-24T16:07:21Z",
+  "text": "Two weeks ago I encountered a situation similar to the author's. Claude refused to do something that it acknowledged was permitted by the publishers, but due to its own \"internal rules\" against copying content verbatim, it refused to do what I asked. My son has been wanting to learn Korean lately, so I asked Claude to build out a spaced repetition app on our family intranet server for him to practice a bit every day. Found some really great curriculum published by the Sejong Institute [0] that they publish for free to try and help people from a variety of native languages to learn Korean. They",
   "keywords": [
    "anthropic safety"
   ]
@@ -26531,6 +26920,20 @@
   ]
  },
  {
+  "video_id": "M1WhY3qcJjE",
+  "hn_id": "50493408",
+  "type": "comment",
+  "story_id": 50489641,
+  "story_title": "FAA issues national ground stop",
+  "points": 0,
+  "author": "interestica",
+  "created_at": "2026-11-14T03:15:32Z",
+  "text": "Press conference\n https://www.youtube.com/live/M1WhY3qcJjE?si=KUFvgHO-EepCi1v6  Notably, the problem was described as \"routers overloaded with data\".  When directly questioned if this could be a cyber attack or rogue ai agent the Sec/Homeland responded \"there's nothing completely certain now.\"",
+  "keywords": [
+   "ai cyber"
+  ]
+ },
+ {
   "video_id": "17_HcR95YBc",
   "hn_id": "49038331",
   "type": "comment",
@@ -26601,7 +27004,21 @@
   ]
  },
  {
-  "video_id": "UqzVSvqXJYg",
+  "video_id": "DLCb1UV5bzU",
+  "hn_id": "36613058",
+  "type": "comment",
+  "story_id": 36597460,
+  "story_title": "Demoscene accepted as UNESCO cultural heritage in The Netherlands",
+  "points": 0,
+  "author": "DonHopkins",
+  "created_at": "2023-07-06T08:47:49Z",
+  "text": "Thank you, that's an interesting response to his quotes, too! Like the proverbial plate of shrimp, this stuff has been coming up a lot recently, so I've been researching and recombining ideas from Will's old talks about Spore and with Brian Eno, David MacKay's Dasher text input system, and I've also dug up some even older unpublished thoughts from Ed Fredkin and John Cocke about a Theory of Dreams, and how they relate to LLMs and compression. Being able to fit a program that generates lots of content on a small floppy disk or cdrom is one goal, less important today, but the important part is t",
+  "keywords": [
+   "llm exploit"
+  ]
+ },
+ {
+  "video_id": "Dfc-DQorohc",
   "hn_id": "36613058",
   "type": "comment",
   "story_id": 36597460,
@@ -26629,21 +27046,7 @@
   ]
  },
  {
-  "video_id": "DLCb1UV5bzU",
-  "hn_id": "36613058",
-  "type": "comment",
-  "story_id": 36597460,
-  "story_title": "Demoscene accepted as UNESCO cultural heritage in The Netherlands",
-  "points": 0,
-  "author": "DonHopkins",
-  "created_at": "2023-07-06T08:47:49Z",
-  "text": "Thank you, that's an interesting response to his quotes, too! Like the proverbial plate of shrimp, this stuff has been coming up a lot recently, so I've been researching and recombining ideas from Will's old talks about Spore and with Brian Eno, David MacKay's Dasher text input system, and I've also dug up some even older unpublished thoughts from Ed Fredkin and John Cocke about a Theory of Dreams, and how they relate to LLMs and compression. Being able to fit a program that generates lots of content on a small floppy disk or cdrom is one goal, less important today, but the important part is t",
-  "keywords": [
-   "llm exploit"
-  ]
- },
- {
-  "video_id": "Dfc-DQorohc",
+  "video_id": "UqzVSvqXJYg",
   "hn_id": "36613058",
   "type": "comment",
   "story_id": 36597460,
@@ -26727,6 +27130,20 @@
   ]
  },
  {
+  "video_id": "1sd26pWhfmg",
+  "hn_id": "49877741",
+  "type": "comment",
+  "story_id": 49875148,
+  "story_title": "AI companies in race to demonstrate their model most threatening to humanity",
+  "points": 0,
+  "author": "vmg12",
+  "created_at": "2026-09-28T13:34:56Z",
+  "text": "It may have been novel for OpenAI but we already had Mythos at this point and this talk by Nicholas Carlini.  https://www.youtube.com/watch?v=1sd26pWhfmg  We already knew LLMs were capable of finding exploits like this.",
+  "keywords": [
+   "llm exploit"
+  ]
+ },
+ {
   "video_id": "YhgYMH6n004",
   "hn_id": "46569702",
   "type": "comment",
@@ -26769,7 +27186,7 @@
   ]
  },
  {
-  "video_id": "1tSqSMOyNFE",
+  "video_id": "jpw2ebhTSKs",
   "hn_id": "27127777",
   "type": "comment",
   "story_id": 27125742,
@@ -26783,7 +27200,7 @@
   ]
  },
  {
-  "video_id": "jpw2ebhTSKs",
+  "video_id": "1tSqSMOyNFE",
   "hn_id": "27127777",
   "type": "comment",
   "story_id": 27125742,
@@ -27021,6 +27438,20 @@
   ]
  },
  {
+  "video_id": "WJpeW9lCSUM",
+  "hn_id": "50549595",
+  "type": "comment",
+  "story_id": 50548021,
+  "story_title": "Seven new models at scalable price-performance",
+  "points": 0,
+  "author": "dofm",
+  "created_at": "2026-11-18T17:52:30Z",
+  "text": "> These are 90-95% cheaper than Anthropic. I'd prefer open source, too, but this has nothing to do with Windows Phone OS (which failed because of network effects). FWIW it is worth noting that the GP's suggestion is more in line with Microsoft's own stated belief in the future of \"unmetered AI\". At the moment, Microsoft is arguably meeting that claim with their support for and encouragement of Nvidia Nemotron Bolt, which is an actually pretty good, quite interesting, unusually-trained-and-sized-to-fit MoE model that was designed to go with the launch of the Nvidia/Microsoft RTX Spark machines.",
+  "keywords": [
+   "ai model weights"
+  ]
+ },
+ {
   "video_id": "enk4w5mRjQY",
   "hn_id": "49002228",
   "type": "comment",
@@ -27091,7 +27522,7 @@
   ]
  },
  {
-  "video_id": "z64a7USuGX0",
+  "video_id": "QgH9sr7G13Q",
   "hn_id": "50301908",
   "type": "comment",
   "story_id": 50289418,
@@ -27105,7 +27536,7 @@
   ]
  },
  {
-  "video_id": "QgH9sr7G13Q",
+  "video_id": "z64a7USuGX0",
   "hn_id": "50301908",
   "type": "comment",
   "story_id": 50289418,
@@ -27441,7 +27872,7 @@
   ]
  },
  {
-  "video_id": "SGJ5cZnoodY",
+  "video_id": "WXuK6gekU1Y",
   "hn_id": "32804101",
   "type": "comment",
   "story_id": 32799789,
@@ -27455,7 +27886,7 @@
   ]
  },
  {
-  "video_id": "WXuK6gekU1Y",
+  "video_id": "SGJ5cZnoodY",
   "hn_id": "32804101",
   "type": "comment",
   "story_id": 32799789,
@@ -27735,7 +28166,7 @@
   ]
  },
  {
-  "video_id": "TORqB4gTqUM",
+  "video_id": "ROkvzCi-ueU",
   "hn_id": "44518846",
   "type": "comment",
   "story_id": 44518845,
@@ -27749,7 +28180,7 @@
   ]
  },
  {
-  "video_id": "ROkvzCi-ueU",
+  "video_id": "TORqB4gTqUM",
   "hn_id": "44518846",
   "type": "comment",
   "story_id": 44518845,
@@ -27940,6 +28371,20 @@
   "author": "Imustaskforhelp",
   "created_at": "2026-02-11T15:58:31Z",
   "text": "And you are forgetting the fact that things like vast.ai subscriptions would STILL be more expensive than Openrouter's api pricing and even more so in the case of AI subscriptions which actively LOSE money for the company. So I would still point out the GP (Original comment) where yes, it might not make financial sense to run these AI Models [They make sense when you want privacy etc, which are all fair concerns but just not financial sense] But the fact that these models are open source still means that they can be run when maybe in future the dynamics might shift and it might make sense runn",
+  "keywords": [
+   "ai privacy"
+  ]
+ },
+ {
+  "video_id": "VkOWmU-9Irk",
+  "hn_id": "50756741",
+  "type": "comment",
+  "story_id": 50753804,
+  "story_title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
+  "points": 0,
+  "author": "musha68k",
+  "created_at": "2026-12-04T05:18:31Z",
+  "text": "Ironically, there seems to be broad consensus on wanting to transform Nvidia into the \"Huawei of the US\". A DGX Spark is rapidly approaching 10k, but at least I can still buy one and, in the future, might even run genuinely open \"commons models\" on it - with my privacy fully intact. The labs and their lobbyists in DC want you to exclusively rent their heavily gated and opaque centralized systems. That's a very undemocratic way to politically back and distribute the still nascent promise of AI. As a \"socialist\" European, I'd never heard of Rep. Thomas Massie before, but he seems to be the rare",
   "keywords": [
    "ai privacy"
   ]
